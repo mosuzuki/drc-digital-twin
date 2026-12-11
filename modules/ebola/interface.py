@@ -1,5 +1,6 @@
 """Disease evidence linked to regional context, without inferred case allocation."""
 import hashlib
+from datetime import date
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
@@ -46,6 +47,8 @@ class EbolaStudy:
             raise ValueError("Unknown evidence contract")
 
     def reports(self,outbreak_id=None,*,region_id=None,available_as_of=None):
+        if available_as_of is not None:
+            available_as_of = date.fromisoformat(available_as_of).isoformat()
         if region_id:
             p=self.drc.profile(region_id)
             while p["level"] not in {"provinces","country"}:

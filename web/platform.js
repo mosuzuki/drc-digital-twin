@@ -28,7 +28,7 @@ get('./experiment.json').then(d=>{
     shape('path',{d:`M ${pad} ${pad} V ${H-pad} H ${W-15}`,fill:'none',stroke:'#8fa99a'});
     shape('polygon',{points:[...series.map(r=>`${xx(r.day)},${yy(r.max)}`),...series.slice().reverse().map(r=>`${xx(r.day)},${yy(r.min)}`)].join(' '),fill:'#d8e8dd'});
     shape('polyline',{points:series.map(r=>`${xx(r.day)},${yy(r.mean)}`).join(' '),fill:'none',stroke:'#215b47','stroke-width':3});
-    for(const day of [0,10,20,30].filter(t=>t<series.length))shape('text',{x:xx(day),y:H-15,'text-anchor':'middle','font-size':12,fill:'#52675f'}).textContent=`Day ${day}`;
+    for(const day of [0,10,20,30].filter(t=>t<series.length))shape('text',{x:xx(day),y:H-15,'text-anchor':day===series.length-1?'end':day===0?'start':'middle','font-size':12,fill:'#52675f'}).textContent=`Day ${day}`;
     for(const n of [0,max/2,max])shape('text',{x:pad-6,y:yy(n)+4,'text-anchor':'end','font-size':12,fill:'#52675f'}).textContent=Math.round(n);
     el('experiment-chart').replaceChildren(svg);
     table('experiment-summary',['Seed','Female count','Peak infected','Final recovered','Run ID'],runs.map(r=>[r.seed,r.female_count,Math.max(...r.trajectory.map(t=>t.infected)),r.trajectory.at(-1).recovered,r.run_id]));}

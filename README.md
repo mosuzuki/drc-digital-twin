@@ -1,6 +1,6 @@
 # DRC Digital Twin
 
-コンゴ民主共和国の地理・人口・社会経済・保健医療データを統合する疫学研究基盤です。v0.2では全国519 Health Zoneと9,720 Health Area、WorldPop年齢性別人口、RWI、施設・集落集計を閲覧できます。研究用SQLiteを公開し、v0.3の仮想個人・世帯生成とv0.4の計算実験基盤を追加しています。
+公開データに基づくDRCの疫学研究基盤です。v0.5では、地域・年齢性別人口をPythonから読み、社会・保健医療・地理・品質情報と一緒に利用できます。Starsimによる仮想地域の接続試験と、過去エボラ資料の地域context参照を実装しています。実DRCの伝播予測・介入評価は未実装です。
 
 - [Virtual DRC](https://mosuzuki.github.io/drc-digital-twin/)
 - [既存リポジトリの監査](docs/legacy-audit.md) · [データカタログ](docs/data-catalog.md) · [機械可読カタログ](data/catalog.json)
@@ -9,7 +9,7 @@
 
 ## 公開サイトをローカルで確認する
 
-Python 3.10以降が必要です。固定URLから取得した州境界を gzip で同梱し、展開したバイト列を SHA-256 で照合します。サイトのビルドはオフラインでも実行できます。
+Python 3.11以降（研究環境は3.12で検証）が必要です。固定URLから取得した州境界を gzip で同梱し、展開したバイト列を SHA-256 で照合します。サイトのビルドはオフラインでも実行できます。
 
 ```sh
 python scripts/build.py
@@ -42,7 +42,7 @@ Geography、Population、Society、Research、Data & Methodsを提供します�
 
 ## Phase 3
 
-30条件の反復実験、3,000仮想世帯・16,211仮想個人、IPF比較、GRID3 v4.4全26州人口の比較、独立したエボラ資料DBを実装しました。WebのResearch Laboratoryから条件・乱数種を選んで計算済み結果を閲覧できます。仮想個人は実在個人を再現するものではなく、世帯構成の現実適合は未達です。
+30条件の反復実験、3,000仮想世帯・16,211仮想個人、IPF比較、GRID3 v4.4全26州人口の比較、独立したエボラ資料DBを実装しました。WebのTechnical Archiveから条件・乱数種を選んで過去の計算済み結果を閲覧できます。仮想個人は実在個人を再現するものではなく、世帯構成の現実適合は未達です。
 
 - [方法論と再実行](docs/phase3-methods.md)
 - [Phase 3検証記録](docs/phase3-validation.md)

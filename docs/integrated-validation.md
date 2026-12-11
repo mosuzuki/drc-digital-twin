@@ -25,4 +25,6 @@ Starsim計算は仮想地域の接続試験でありDRC／エボラの校正・�
 
 ## 公開検証
 
-CIおよび公開サイトの結果は、最終デプロイ後に本記録または対応するPR／Actions実行へ記録する。ローカルテスト成功だけを公開完了とはしない。
+- [PR #2 CI 48828741987](https://github.com/mosuzuki/drc-digital-twin/actions/runs/48828741987)：build／research-engineとも成功。Chromiumでatlas、evidence、engine results、technical archive、mobileの操作が通過し、JavaScript例外0。画面画像とJSON結果は同runの`interface-validation` artifactに保存。
+- CIの標準テストは36件中3件skip（旧repoの外部checkout1件、任意Starsim環境2件）。独立research-engine jobでStarsimを実際にインストールし、後者2件を含む統合10テストを実行して通過。ローカルでは旧repo読み取りコピーを含む36件すべて通過。
+- mainへの反映後、同じworkflowのdeploy jobでPagesへ公開する。公開URLの操作と配信データhashの確認結果は対応するPR／Actions実行へ記録する。ローカルテスト成功だけを公開完了とはしない。

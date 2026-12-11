@@ -1,7 +1,7 @@
 {
   "checks": "pass",
   "release": {
-    "snapshot_id": "vdr-fdcd42a5a005ea2b5fea",
+    "snapshot_id": "vdr-0cad4a0b05fe16995d98",
     "input_hashes": {
       "data/phase2-snapshot.json.gz": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
       "data/phase3/dhs-controls.json": "df40488963b2fca32713717faa01a14c6fd72c0a46ef09cd776febf92b05e138",
@@ -61,7 +61,7 @@
     }
   },
   "previous_release_diff": null,
-  "database_sha256": "349eac8cd4e8473c981d0477bf7ee28ec45ac9fd4c1fcdef104602ba8c41edae",
+  "database_sha256": "095f126f1ad6f506304b6822c8f08f747fa7ac5ec37cf0eb2f0fbd8c298998ae",
   "limits": [
     "Display geometry, not a complete topology audit",
     "No validation of disease prediction or intervention effects"

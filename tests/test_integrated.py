@@ -69,6 +69,8 @@ class IntegratedTests(unittest.TestCase):
         self.assertEqual(len(rows),3)
         self.assertEqual(len({r['report_id'] for r in study.reports()}),8)
         self.assertEqual([r['cases'] for r in study.reports('COD-equateur-2020',available_as_of='2020-09-04')],[110])
+        self.assertEqual(study.reports(available_as_of='20200904'),study.reports(available_as_of='2020-09-04'))
+        with self.assertRaises(ValueError):study.reports(available_as_of='2020-02-31')
         result=study.context('WHO-EQ-20201118')
         self.assertEqual(result['regions'][0]['name'],'Equateur')
         self.assertFalse(result['linkage']['rate_eligible'])

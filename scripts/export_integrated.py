@@ -19,9 +19,10 @@ def export(out):
     comparison = read("data/phase3/population-comparison.json")
     inputs = ["data/phase2-snapshot.json.gz","data/phase3/population-comparison.json","data/phase3/dhs-controls.json","data/phase3/sources.json"]
     hashes = {p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in inputs}
+    transform_hash=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     contract = {"schema_version":"virtual-drc-1","sdk_version":"0.5.0",
-        "snapshot_id":"vdr-"+hashlib.sha256(json.dumps(hashes,sort_keys=True).encode()).hexdigest()[:20],
-        "input_hashes":hashes,"geometry_role":"display","boundary_version":"GRID3 v9.0",
+        "snapshot_id":"vdr-"+hashlib.sha256(json.dumps({"inputs":hashes,"transform":transform_hash},sort_keys=True).encode()).hexdigest()[:20],
+        "input_hashes":hashes,"transform_sha256":transform_hash,"geometry_role":"display","boundary_version":"GRID3 v9.0",
         "province_interpretation":"26 health-service aggregates, not a replacement for official administrative boundaries"}
     sources = {s["id"]:s for s in data["sources"]+read("data/phase3/sources.json")}
     definitions = {
