@@ -9,8 +9,10 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 CATALOG = json.loads((ROOT / "data/catalog.json").read_text())
 SOURCES = CATALOG["sources"]
 LEGACY_REF = "9cfd2604baf9fd9364f77916f377e688672e817a"
@@ -145,7 +147,9 @@ def build(legacy=None):
     if legacy:
         geo, month, qa = legacy_data(legacy)
         manifest.update(mode="local_review", legacy_month=month, legacy_qa=qa)
-    shutil.copytree(ROOT / "web", out, dirs_exist_ok=True)
+    if out.exists():
+        shutil.rmtree(out)
+    shutil.copytree(ROOT / "web", out)
     (out / "adm1.geojson").write_bytes(adm1_bytes())
     manifest["catalog"] = CATALOG
     (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, sort_keys=True), encoding="utf-8")
@@ -161,6 +165,8 @@ def build(legacy=None):
         export_laboratory(out)
     from export_phase4 import export as export_dynamic
     export_dynamic(out)
+    from export_integrated import export as export_integrated
+    export_integrated(out)
     return out
 
 

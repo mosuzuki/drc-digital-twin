@@ -48,3 +48,15 @@ Geography、Population、Society、Research、Data & Methodsを提供します�
 - [Phase 3検証記録](docs/phase3-validation.md)
 - [データ品質と保管上の制約](docs/phase3-data-quality.md)
 - [機械可読の取得マニフェスト](data/phase3/sources.json) · [実験結果](data/phase3/laboratory.json)
+
+## Integrated Research Platform · v0.5
+
+Regional age–sex cohorts are now the standard Virtual DRC representation. Python provides region selection, integrated profiles, population aggregation/comparison, provenance and quality; Ebola evidence uses a separate contextual adapter. A pinned Starsim installation executes an explicitly synthetic regional connection study. This is not a validated DRC/Ebola transmission model.
+
+```sh
+python scripts/build.py
+python examples/virtual_drc.py
+python scripts/validate_integrated.py
+```
+
+See [API and reproduction](docs/integrated-platform.md), [validation](docs/integrated-validation.md), [update runbook](docs/update-operations.md), and the [adopted roadmap](docs/roadmap.md). The public interface separates Virtual DRC, Epidemiological Research and Research Laboratory. Earlier household/IPF/two-state experiments remain in the Technical Archive.

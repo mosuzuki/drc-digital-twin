@@ -1,0 +1,3880 @@
+{
+  "adapter_version": "starsim-adapter-1",
+  "assumptions": [
+    "Independent hypothetical regions; no inter-region mobility",
+    "Homogeneous random contacts; no household structure",
+    "Band midpoint ages; age and sex transferred but no age/sex effects in SIR",
+    "Six contacts, 5% initial prevalence, 7-day infection, no disease deaths",
+    "Synthetic beta assumptions; not interventions or Ebola calibration",
+    "Context fields are metadata, not causal parameters"
+  ],
+  "config": {
+    "days": 30,
+    "regions": [
+      {
+        "boundary_version": "synthetic-no-real-geography",
+        "cohorts": [
+          {
+            "age_end_exclusive": 15,
+            "age_start": 0,
+            "count": 20,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 65,
+            "age_start": 15,
+            "count": 60,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 90,
+            "age_start": 65,
+            "count": 20,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 15,
+            "age_start": 0,
+            "count": 24,
+            "sex": "m"
+          },
+          {
+            "age_end_exclusive": 65,
+            "age_start": 15,
+            "count": 56,
+            "sex": "m"
+          },
+          {
+            "age_end_exclusive": 90,
+            "age_start": 65,
+            "count": 20,
+            "sex": "m"
+          }
+        ],
+        "context": {
+          "listed_facilities": 1,
+          "used_by_model": false,
+          "value_kind": "synthetic"
+        },
+        "name": "Hypothetical region 1",
+        "population_model": "explicit-test-fixture",
+        "reference_year": null,
+        "region_id": "SYN-1",
+        "schema_version": "cohort-1",
+        "unit": "persons",
+        "value_kind": "synthetic"
+      },
+      {
+        "boundary_version": "synthetic-no-real-geography",
+        "cohorts": [
+          {
+            "age_end_exclusive": 15,
+            "age_start": 0,
+            "count": 30,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 65,
+            "age_start": 15,
+            "count": 90,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 90,
+            "age_start": 65,
+            "count": 30,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 15,
+            "age_start": 0,
+            "count": 36,
+            "sex": "m"
+          },
+          {
+            "age_end_exclusive": 65,
+            "age_start": 15,
+            "count": 84,
+            "sex": "m"
+          },
+          {
+            "age_end_exclusive": 90,
+            "age_start": 65,
+            "count": 30,
+            "sex": "m"
+          }
+        ],
+        "context": {
+          "listed_facilities": 2,
+          "used_by_model": false,
+          "value_kind": "synthetic"
+        },
+        "name": "Hypothetical region 2",
+        "population_model": "explicit-test-fixture",
+        "reference_year": null,
+        "region_id": "SYN-2",
+        "schema_version": "cohort-1",
+        "unit": "persons",
+        "value_kind": "synthetic"
+      },
+      {
+        "boundary_version": "synthetic-no-real-geography",
+        "cohorts": [
+          {
+            "age_end_exclusive": 15,
+            "age_start": 0,
+            "count": 40,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 65,
+            "age_start": 15,
+            "count": 120,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 90,
+            "age_start": 65,
+            "count": 40,
+            "sex": "f"
+          },
+          {
+            "age_end_exclusive": 15,
+            "age_start": 0,
+            "count": 48,
+            "sex": "m"
+          },
+          {
+            "age_end_exclusive": 65,
+            "age_start": 15,
+            "count": 112,
+            "sex": "m"
+          },
+          {
+            "age_end_exclusive": 90,
+            "age_start": 65,
+            "count": 40,
+            "sex": "m"
+          }
+        ],
+        "context": {
+          "listed_facilities": 3,
+          "used_by_model": false,
+          "value_kind": "synthetic"
+        },
+        "name": "Hypothetical region 3",
+        "population_model": "explicit-test-fixture",
+        "reference_year": null,
+        "region_id": "SYN-3",
+        "schema_version": "cohort-1",
+        "unit": "persons",
+        "value_kind": "synthetic"
+      }
+    ],
+    "scenarios": [
+      {
+        "beta_per_day": 0.02,
+        "id": "beta-002"
+      },
+      {
+        "beta_per_day": 0.04,
+        "id": "beta-004"
+      }
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "study_id": "synthetic-regional-connection-1"
+  },
+  "engine": "Starsim",
+  "engine_version": "3.7.4",
+  "environment": {
+    "adapter_sha256": "4e3e9dea8b68023932c2417d6d806ae3b2569e5954e4c2868f00ba91fc7b5a4b",
+    "packages": {
+      "numba": "0.68.1",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "sciris": "3.7.0",
+      "starsim": "3.7.4"
+    },
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16"
+  },
+  "input_hash": "96627ac21e9ded295a18ab4bd6d5b0503c2dc28f523ca8944fee5f4fdb15f590",
+  "input_kind": "synthetic",
+  "performance": {
+    "compute_seconds": 0.886584915999947,
+    "initialization_seconds": 0.3585718619999625,
+    "note": "Linux process high-water RSS; initialization may include JIT; not a national-scale benchmark",
+    "parallel": false,
+    "peak_rss_kib": 287620,
+    "replay_compute_seconds": 0.9578905850000865
+  },
+  "result_kind": "model_output",
+  "runs": [
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 100,
+      "input_attributes_verified": true,
+      "input_hash": "833a46af5b4ce5ecefe16be314254654311d85699ae956f94f08e661ba7aa734",
+      "model_version": "3.7.4",
+      "output_hash": "f11bfa8e1f180fc78168973fb06ddfb81be52c024274f0e5397bc76c624921cd",
+      "population": 200,
+      "region_id": "SYN-1",
+      "rng_seed": 41949617,
+      "run_id": "f777654b26431eb9e555",
+      "scenario": "beta-002",
+      "seed": 11,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 5,
+          "recovered": 0,
+          "susceptible": 195
+        },
+        {
+          "day": 1,
+          "infected": 6,
+          "recovered": 0,
+          "susceptible": 194
+        },
+        {
+          "day": 2,
+          "infected": 6,
+          "recovered": 0,
+          "susceptible": 194
+        },
+        {
+          "day": 3,
+          "infected": 8,
+          "recovered": 0,
+          "susceptible": 192
+        },
+        {
+          "day": 4,
+          "infected": 8,
+          "recovered": 0,
+          "susceptible": 192
+        },
+        {
+          "day": 5,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 6,
+          "infected": 10,
+          "recovered": 0,
+          "susceptible": 190
+        },
+        {
+          "day": 7,
+          "infected": 10,
+          "recovered": 1,
+          "susceptible": 189
+        },
+        {
+          "day": 8,
+          "infected": 5,
+          "recovered": 6,
+          "susceptible": 189
+        },
+        {
+          "day": 9,
+          "infected": 6,
+          "recovered": 6,
+          "susceptible": 188
+        },
+        {
+          "day": 10,
+          "infected": 7,
+          "recovered": 6,
+          "susceptible": 187
+        },
+        {
+          "day": 11,
+          "infected": 5,
+          "recovered": 8,
+          "susceptible": 187
+        },
+        {
+          "day": 12,
+          "infected": 2,
+          "recovered": 11,
+          "susceptible": 187
+        },
+        {
+          "day": 13,
+          "infected": 2,
+          "recovered": 11,
+          "susceptible": 187
+        },
+        {
+          "day": 14,
+          "infected": 2,
+          "recovered": 11,
+          "susceptible": 187
+        },
+        {
+          "day": 15,
+          "infected": 2,
+          "recovered": 11,
+          "susceptible": 187
+        },
+        {
+          "day": 16,
+          "infected": 1,
+          "recovered": 12,
+          "susceptible": 187
+        },
+        {
+          "day": 17,
+          "infected": 1,
+          "recovered": 12,
+          "susceptible": 187
+        },
+        {
+          "day": 18,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 19,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 20,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 21,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 22,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 23,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 24,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 25,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 26,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 27,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 28,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 29,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        },
+        {
+          "day": 30,
+          "infected": 0,
+          "recovered": 13,
+          "susceptible": 187
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 100,
+      "input_attributes_verified": true,
+      "input_hash": "833a46af5b4ce5ecefe16be314254654311d85699ae956f94f08e661ba7aa734",
+      "model_version": "3.7.4",
+      "output_hash": "a83e82c807de701bac6eaae22d985d67f2e060297611c0e1ad14393369bbdc73",
+      "population": 200,
+      "region_id": "SYN-1",
+      "rng_seed": 800630098,
+      "run_id": "dc0fd7d2d4f1bb76a0c5",
+      "scenario": "beta-002",
+      "seed": 22,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 8,
+          "recovered": 0,
+          "susceptible": 192
+        },
+        {
+          "day": 1,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 2,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 3,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 4,
+          "infected": 12,
+          "recovered": 0,
+          "susceptible": 188
+        },
+        {
+          "day": 5,
+          "infected": 13,
+          "recovered": 0,
+          "susceptible": 187
+        },
+        {
+          "day": 6,
+          "infected": 12,
+          "recovered": 2,
+          "susceptible": 186
+        },
+        {
+          "day": 7,
+          "infected": 8,
+          "recovered": 6,
+          "susceptible": 186
+        },
+        {
+          "day": 8,
+          "infected": 5,
+          "recovered": 9,
+          "susceptible": 186
+        },
+        {
+          "day": 9,
+          "infected": 7,
+          "recovered": 9,
+          "susceptible": 184
+        },
+        {
+          "day": 10,
+          "infected": 5,
+          "recovered": 11,
+          "susceptible": 184
+        },
+        {
+          "day": 11,
+          "infected": 6,
+          "recovered": 11,
+          "susceptible": 183
+        },
+        {
+          "day": 12,
+          "infected": 4,
+          "recovered": 13,
+          "susceptible": 183
+        },
+        {
+          "day": 13,
+          "infected": 4,
+          "recovered": 14,
+          "susceptible": 182
+        },
+        {
+          "day": 14,
+          "infected": 4,
+          "recovered": 14,
+          "susceptible": 182
+        },
+        {
+          "day": 15,
+          "infected": 4,
+          "recovered": 14,
+          "susceptible": 182
+        },
+        {
+          "day": 16,
+          "infected": 3,
+          "recovered": 16,
+          "susceptible": 181
+        },
+        {
+          "day": 17,
+          "infected": 3,
+          "recovered": 16,
+          "susceptible": 181
+        },
+        {
+          "day": 18,
+          "infected": 2,
+          "recovered": 17,
+          "susceptible": 181
+        },
+        {
+          "day": 19,
+          "infected": 2,
+          "recovered": 17,
+          "susceptible": 181
+        },
+        {
+          "day": 20,
+          "infected": 1,
+          "recovered": 18,
+          "susceptible": 181
+        },
+        {
+          "day": 21,
+          "infected": 1,
+          "recovered": 18,
+          "susceptible": 181
+        },
+        {
+          "day": 22,
+          "infected": 1,
+          "recovered": 18,
+          "susceptible": 181
+        },
+        {
+          "day": 23,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        },
+        {
+          "day": 24,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        },
+        {
+          "day": 25,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        },
+        {
+          "day": 26,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        },
+        {
+          "day": 27,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        },
+        {
+          "day": 28,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        },
+        {
+          "day": 29,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        },
+        {
+          "day": 30,
+          "infected": 0,
+          "recovered": 19,
+          "susceptible": 181
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 100,
+      "input_attributes_verified": true,
+      "input_hash": "833a46af5b4ce5ecefe16be314254654311d85699ae956f94f08e661ba7aa734",
+      "model_version": "3.7.4",
+      "output_hash": "f8d35f9272dae6d97c62f8625b29c10103aa139b1c1c7e41c287d717488e7b38",
+      "population": 200,
+      "region_id": "SYN-1",
+      "rng_seed": 1885153207,
+      "run_id": "1c301de62aae39eb45a2",
+      "scenario": "beta-002",
+      "seed": 33,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 8,
+          "recovered": 0,
+          "susceptible": 192
+        },
+        {
+          "day": 1,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 2,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 3,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 4,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 5,
+          "infected": 11,
+          "recovered": 0,
+          "susceptible": 189
+        },
+        {
+          "day": 6,
+          "infected": 14,
+          "recovered": 0,
+          "susceptible": 186
+        },
+        {
+          "day": 7,
+          "infected": 11,
+          "recovered": 4,
+          "susceptible": 185
+        },
+        {
+          "day": 8,
+          "infected": 9,
+          "recovered": 6,
+          "susceptible": 185
+        },
+        {
+          "day": 9,
+          "infected": 8,
+          "recovered": 7,
+          "susceptible": 185
+        },
+        {
+          "day": 10,
+          "infected": 7,
+          "recovered": 9,
+          "susceptible": 184
+        },
+        {
+          "day": 11,
+          "infected": 8,
+          "recovered": 9,
+          "susceptible": 183
+        },
+        {
+          "day": 12,
+          "infected": 8,
+          "recovered": 9,
+          "susceptible": 183
+        },
+        {
+          "day": 13,
+          "infected": 6,
+          "recovered": 11,
+          "susceptible": 183
+        },
+        {
+          "day": 14,
+          "infected": 3,
+          "recovered": 14,
+          "susceptible": 183
+        },
+        {
+          "day": 15,
+          "infected": 3,
+          "recovered": 14,
+          "susceptible": 183
+        },
+        {
+          "day": 16,
+          "infected": 3,
+          "recovered": 15,
+          "susceptible": 182
+        },
+        {
+          "day": 17,
+          "infected": 2,
+          "recovered": 16,
+          "susceptible": 182
+        },
+        {
+          "day": 18,
+          "infected": 2,
+          "recovered": 16,
+          "susceptible": 182
+        },
+        {
+          "day": 19,
+          "infected": 1,
+          "recovered": 17,
+          "susceptible": 182
+        },
+        {
+          "day": 20,
+          "infected": 1,
+          "recovered": 17,
+          "susceptible": 182
+        },
+        {
+          "day": 21,
+          "infected": 1,
+          "recovered": 17,
+          "susceptible": 182
+        },
+        {
+          "day": 22,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 23,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 24,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 25,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 26,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 27,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 28,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 29,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        },
+        {
+          "day": 30,
+          "infected": 0,
+          "recovered": 18,
+          "susceptible": 182
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 100,
+      "input_attributes_verified": true,
+      "input_hash": "833a46af5b4ce5ecefe16be314254654311d85699ae956f94f08e661ba7aa734",
+      "model_version": "3.7.4",
+      "output_hash": "6775ade410c0acfb3d48cf3f3a58ca44165eef73b2936a05f1d155c437a37730",
+      "population": 200,
+      "region_id": "SYN-1",
+      "rng_seed": 41949617,
+      "run_id": "a9437876efcd68635363",
+      "scenario": "beta-004",
+      "seed": 11,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 5,
+          "recovered": 0,
+          "susceptible": 195
+        },
+        {
+          "day": 1,
+          "infected": 7,
+          "recovered": 0,
+          "susceptible": 193
+        },
+        {
+          "day": 2,
+          "infected": 8,
+          "recovered": 0,
+          "susceptible": 192
+        },
+        {
+          "day": 3,
+          "infected": 11,
+          "recovered": 0,
+          "susceptible": 189
+        },
+        {
+          "day": 4,
+          "infected": 12,
+          "recovered": 0,
+          "susceptible": 188
+        },
+        {
+          "day": 5,
+          "infected": 15,
+          "recovered": 0,
+          "susceptible": 185
+        },
+        {
+          "day": 6,
+          "infected": 20,
+          "recovered": 0,
+          "susceptible": 180
+        },
+        {
+          "day": 7,
+          "infected": 25,
+          "recovered": 1,
+          "susceptible": 174
+        },
+        {
+          "day": 8,
+          "infected": 25,
+          "recovered": 6,
+          "susceptible": 169
+        },
+        {
+          "day": 9,
+          "infected": 26,
+          "recovered": 7,
+          "susceptible": 167
+        },
+        {
+          "day": 10,
+          "infected": 28,
+          "recovered": 10,
+          "susceptible": 162
+        },
+        {
+          "day": 11,
+          "infected": 31,
+          "recovered": 13,
+          "susceptible": 156
+        },
+        {
+          "day": 12,
+          "infected": 36,
+          "recovered": 15,
+          "susceptible": 149
+        },
+        {
+          "day": 13,
+          "infected": 37,
+          "recovered": 20,
+          "susceptible": 143
+        },
+        {
+          "day": 14,
+          "infected": 41,
+          "recovered": 24,
+          "susceptible": 135
+        },
+        {
+          "day": 15,
+          "infected": 42,
+          "recovered": 28,
+          "susceptible": 130
+        },
+        {
+          "day": 16,
+          "infected": 46,
+          "recovered": 31,
+          "susceptible": 123
+        },
+        {
+          "day": 17,
+          "infected": 51,
+          "recovered": 34,
+          "susceptible": 115
+        },
+        {
+          "day": 18,
+          "infected": 44,
+          "recovered": 43,
+          "susceptible": 113
+        },
+        {
+          "day": 19,
+          "infected": 40,
+          "recovered": 51,
+          "susceptible": 109
+        },
+        {
+          "day": 20,
+          "infected": 44,
+          "recovered": 55,
+          "susceptible": 101
+        },
+        {
+          "day": 21,
+          "infected": 47,
+          "recovered": 61,
+          "susceptible": 92
+        },
+        {
+          "day": 22,
+          "infected": 47,
+          "recovered": 69,
+          "susceptible": 84
+        },
+        {
+          "day": 23,
+          "infected": 48,
+          "recovered": 71,
+          "susceptible": 81
+        },
+        {
+          "day": 24,
+          "infected": 37,
+          "recovered": 83,
+          "susceptible": 80
+        },
+        {
+          "day": 25,
+          "infected": 36,
+          "recovered": 87,
+          "susceptible": 77
+        },
+        {
+          "day": 26,
+          "infected": 34,
+          "recovered": 91,
+          "susceptible": 75
+        },
+        {
+          "day": 27,
+          "infected": 32,
+          "recovered": 97,
+          "susceptible": 71
+        },
+        {
+          "day": 28,
+          "infected": 30,
+          "recovered": 105,
+          "susceptible": 65
+        },
+        {
+          "day": 29,
+          "infected": 23,
+          "recovered": 114,
+          "susceptible": 63
+        },
+        {
+          "day": 30,
+          "infected": 20,
+          "recovered": 118,
+          "susceptible": 62
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 100,
+      "input_attributes_verified": true,
+      "input_hash": "833a46af5b4ce5ecefe16be314254654311d85699ae956f94f08e661ba7aa734",
+      "model_version": "3.7.4",
+      "output_hash": "1f7069eb485d59e6b3d0fd873a88feb49e2080c43742e61242f0bf131b61385a",
+      "population": 200,
+      "region_id": "SYN-1",
+      "rng_seed": 800630098,
+      "run_id": "225fd2ca2c3336ada656",
+      "scenario": "beta-004",
+      "seed": 22,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 8,
+          "recovered": 0,
+          "susceptible": 192
+        },
+        {
+          "day": 1,
+          "infected": 10,
+          "recovered": 0,
+          "susceptible": 190
+        },
+        {
+          "day": 2,
+          "infected": 12,
+          "recovered": 0,
+          "susceptible": 188
+        },
+        {
+          "day": 3,
+          "infected": 13,
+          "recovered": 0,
+          "susceptible": 187
+        },
+        {
+          "day": 4,
+          "infected": 18,
+          "recovered": 0,
+          "susceptible": 182
+        },
+        {
+          "day": 5,
+          "infected": 24,
+          "recovered": 0,
+          "susceptible": 176
+        },
+        {
+          "day": 6,
+          "infected": 28,
+          "recovered": 2,
+          "susceptible": 170
+        },
+        {
+          "day": 7,
+          "infected": 31,
+          "recovered": 6,
+          "susceptible": 163
+        },
+        {
+          "day": 8,
+          "infected": 34,
+          "recovered": 9,
+          "susceptible": 157
+        },
+        {
+          "day": 9,
+          "infected": 38,
+          "recovered": 11,
+          "susceptible": 151
+        },
+        {
+          "day": 10,
+          "infected": 41,
+          "recovered": 14,
+          "susceptible": 145
+        },
+        {
+          "day": 11,
+          "infected": 46,
+          "recovered": 17,
+          "susceptible": 137
+        },
+        {
+          "day": 12,
+          "infected": 46,
+          "recovered": 23,
+          "susceptible": 131
+        },
+        {
+          "day": 13,
+          "infected": 51,
+          "recovered": 27,
+          "susceptible": 122
+        },
+        {
+          "day": 14,
+          "infected": 53,
+          "recovered": 30,
+          "susceptible": 117
+        },
+        {
+          "day": 15,
+          "infected": 54,
+          "recovered": 40,
+          "susceptible": 106
+        },
+        {
+          "day": 16,
+          "infected": 48,
+          "recovered": 49,
+          "susceptible": 103
+        },
+        {
+          "day": 17,
+          "infected": 50,
+          "recovered": 52,
+          "susceptible": 98
+        },
+        {
+          "day": 18,
+          "infected": 46,
+          "recovered": 60,
+          "susceptible": 94
+        },
+        {
+          "day": 19,
+          "infected": 42,
+          "recovered": 70,
+          "susceptible": 88
+        },
+        {
+          "day": 20,
+          "infected": 43,
+          "recovered": 73,
+          "susceptible": 84
+        },
+        {
+          "day": 21,
+          "infected": 33,
+          "recovered": 83,
+          "susceptible": 84
+        },
+        {
+          "day": 22,
+          "infected": 29,
+          "recovered": 91,
+          "susceptible": 80
+        },
+        {
+          "day": 23,
+          "infected": 24,
+          "recovered": 97,
+          "susceptible": 79
+        },
+        {
+          "day": 24,
+          "infected": 26,
+          "recovered": 98,
+          "susceptible": 76
+        },
+        {
+          "day": 25,
+          "infected": 24,
+          "recovered": 105,
+          "susceptible": 71
+        },
+        {
+          "day": 26,
+          "infected": 21,
+          "recovered": 108,
+          "susceptible": 71
+        },
+        {
+          "day": 27,
+          "infected": 17,
+          "recovered": 112,
+          "susceptible": 71
+        },
+        {
+          "day": 28,
+          "infected": 15,
+          "recovered": 116,
+          "susceptible": 69
+        },
+        {
+          "day": 29,
+          "infected": 12,
+          "recovered": 119,
+          "susceptible": 69
+        },
+        {
+          "day": 30,
+          "infected": 11,
+          "recovered": 121,
+          "susceptible": 68
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 100,
+      "input_attributes_verified": true,
+      "input_hash": "833a46af5b4ce5ecefe16be314254654311d85699ae956f94f08e661ba7aa734",
+      "model_version": "3.7.4",
+      "output_hash": "48ea7f19a7a8ddbde51c08c1db83ce935266fa36b59b8053a134bdb614f9e3e3",
+      "population": 200,
+      "region_id": "SYN-1",
+      "rng_seed": 1885153207,
+      "run_id": "79a3074ac09e749cd2c6",
+      "scenario": "beta-004",
+      "seed": 33,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 8,
+          "recovered": 0,
+          "susceptible": 192
+        },
+        {
+          "day": 1,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 2,
+          "infected": 9,
+          "recovered": 0,
+          "susceptible": 191
+        },
+        {
+          "day": 3,
+          "infected": 10,
+          "recovered": 0,
+          "susceptible": 190
+        },
+        {
+          "day": 4,
+          "infected": 11,
+          "recovered": 0,
+          "susceptible": 189
+        },
+        {
+          "day": 5,
+          "infected": 14,
+          "recovered": 0,
+          "susceptible": 186
+        },
+        {
+          "day": 6,
+          "infected": 18,
+          "recovered": 0,
+          "susceptible": 182
+        },
+        {
+          "day": 7,
+          "infected": 17,
+          "recovered": 4,
+          "susceptible": 179
+        },
+        {
+          "day": 8,
+          "infected": 18,
+          "recovered": 6,
+          "susceptible": 176
+        },
+        {
+          "day": 9,
+          "infected": 18,
+          "recovered": 7,
+          "susceptible": 175
+        },
+        {
+          "day": 10,
+          "infected": 17,
+          "recovered": 9,
+          "susceptible": 174
+        },
+        {
+          "day": 11,
+          "infected": 24,
+          "recovered": 9,
+          "susceptible": 167
+        },
+        {
+          "day": 12,
+          "infected": 24,
+          "recovered": 11,
+          "susceptible": 165
+        },
+        {
+          "day": 13,
+          "infected": 25,
+          "recovered": 14,
+          "susceptible": 161
+        },
+        {
+          "day": 14,
+          "infected": 24,
+          "recovered": 18,
+          "susceptible": 158
+        },
+        {
+          "day": 15,
+          "infected": 22,
+          "recovered": 23,
+          "susceptible": 155
+        },
+        {
+          "day": 16,
+          "infected": 25,
+          "recovered": 24,
+          "susceptible": 151
+        },
+        {
+          "day": 17,
+          "infected": 27,
+          "recovered": 26,
+          "susceptible": 147
+        },
+        {
+          "day": 18,
+          "infected": 28,
+          "recovered": 30,
+          "susceptible": 142
+        },
+        {
+          "day": 19,
+          "infected": 27,
+          "recovered": 33,
+          "susceptible": 140
+        },
+        {
+          "day": 20,
+          "infected": 26,
+          "recovered": 37,
+          "susceptible": 137
+        },
+        {
+          "day": 21,
+          "infected": 23,
+          "recovered": 43,
+          "susceptible": 134
+        },
+        {
+          "day": 22,
+          "infected": 23,
+          "recovered": 47,
+          "susceptible": 130
+        },
+        {
+          "day": 23,
+          "infected": 25,
+          "recovered": 49,
+          "susceptible": 126
+        },
+        {
+          "day": 24,
+          "infected": 24,
+          "recovered": 52,
+          "susceptible": 124
+        },
+        {
+          "day": 25,
+          "infected": 28,
+          "recovered": 55,
+          "susceptible": 117
+        },
+        {
+          "day": 26,
+          "infected": 33,
+          "recovered": 57,
+          "susceptible": 110
+        },
+        {
+          "day": 27,
+          "infected": 34,
+          "recovered": 59,
+          "susceptible": 107
+        },
+        {
+          "day": 28,
+          "infected": 31,
+          "recovered": 65,
+          "susceptible": 104
+        },
+        {
+          "day": 29,
+          "infected": 32,
+          "recovered": 68,
+          "susceptible": 100
+        },
+        {
+          "day": 30,
+          "infected": 33,
+          "recovered": 72,
+          "susceptible": 95
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 150,
+      "input_attributes_verified": true,
+      "input_hash": "c4fd4a1bd840e64baab7c1fcc68aa178ab328a2cb441e261fe04fe50266e02f3",
+      "model_version": "3.7.4",
+      "output_hash": "f085dbfb636eb87fd720eb4cb59708cc42b00ecf6eb0104c7878dc913aaddebd",
+      "population": 300,
+      "region_id": "SYN-2",
+      "rng_seed": 2088346682,
+      "run_id": "9f9027a4343723a9c274",
+      "scenario": "beta-002",
+      "seed": 11,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 13,
+          "recovered": 0,
+          "susceptible": 287
+        },
+        {
+          "day": 1,
+          "infected": 15,
+          "recovered": 0,
+          "susceptible": 285
+        },
+        {
+          "day": 2,
+          "infected": 17,
+          "recovered": 0,
+          "susceptible": 283
+        },
+        {
+          "day": 3,
+          "infected": 21,
+          "recovered": 0,
+          "susceptible": 279
+        },
+        {
+          "day": 4,
+          "infected": 24,
+          "recovered": 0,
+          "susceptible": 276
+        },
+        {
+          "day": 5,
+          "infected": 26,
+          "recovered": 0,
+          "susceptible": 274
+        },
+        {
+          "day": 6,
+          "infected": 29,
+          "recovered": 2,
+          "susceptible": 269
+        },
+        {
+          "day": 7,
+          "infected": 27,
+          "recovered": 7,
+          "susceptible": 266
+        },
+        {
+          "day": 8,
+          "infected": 24,
+          "recovered": 12,
+          "susceptible": 264
+        },
+        {
+          "day": 9,
+          "infected": 22,
+          "recovered": 16,
+          "susceptible": 262
+        },
+        {
+          "day": 10,
+          "infected": 25,
+          "recovered": 18,
+          "susceptible": 257
+        },
+        {
+          "day": 11,
+          "infected": 22,
+          "recovered": 22,
+          "susceptible": 256
+        },
+        {
+          "day": 12,
+          "infected": 19,
+          "recovered": 25,
+          "susceptible": 256
+        },
+        {
+          "day": 13,
+          "infected": 16,
+          "recovered": 29,
+          "susceptible": 255
+        },
+        {
+          "day": 14,
+          "infected": 18,
+          "recovered": 30,
+          "susceptible": 252
+        },
+        {
+          "day": 15,
+          "infected": 15,
+          "recovered": 33,
+          "susceptible": 252
+        },
+        {
+          "day": 16,
+          "infected": 11,
+          "recovered": 37,
+          "susceptible": 252
+        },
+        {
+          "day": 17,
+          "infected": 9,
+          "recovered": 40,
+          "susceptible": 251
+        },
+        {
+          "day": 18,
+          "infected": 7,
+          "recovered": 44,
+          "susceptible": 249
+        },
+        {
+          "day": 19,
+          "infected": 7,
+          "recovered": 44,
+          "susceptible": 249
+        },
+        {
+          "day": 20,
+          "infected": 7,
+          "recovered": 45,
+          "susceptible": 248
+        },
+        {
+          "day": 21,
+          "infected": 6,
+          "recovered": 46,
+          "susceptible": 248
+        },
+        {
+          "day": 22,
+          "infected": 5,
+          "recovered": 48,
+          "susceptible": 247
+        },
+        {
+          "day": 23,
+          "infected": 6,
+          "recovered": 48,
+          "susceptible": 246
+        },
+        {
+          "day": 24,
+          "infected": 4,
+          "recovered": 50,
+          "susceptible": 246
+        },
+        {
+          "day": 25,
+          "infected": 3,
+          "recovered": 51,
+          "susceptible": 246
+        },
+        {
+          "day": 26,
+          "infected": 3,
+          "recovered": 51,
+          "susceptible": 246
+        },
+        {
+          "day": 27,
+          "infected": 3,
+          "recovered": 51,
+          "susceptible": 246
+        },
+        {
+          "day": 28,
+          "infected": 3,
+          "recovered": 52,
+          "susceptible": 245
+        },
+        {
+          "day": 29,
+          "infected": 3,
+          "recovered": 52,
+          "susceptible": 245
+        },
+        {
+          "day": 30,
+          "infected": 1,
+          "recovered": 54,
+          "susceptible": 245
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 150,
+      "input_attributes_verified": true,
+      "input_hash": "c4fd4a1bd840e64baab7c1fcc68aa178ab328a2cb441e261fe04fe50266e02f3",
+      "model_version": "3.7.4",
+      "output_hash": "b042ff103cdb5bdcc45c58ecb83deca6a9a5287fb2d737cba932a109567c7493",
+      "population": 300,
+      "region_id": "SYN-2",
+      "rng_seed": 571571634,
+      "run_id": "66f5924a21f0519ed699",
+      "scenario": "beta-002",
+      "seed": 22,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 15,
+          "recovered": 0,
+          "susceptible": 285
+        },
+        {
+          "day": 1,
+          "infected": 16,
+          "recovered": 0,
+          "susceptible": 284
+        },
+        {
+          "day": 2,
+          "infected": 17,
+          "recovered": 0,
+          "susceptible": 283
+        },
+        {
+          "day": 3,
+          "infected": 20,
+          "recovered": 0,
+          "susceptible": 280
+        },
+        {
+          "day": 4,
+          "infected": 23,
+          "recovered": 0,
+          "susceptible": 277
+        },
+        {
+          "day": 5,
+          "infected": 25,
+          "recovered": 0,
+          "susceptible": 275
+        },
+        {
+          "day": 6,
+          "infected": 25,
+          "recovered": 2,
+          "susceptible": 273
+        },
+        {
+          "day": 7,
+          "infected": 17,
+          "recovered": 12,
+          "susceptible": 271
+        },
+        {
+          "day": 8,
+          "infected": 16,
+          "recovered": 15,
+          "susceptible": 269
+        },
+        {
+          "day": 9,
+          "infected": 17,
+          "recovered": 17,
+          "susceptible": 266
+        },
+        {
+          "day": 10,
+          "infected": 16,
+          "recovered": 19,
+          "susceptible": 265
+        },
+        {
+          "day": 11,
+          "infected": 14,
+          "recovered": 22,
+          "susceptible": 264
+        },
+        {
+          "day": 12,
+          "infected": 16,
+          "recovered": 23,
+          "susceptible": 261
+        },
+        {
+          "day": 13,
+          "infected": 16,
+          "recovered": 24,
+          "susceptible": 260
+        },
+        {
+          "day": 14,
+          "infected": 16,
+          "recovered": 26,
+          "susceptible": 258
+        },
+        {
+          "day": 15,
+          "infected": 15,
+          "recovered": 29,
+          "susceptible": 256
+        },
+        {
+          "day": 16,
+          "infected": 12,
+          "recovered": 33,
+          "susceptible": 255
+        },
+        {
+          "day": 17,
+          "infected": 13,
+          "recovered": 34,
+          "susceptible": 253
+        },
+        {
+          "day": 18,
+          "infected": 9,
+          "recovered": 38,
+          "susceptible": 253
+        },
+        {
+          "day": 19,
+          "infected": 9,
+          "recovered": 38,
+          "susceptible": 253
+        },
+        {
+          "day": 20,
+          "infected": 9,
+          "recovered": 39,
+          "susceptible": 252
+        },
+        {
+          "day": 21,
+          "infected": 8,
+          "recovered": 40,
+          "susceptible": 252
+        },
+        {
+          "day": 22,
+          "infected": 4,
+          "recovered": 44,
+          "susceptible": 252
+        },
+        {
+          "day": 23,
+          "infected": 5,
+          "recovered": 44,
+          "susceptible": 251
+        },
+        {
+          "day": 24,
+          "infected": 4,
+          "recovered": 46,
+          "susceptible": 250
+        },
+        {
+          "day": 25,
+          "infected": 3,
+          "recovered": 47,
+          "susceptible": 250
+        },
+        {
+          "day": 26,
+          "infected": 2,
+          "recovered": 48,
+          "susceptible": 250
+        },
+        {
+          "day": 27,
+          "infected": 3,
+          "recovered": 48,
+          "susceptible": 249
+        },
+        {
+          "day": 28,
+          "infected": 3,
+          "recovered": 48,
+          "susceptible": 249
+        },
+        {
+          "day": 29,
+          "infected": 3,
+          "recovered": 48,
+          "susceptible": 249
+        },
+        {
+          "day": 30,
+          "infected": 3,
+          "recovered": 48,
+          "susceptible": 249
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 150,
+      "input_attributes_verified": true,
+      "input_hash": "c4fd4a1bd840e64baab7c1fcc68aa178ab328a2cb441e261fe04fe50266e02f3",
+      "model_version": "3.7.4",
+      "output_hash": "f44f8de7dd46d2a9c6e18a6033eba00706a9db61db32ba000ae9cfec26ab8b26",
+      "population": 300,
+      "region_id": "SYN-2",
+      "rng_seed": 77570838,
+      "run_id": "d238c4deb93495fc4c71",
+      "scenario": "beta-002",
+      "seed": 33,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 14,
+          "recovered": 0,
+          "susceptible": 286
+        },
+        {
+          "day": 1,
+          "infected": 16,
+          "recovered": 0,
+          "susceptible": 284
+        },
+        {
+          "day": 2,
+          "infected": 18,
+          "recovered": 0,
+          "susceptible": 282
+        },
+        {
+          "day": 3,
+          "infected": 21,
+          "recovered": 0,
+          "susceptible": 279
+        },
+        {
+          "day": 4,
+          "infected": 25,
+          "recovered": 0,
+          "susceptible": 275
+        },
+        {
+          "day": 5,
+          "infected": 30,
+          "recovered": 0,
+          "susceptible": 270
+        },
+        {
+          "day": 6,
+          "infected": 32,
+          "recovered": 1,
+          "susceptible": 267
+        },
+        {
+          "day": 7,
+          "infected": 25,
+          "recovered": 11,
+          "susceptible": 264
+        },
+        {
+          "day": 8,
+          "infected": 25,
+          "recovered": 13,
+          "susceptible": 262
+        },
+        {
+          "day": 9,
+          "infected": 22,
+          "recovered": 17,
+          "susceptible": 261
+        },
+        {
+          "day": 10,
+          "infected": 21,
+          "recovered": 20,
+          "susceptible": 259
+        },
+        {
+          "day": 11,
+          "infected": 19,
+          "recovered": 23,
+          "susceptible": 258
+        },
+        {
+          "day": 12,
+          "infected": 15,
+          "recovered": 28,
+          "susceptible": 257
+        },
+        {
+          "day": 13,
+          "infected": 11,
+          "recovered": 33,
+          "susceptible": 256
+        },
+        {
+          "day": 14,
+          "infected": 10,
+          "recovered": 34,
+          "susceptible": 256
+        },
+        {
+          "day": 15,
+          "infected": 9,
+          "recovered": 36,
+          "susceptible": 255
+        },
+        {
+          "day": 16,
+          "infected": 9,
+          "recovered": 38,
+          "susceptible": 253
+        },
+        {
+          "day": 17,
+          "infected": 8,
+          "recovered": 39,
+          "susceptible": 253
+        },
+        {
+          "day": 18,
+          "infected": 8,
+          "recovered": 40,
+          "susceptible": 252
+        },
+        {
+          "day": 19,
+          "infected": 8,
+          "recovered": 40,
+          "susceptible": 252
+        },
+        {
+          "day": 20,
+          "infected": 6,
+          "recovered": 42,
+          "susceptible": 252
+        },
+        {
+          "day": 21,
+          "infected": 5,
+          "recovered": 43,
+          "susceptible": 252
+        },
+        {
+          "day": 22,
+          "infected": 3,
+          "recovered": 46,
+          "susceptible": 251
+        },
+        {
+          "day": 23,
+          "infected": 4,
+          "recovered": 46,
+          "susceptible": 250
+        },
+        {
+          "day": 24,
+          "infected": 3,
+          "recovered": 47,
+          "susceptible": 250
+        },
+        {
+          "day": 25,
+          "infected": 3,
+          "recovered": 47,
+          "susceptible": 250
+        },
+        {
+          "day": 26,
+          "infected": 2,
+          "recovered": 48,
+          "susceptible": 250
+        },
+        {
+          "day": 27,
+          "infected": 2,
+          "recovered": 48,
+          "susceptible": 250
+        },
+        {
+          "day": 28,
+          "infected": 2,
+          "recovered": 48,
+          "susceptible": 250
+        },
+        {
+          "day": 29,
+          "infected": 3,
+          "recovered": 48,
+          "susceptible": 249
+        },
+        {
+          "day": 30,
+          "infected": 2,
+          "recovered": 49,
+          "susceptible": 249
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 150,
+      "input_attributes_verified": true,
+      "input_hash": "c4fd4a1bd840e64baab7c1fcc68aa178ab328a2cb441e261fe04fe50266e02f3",
+      "model_version": "3.7.4",
+      "output_hash": "b4906969a6d92fa069714cbce7592c68893e0551f4a1faa43fd0e4c5f97942c6",
+      "population": 300,
+      "region_id": "SYN-2",
+      "rng_seed": 2088346682,
+      "run_id": "5a2e1896eeaa7db7259c",
+      "scenario": "beta-004",
+      "seed": 11,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 15,
+          "recovered": 0,
+          "susceptible": 285
+        },
+        {
+          "day": 1,
+          "infected": 17,
+          "recovered": 0,
+          "susceptible": 283
+        },
+        {
+          "day": 2,
+          "infected": 23,
+          "recovered": 0,
+          "susceptible": 277
+        },
+        {
+          "day": 3,
+          "infected": 29,
+          "recovered": 0,
+          "susceptible": 271
+        },
+        {
+          "day": 4,
+          "infected": 36,
+          "recovered": 0,
+          "susceptible": 264
+        },
+        {
+          "day": 5,
+          "infected": 39,
+          "recovered": 0,
+          "susceptible": 261
+        },
+        {
+          "day": 6,
+          "infected": 46,
+          "recovered": 2,
+          "susceptible": 252
+        },
+        {
+          "day": 7,
+          "infected": 51,
+          "recovered": 7,
+          "susceptible": 242
+        },
+        {
+          "day": 8,
+          "infected": 48,
+          "recovered": 16,
+          "susceptible": 236
+        },
+        {
+          "day": 9,
+          "infected": 52,
+          "recovered": 21,
+          "susceptible": 227
+        },
+        {
+          "day": 10,
+          "infected": 66,
+          "recovered": 24,
+          "susceptible": 210
+        },
+        {
+          "day": 11,
+          "infected": 70,
+          "recovered": 33,
+          "susceptible": 197
+        },
+        {
+          "day": 12,
+          "infected": 81,
+          "recovered": 37,
+          "susceptible": 182
+        },
+        {
+          "day": 13,
+          "infected": 83,
+          "recovered": 48,
+          "susceptible": 169
+        },
+        {
+          "day": 14,
+          "infected": 92,
+          "recovered": 51,
+          "susceptible": 157
+        },
+        {
+          "day": 15,
+          "infected": 93,
+          "recovered": 59,
+          "susceptible": 148
+        },
+        {
+          "day": 16,
+          "infected": 85,
+          "recovered": 73,
+          "susceptible": 142
+        },
+        {
+          "day": 17,
+          "infected": 83,
+          "recovered": 86,
+          "susceptible": 131
+        },
+        {
+          "day": 18,
+          "infected": 77,
+          "recovered": 95,
+          "susceptible": 128
+        },
+        {
+          "day": 19,
+          "infected": 71,
+          "recovered": 110,
+          "susceptible": 119
+        },
+        {
+          "day": 20,
+          "infected": 65,
+          "recovered": 123,
+          "susceptible": 112
+        },
+        {
+          "day": 21,
+          "infected": 57,
+          "recovered": 135,
+          "susceptible": 108
+        },
+        {
+          "day": 22,
+          "infected": 49,
+          "recovered": 148,
+          "susceptible": 103
+        },
+        {
+          "day": 23,
+          "infected": 49,
+          "recovered": 152,
+          "susceptible": 99
+        },
+        {
+          "day": 24,
+          "infected": 39,
+          "recovered": 164,
+          "susceptible": 97
+        },
+        {
+          "day": 25,
+          "infected": 37,
+          "recovered": 171,
+          "susceptible": 92
+        },
+        {
+          "day": 26,
+          "infected": 31,
+          "recovered": 179,
+          "susceptible": 90
+        },
+        {
+          "day": 27,
+          "infected": 27,
+          "recovered": 185,
+          "susceptible": 88
+        },
+        {
+          "day": 28,
+          "infected": 23,
+          "recovered": 190,
+          "susceptible": 87
+        },
+        {
+          "day": 29,
+          "infected": 23,
+          "recovered": 192,
+          "susceptible": 85
+        },
+        {
+          "day": 30,
+          "infected": 16,
+          "recovered": 199,
+          "susceptible": 85
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 150,
+      "input_attributes_verified": true,
+      "input_hash": "c4fd4a1bd840e64baab7c1fcc68aa178ab328a2cb441e261fe04fe50266e02f3",
+      "model_version": "3.7.4",
+      "output_hash": "267e09b7214fd0821567020852f1cecc74a2be5f421ecb9e57215684d1518e2e",
+      "population": 300,
+      "region_id": "SYN-2",
+      "rng_seed": 571571634,
+      "run_id": "2993821d7777e8a86d12",
+      "scenario": "beta-004",
+      "seed": 22,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 18,
+          "recovered": 0,
+          "susceptible": 282
+        },
+        {
+          "day": 1,
+          "infected": 20,
+          "recovered": 0,
+          "susceptible": 280
+        },
+        {
+          "day": 2,
+          "infected": 23,
+          "recovered": 0,
+          "susceptible": 277
+        },
+        {
+          "day": 3,
+          "infected": 29,
+          "recovered": 0,
+          "susceptible": 271
+        },
+        {
+          "day": 4,
+          "infected": 34,
+          "recovered": 0,
+          "susceptible": 266
+        },
+        {
+          "day": 5,
+          "infected": 43,
+          "recovered": 0,
+          "susceptible": 257
+        },
+        {
+          "day": 6,
+          "infected": 49,
+          "recovered": 2,
+          "susceptible": 249
+        },
+        {
+          "day": 7,
+          "infected": 44,
+          "recovered": 12,
+          "susceptible": 244
+        },
+        {
+          "day": 8,
+          "infected": 42,
+          "recovered": 17,
+          "susceptible": 241
+        },
+        {
+          "day": 9,
+          "infected": 46,
+          "recovered": 21,
+          "susceptible": 233
+        },
+        {
+          "day": 10,
+          "infected": 45,
+          "recovered": 28,
+          "susceptible": 227
+        },
+        {
+          "day": 11,
+          "infected": 48,
+          "recovered": 34,
+          "susceptible": 218
+        },
+        {
+          "day": 12,
+          "infected": 50,
+          "recovered": 38,
+          "susceptible": 212
+        },
+        {
+          "day": 13,
+          "infected": 48,
+          "recovered": 47,
+          "susceptible": 205
+        },
+        {
+          "day": 14,
+          "infected": 51,
+          "recovered": 49,
+          "susceptible": 200
+        },
+        {
+          "day": 15,
+          "infected": 50,
+          "recovered": 57,
+          "susceptible": 193
+        },
+        {
+          "day": 16,
+          "infected": 47,
+          "recovered": 66,
+          "susceptible": 187
+        },
+        {
+          "day": 17,
+          "infected": 50,
+          "recovered": 72,
+          "susceptible": 178
+        },
+        {
+          "day": 18,
+          "infected": 50,
+          "recovered": 80,
+          "susceptible": 170
+        },
+        {
+          "day": 19,
+          "infected": 51,
+          "recovered": 86,
+          "susceptible": 163
+        },
+        {
+          "day": 20,
+          "infected": 52,
+          "recovered": 90,
+          "susceptible": 158
+        },
+        {
+          "day": 21,
+          "infected": 54,
+          "recovered": 96,
+          "susceptible": 150
+        },
+        {
+          "day": 22,
+          "infected": 52,
+          "recovered": 107,
+          "susceptible": 141
+        },
+        {
+          "day": 23,
+          "infected": 55,
+          "recovered": 110,
+          "susceptible": 135
+        },
+        {
+          "day": 24,
+          "infected": 50,
+          "recovered": 118,
+          "susceptible": 132
+        },
+        {
+          "day": 25,
+          "infected": 40,
+          "recovered": 132,
+          "susceptible": 128
+        },
+        {
+          "day": 26,
+          "infected": 36,
+          "recovered": 136,
+          "susceptible": 128
+        },
+        {
+          "day": 27,
+          "infected": 33,
+          "recovered": 140,
+          "susceptible": 127
+        },
+        {
+          "day": 28,
+          "infected": 27,
+          "recovered": 148,
+          "susceptible": 125
+        },
+        {
+          "day": 29,
+          "infected": 22,
+          "recovered": 155,
+          "susceptible": 123
+        },
+        {
+          "day": 30,
+          "infected": 17,
+          "recovered": 162,
+          "susceptible": 121
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 150,
+      "input_attributes_verified": true,
+      "input_hash": "c4fd4a1bd840e64baab7c1fcc68aa178ab328a2cb441e261fe04fe50266e02f3",
+      "model_version": "3.7.4",
+      "output_hash": "60ff8f03120ea21ff6fedef94cb668e77ea6d779e0c381a27d53a1beceff9aef",
+      "population": 300,
+      "region_id": "SYN-2",
+      "rng_seed": 77570838,
+      "run_id": "b660ac16b12bae67bb75",
+      "scenario": "beta-004",
+      "seed": 33,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 15,
+          "recovered": 0,
+          "susceptible": 285
+        },
+        {
+          "day": 1,
+          "infected": 20,
+          "recovered": 0,
+          "susceptible": 280
+        },
+        {
+          "day": 2,
+          "infected": 25,
+          "recovered": 0,
+          "susceptible": 275
+        },
+        {
+          "day": 3,
+          "infected": 34,
+          "recovered": 0,
+          "susceptible": 266
+        },
+        {
+          "day": 4,
+          "infected": 45,
+          "recovered": 0,
+          "susceptible": 255
+        },
+        {
+          "day": 5,
+          "infected": 60,
+          "recovered": 0,
+          "susceptible": 240
+        },
+        {
+          "day": 6,
+          "infected": 70,
+          "recovered": 1,
+          "susceptible": 229
+        },
+        {
+          "day": 7,
+          "infected": 68,
+          "recovered": 13,
+          "susceptible": 219
+        },
+        {
+          "day": 8,
+          "infected": 76,
+          "recovered": 16,
+          "susceptible": 208
+        },
+        {
+          "day": 9,
+          "infected": 76,
+          "recovered": 22,
+          "susceptible": 202
+        },
+        {
+          "day": 10,
+          "infected": 82,
+          "recovered": 31,
+          "susceptible": 187
+        },
+        {
+          "day": 11,
+          "infected": 82,
+          "recovered": 43,
+          "susceptible": 175
+        },
+        {
+          "day": 12,
+          "infected": 85,
+          "recovered": 54,
+          "susceptible": 161
+        },
+        {
+          "day": 13,
+          "infected": 87,
+          "recovered": 66,
+          "susceptible": 147
+        },
+        {
+          "day": 14,
+          "infected": 89,
+          "recovered": 71,
+          "susceptible": 140
+        },
+        {
+          "day": 15,
+          "infected": 90,
+          "recovered": 84,
+          "susceptible": 126
+        },
+        {
+          "day": 16,
+          "infected": 92,
+          "recovered": 90,
+          "susceptible": 118
+        },
+        {
+          "day": 17,
+          "infected": 87,
+          "recovered": 102,
+          "susceptible": 111
+        },
+        {
+          "day": 18,
+          "infected": 89,
+          "recovered": 108,
+          "susceptible": 103
+        },
+        {
+          "day": 19,
+          "infected": 76,
+          "recovered": 125,
+          "susceptible": 99
+        },
+        {
+          "day": 20,
+          "infected": 57,
+          "recovered": 146,
+          "susceptible": 97
+        },
+        {
+          "day": 21,
+          "infected": 54,
+          "recovered": 153,
+          "susceptible": 93
+        },
+        {
+          "day": 22,
+          "infected": 39,
+          "recovered": 170,
+          "susceptible": 91
+        },
+        {
+          "day": 23,
+          "infected": 31,
+          "recovered": 181,
+          "susceptible": 88
+        },
+        {
+          "day": 24,
+          "infected": 27,
+          "recovered": 189,
+          "susceptible": 84
+        },
+        {
+          "day": 25,
+          "infected": 25,
+          "recovered": 194,
+          "susceptible": 81
+        },
+        {
+          "day": 26,
+          "infected": 23,
+          "recovered": 197,
+          "susceptible": 80
+        },
+        {
+          "day": 27,
+          "infected": 20,
+          "recovered": 202,
+          "susceptible": 78
+        },
+        {
+          "day": 28,
+          "infected": 18,
+          "recovered": 206,
+          "susceptible": 76
+        },
+        {
+          "day": 29,
+          "infected": 18,
+          "recovered": 207,
+          "susceptible": 75
+        },
+        {
+          "day": 30,
+          "infected": 13,
+          "recovered": 213,
+          "susceptible": 74
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 200,
+      "input_attributes_verified": true,
+      "input_hash": "10b550a9ec592ff4c2b7efa94ded21982d6aee2d1795f92de2fcb73671311e0a",
+      "model_version": "3.7.4",
+      "output_hash": "5609e51dd08eec4b7923a587dabcb611342069a56ebaf0d539da3cccaf85a3f3",
+      "population": 400,
+      "region_id": "SYN-3",
+      "rng_seed": 1576855796,
+      "run_id": "b9874939a075983054c0",
+      "scenario": "beta-002",
+      "seed": 11,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 26,
+          "recovered": 0,
+          "susceptible": 374
+        },
+        {
+          "day": 1,
+          "infected": 28,
+          "recovered": 0,
+          "susceptible": 372
+        },
+        {
+          "day": 2,
+          "infected": 29,
+          "recovered": 0,
+          "susceptible": 371
+        },
+        {
+          "day": 3,
+          "infected": 36,
+          "recovered": 0,
+          "susceptible": 364
+        },
+        {
+          "day": 4,
+          "infected": 42,
+          "recovered": 0,
+          "susceptible": 358
+        },
+        {
+          "day": 5,
+          "infected": 43,
+          "recovered": 1,
+          "susceptible": 356
+        },
+        {
+          "day": 6,
+          "infected": 41,
+          "recovered": 4,
+          "susceptible": 355
+        },
+        {
+          "day": 7,
+          "infected": 31,
+          "recovered": 16,
+          "susceptible": 353
+        },
+        {
+          "day": 8,
+          "infected": 24,
+          "recovered": 25,
+          "susceptible": 351
+        },
+        {
+          "day": 9,
+          "infected": 19,
+          "recovered": 30,
+          "susceptible": 351
+        },
+        {
+          "day": 10,
+          "infected": 15,
+          "recovered": 35,
+          "susceptible": 350
+        },
+        {
+          "day": 11,
+          "infected": 17,
+          "recovered": 37,
+          "susceptible": 346
+        },
+        {
+          "day": 12,
+          "infected": 14,
+          "recovered": 41,
+          "susceptible": 345
+        },
+        {
+          "day": 13,
+          "infected": 12,
+          "recovered": 45,
+          "susceptible": 343
+        },
+        {
+          "day": 14,
+          "infected": 12,
+          "recovered": 47,
+          "susceptible": 341
+        },
+        {
+          "day": 15,
+          "infected": 13,
+          "recovered": 48,
+          "susceptible": 339
+        },
+        {
+          "day": 16,
+          "infected": 13,
+          "recovered": 48,
+          "susceptible": 339
+        },
+        {
+          "day": 17,
+          "infected": 10,
+          "recovered": 51,
+          "susceptible": 339
+        },
+        {
+          "day": 18,
+          "infected": 11,
+          "recovered": 51,
+          "susceptible": 338
+        },
+        {
+          "day": 19,
+          "infected": 9,
+          "recovered": 53,
+          "susceptible": 338
+        },
+        {
+          "day": 20,
+          "infected": 8,
+          "recovered": 55,
+          "susceptible": 337
+        },
+        {
+          "day": 21,
+          "infected": 5,
+          "recovered": 58,
+          "susceptible": 337
+        },
+        {
+          "day": 22,
+          "infected": 5,
+          "recovered": 58,
+          "susceptible": 337
+        },
+        {
+          "day": 23,
+          "infected": 3,
+          "recovered": 60,
+          "susceptible": 337
+        },
+        {
+          "day": 24,
+          "infected": 3,
+          "recovered": 61,
+          "susceptible": 336
+        },
+        {
+          "day": 25,
+          "infected": 2,
+          "recovered": 62,
+          "susceptible": 336
+        },
+        {
+          "day": 26,
+          "infected": 1,
+          "recovered": 63,
+          "susceptible": 336
+        },
+        {
+          "day": 27,
+          "infected": 1,
+          "recovered": 63,
+          "susceptible": 336
+        },
+        {
+          "day": 28,
+          "infected": 1,
+          "recovered": 63,
+          "susceptible": 336
+        },
+        {
+          "day": 29,
+          "infected": 1,
+          "recovered": 63,
+          "susceptible": 336
+        },
+        {
+          "day": 30,
+          "infected": 1,
+          "recovered": 63,
+          "susceptible": 336
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 200,
+      "input_attributes_verified": true,
+      "input_hash": "10b550a9ec592ff4c2b7efa94ded21982d6aee2d1795f92de2fcb73671311e0a",
+      "model_version": "3.7.4",
+      "output_hash": "8bab697f903e848af6f0e0862088cdc00e6af06f968b0e07a236436e6249fd3e",
+      "population": 400,
+      "region_id": "SYN-3",
+      "rng_seed": 1483298342,
+      "run_id": "ae936d0c55c07e40f3fe",
+      "scenario": "beta-002",
+      "seed": 22,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 25,
+          "recovered": 0,
+          "susceptible": 375
+        },
+        {
+          "day": 1,
+          "infected": 27,
+          "recovered": 0,
+          "susceptible": 373
+        },
+        {
+          "day": 2,
+          "infected": 28,
+          "recovered": 0,
+          "susceptible": 372
+        },
+        {
+          "day": 3,
+          "infected": 31,
+          "recovered": 0,
+          "susceptible": 369
+        },
+        {
+          "day": 4,
+          "infected": 33,
+          "recovered": 0,
+          "susceptible": 367
+        },
+        {
+          "day": 5,
+          "infected": 37,
+          "recovered": 0,
+          "susceptible": 363
+        },
+        {
+          "day": 6,
+          "infected": 34,
+          "recovered": 5,
+          "susceptible": 361
+        },
+        {
+          "day": 7,
+          "infected": 34,
+          "recovered": 10,
+          "susceptible": 356
+        },
+        {
+          "day": 8,
+          "infected": 24,
+          "recovered": 20,
+          "susceptible": 356
+        },
+        {
+          "day": 9,
+          "infected": 18,
+          "recovered": 27,
+          "susceptible": 355
+        },
+        {
+          "day": 10,
+          "infected": 17,
+          "recovered": 31,
+          "susceptible": 352
+        },
+        {
+          "day": 11,
+          "infected": 18,
+          "recovered": 33,
+          "susceptible": 349
+        },
+        {
+          "day": 12,
+          "infected": 20,
+          "recovered": 34,
+          "susceptible": 346
+        },
+        {
+          "day": 13,
+          "infected": 19,
+          "recovered": 35,
+          "susceptible": 346
+        },
+        {
+          "day": 14,
+          "infected": 17,
+          "recovered": 39,
+          "susceptible": 344
+        },
+        {
+          "day": 15,
+          "infected": 13,
+          "recovered": 43,
+          "susceptible": 344
+        },
+        {
+          "day": 16,
+          "infected": 14,
+          "recovered": 44,
+          "susceptible": 342
+        },
+        {
+          "day": 17,
+          "infected": 14,
+          "recovered": 46,
+          "susceptible": 340
+        },
+        {
+          "day": 18,
+          "infected": 13,
+          "recovered": 50,
+          "susceptible": 337
+        },
+        {
+          "day": 19,
+          "infected": 12,
+          "recovered": 52,
+          "susceptible": 336
+        },
+        {
+          "day": 20,
+          "infected": 13,
+          "recovered": 54,
+          "susceptible": 333
+        },
+        {
+          "day": 21,
+          "infected": 14,
+          "recovered": 55,
+          "susceptible": 331
+        },
+        {
+          "day": 22,
+          "infected": 15,
+          "recovered": 56,
+          "susceptible": 329
+        },
+        {
+          "day": 23,
+          "infected": 18,
+          "recovered": 57,
+          "susceptible": 325
+        },
+        {
+          "day": 24,
+          "infected": 19,
+          "recovered": 59,
+          "susceptible": 322
+        },
+        {
+          "day": 25,
+          "infected": 19,
+          "recovered": 62,
+          "susceptible": 319
+        },
+        {
+          "day": 26,
+          "infected": 20,
+          "recovered": 63,
+          "susceptible": 317
+        },
+        {
+          "day": 27,
+          "infected": 16,
+          "recovered": 69,
+          "susceptible": 315
+        },
+        {
+          "day": 28,
+          "infected": 15,
+          "recovered": 70,
+          "susceptible": 315
+        },
+        {
+          "day": 29,
+          "infected": 16,
+          "recovered": 70,
+          "susceptible": 314
+        },
+        {
+          "day": 30,
+          "infected": 12,
+          "recovered": 74,
+          "susceptible": 314
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.02,
+      "female_count": 200,
+      "input_attributes_verified": true,
+      "input_hash": "10b550a9ec592ff4c2b7efa94ded21982d6aee2d1795f92de2fcb73671311e0a",
+      "model_version": "3.7.4",
+      "output_hash": "76d8936c9f982e910de93142941524f5edec9b061972af1f3758a2c19f041e55",
+      "population": 400,
+      "region_id": "SYN-3",
+      "rng_seed": 1927224098,
+      "run_id": "82dab29434f3addcbbd5",
+      "scenario": "beta-002",
+      "seed": 33,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 18,
+          "recovered": 0,
+          "susceptible": 382
+        },
+        {
+          "day": 1,
+          "infected": 19,
+          "recovered": 0,
+          "susceptible": 381
+        },
+        {
+          "day": 2,
+          "infected": 20,
+          "recovered": 0,
+          "susceptible": 380
+        },
+        {
+          "day": 3,
+          "infected": 22,
+          "recovered": 0,
+          "susceptible": 378
+        },
+        {
+          "day": 4,
+          "infected": 22,
+          "recovered": 0,
+          "susceptible": 378
+        },
+        {
+          "day": 5,
+          "infected": 24,
+          "recovered": 0,
+          "susceptible": 376
+        },
+        {
+          "day": 6,
+          "infected": 26,
+          "recovered": 3,
+          "susceptible": 371
+        },
+        {
+          "day": 7,
+          "infected": 19,
+          "recovered": 11,
+          "susceptible": 370
+        },
+        {
+          "day": 8,
+          "infected": 14,
+          "recovered": 16,
+          "susceptible": 370
+        },
+        {
+          "day": 9,
+          "infected": 12,
+          "recovered": 19,
+          "susceptible": 369
+        },
+        {
+          "day": 10,
+          "infected": 12,
+          "recovered": 19,
+          "susceptible": 369
+        },
+        {
+          "day": 11,
+          "infected": 9,
+          "recovered": 23,
+          "susceptible": 368
+        },
+        {
+          "day": 12,
+          "infected": 7,
+          "recovered": 25,
+          "susceptible": 368
+        },
+        {
+          "day": 13,
+          "infected": 4,
+          "recovered": 28,
+          "susceptible": 368
+        },
+        {
+          "day": 14,
+          "infected": 3,
+          "recovered": 29,
+          "susceptible": 368
+        },
+        {
+          "day": 15,
+          "infected": 2,
+          "recovered": 30,
+          "susceptible": 368
+        },
+        {
+          "day": 16,
+          "infected": 1,
+          "recovered": 31,
+          "susceptible": 368
+        },
+        {
+          "day": 17,
+          "infected": 1,
+          "recovered": 31,
+          "susceptible": 368
+        },
+        {
+          "day": 18,
+          "infected": 1,
+          "recovered": 31,
+          "susceptible": 368
+        },
+        {
+          "day": 19,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 20,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 21,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 22,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 23,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 24,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 25,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 26,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 27,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 28,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 29,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        },
+        {
+          "day": 30,
+          "infected": 0,
+          "recovered": 32,
+          "susceptible": 368
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 200,
+      "input_attributes_verified": true,
+      "input_hash": "10b550a9ec592ff4c2b7efa94ded21982d6aee2d1795f92de2fcb73671311e0a",
+      "model_version": "3.7.4",
+      "output_hash": "2edb59be864eebda27b143205f18a2175039bff18238827fed28784c87c01c3e",
+      "population": 400,
+      "region_id": "SYN-3",
+      "rng_seed": 1576855796,
+      "run_id": "9d33d86d5270258bf1fc",
+      "scenario": "beta-004",
+      "seed": 11,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 30,
+          "recovered": 0,
+          "susceptible": 370
+        },
+        {
+          "day": 1,
+          "infected": 35,
+          "recovered": 0,
+          "susceptible": 365
+        },
+        {
+          "day": 2,
+          "infected": 41,
+          "recovered": 0,
+          "susceptible": 359
+        },
+        {
+          "day": 3,
+          "infected": 51,
+          "recovered": 0,
+          "susceptible": 349
+        },
+        {
+          "day": 4,
+          "infected": 69,
+          "recovered": 0,
+          "susceptible": 331
+        },
+        {
+          "day": 5,
+          "infected": 75,
+          "recovered": 1,
+          "susceptible": 324
+        },
+        {
+          "day": 6,
+          "infected": 80,
+          "recovered": 4,
+          "susceptible": 316
+        },
+        {
+          "day": 7,
+          "infected": 80,
+          "recovered": 17,
+          "susceptible": 303
+        },
+        {
+          "day": 8,
+          "infected": 73,
+          "recovered": 31,
+          "susceptible": 296
+        },
+        {
+          "day": 9,
+          "infected": 73,
+          "recovered": 39,
+          "susceptible": 288
+        },
+        {
+          "day": 10,
+          "infected": 76,
+          "recovered": 51,
+          "susceptible": 273
+        },
+        {
+          "day": 11,
+          "infected": 74,
+          "recovered": 60,
+          "susceptible": 266
+        },
+        {
+          "day": 12,
+          "infected": 75,
+          "recovered": 69,
+          "susceptible": 256
+        },
+        {
+          "day": 13,
+          "infected": 71,
+          "recovered": 81,
+          "susceptible": 248
+        },
+        {
+          "day": 14,
+          "infected": 70,
+          "recovered": 91,
+          "susceptible": 239
+        },
+        {
+          "day": 15,
+          "infected": 72,
+          "recovered": 101,
+          "susceptible": 227
+        },
+        {
+          "day": 16,
+          "infected": 75,
+          "recovered": 105,
+          "susceptible": 220
+        },
+        {
+          "day": 17,
+          "infected": 66,
+          "recovered": 118,
+          "susceptible": 216
+        },
+        {
+          "day": 18,
+          "infected": 58,
+          "recovered": 131,
+          "susceptible": 211
+        },
+        {
+          "day": 19,
+          "infected": 61,
+          "recovered": 139,
+          "susceptible": 200
+        },
+        {
+          "day": 20,
+          "infected": 55,
+          "recovered": 149,
+          "susceptible": 196
+        },
+        {
+          "day": 21,
+          "infected": 53,
+          "recovered": 157,
+          "susceptible": 190
+        },
+        {
+          "day": 22,
+          "infected": 49,
+          "recovered": 167,
+          "susceptible": 184
+        },
+        {
+          "day": 23,
+          "infected": 44,
+          "recovered": 177,
+          "susceptible": 179
+        },
+        {
+          "day": 24,
+          "infected": 45,
+          "recovered": 180,
+          "susceptible": 175
+        },
+        {
+          "day": 25,
+          "infected": 42,
+          "recovered": 186,
+          "susceptible": 172
+        },
+        {
+          "day": 26,
+          "infected": 37,
+          "recovered": 192,
+          "susceptible": 171
+        },
+        {
+          "day": 27,
+          "infected": 34,
+          "recovered": 199,
+          "susceptible": 167
+        },
+        {
+          "day": 28,
+          "infected": 28,
+          "recovered": 206,
+          "susceptible": 166
+        },
+        {
+          "day": 29,
+          "infected": 24,
+          "recovered": 214,
+          "susceptible": 162
+        },
+        {
+          "day": 30,
+          "infected": 24,
+          "recovered": 216,
+          "susceptible": 160
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 200,
+      "input_attributes_verified": true,
+      "input_hash": "10b550a9ec592ff4c2b7efa94ded21982d6aee2d1795f92de2fcb73671311e0a",
+      "model_version": "3.7.4",
+      "output_hash": "11da0d8404ab7027b080b76bb556aad54d9db35ba6084eb5045f1e52da4cb029",
+      "population": 400,
+      "region_id": "SYN-3",
+      "rng_seed": 1483298342,
+      "run_id": "621ba71fb9fe3edc67af",
+      "scenario": "beta-004",
+      "seed": 22,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 30,
+          "recovered": 0,
+          "susceptible": 370
+        },
+        {
+          "day": 1,
+          "infected": 36,
+          "recovered": 0,
+          "susceptible": 364
+        },
+        {
+          "day": 2,
+          "infected": 41,
+          "recovered": 0,
+          "susceptible": 359
+        },
+        {
+          "day": 3,
+          "infected": 49,
+          "recovered": 0,
+          "susceptible": 351
+        },
+        {
+          "day": 4,
+          "infected": 62,
+          "recovered": 0,
+          "susceptible": 338
+        },
+        {
+          "day": 5,
+          "infected": 74,
+          "recovered": 0,
+          "susceptible": 326
+        },
+        {
+          "day": 6,
+          "infected": 82,
+          "recovered": 5,
+          "susceptible": 313
+        },
+        {
+          "day": 7,
+          "infected": 95,
+          "recovered": 13,
+          "susceptible": 292
+        },
+        {
+          "day": 8,
+          "infected": 88,
+          "recovered": 29,
+          "susceptible": 283
+        },
+        {
+          "day": 9,
+          "infected": 86,
+          "recovered": 40,
+          "susceptible": 274
+        },
+        {
+          "day": 10,
+          "infected": 90,
+          "recovered": 47,
+          "susceptible": 263
+        },
+        {
+          "day": 11,
+          "infected": 98,
+          "recovered": 54,
+          "susceptible": 248
+        },
+        {
+          "day": 12,
+          "infected": 104,
+          "recovered": 64,
+          "susceptible": 232
+        },
+        {
+          "day": 13,
+          "infected": 102,
+          "recovered": 80,
+          "susceptible": 218
+        },
+        {
+          "day": 14,
+          "infected": 93,
+          "recovered": 97,
+          "susceptible": 210
+        },
+        {
+          "day": 15,
+          "infected": 98,
+          "recovered": 107,
+          "susceptible": 195
+        },
+        {
+          "day": 16,
+          "infected": 90,
+          "recovered": 122,
+          "susceptible": 188
+        },
+        {
+          "day": 17,
+          "infected": 84,
+          "recovered": 135,
+          "susceptible": 181
+        },
+        {
+          "day": 18,
+          "infected": 81,
+          "recovered": 149,
+          "susceptible": 170
+        },
+        {
+          "day": 19,
+          "infected": 76,
+          "recovered": 164,
+          "susceptible": 160
+        },
+        {
+          "day": 20,
+          "infected": 68,
+          "recovered": 177,
+          "susceptible": 155
+        },
+        {
+          "day": 21,
+          "infected": 71,
+          "recovered": 183,
+          "susceptible": 146
+        },
+        {
+          "day": 22,
+          "infected": 59,
+          "recovered": 199,
+          "susceptible": 142
+        },
+        {
+          "day": 23,
+          "infected": 54,
+          "recovered": 209,
+          "susceptible": 137
+        },
+        {
+          "day": 24,
+          "infected": 45,
+          "recovered": 219,
+          "susceptible": 136
+        },
+        {
+          "day": 25,
+          "infected": 42,
+          "recovered": 224,
+          "susceptible": 134
+        },
+        {
+          "day": 26,
+          "infected": 35,
+          "recovered": 235,
+          "susceptible": 130
+        },
+        {
+          "day": 27,
+          "infected": 26,
+          "recovered": 245,
+          "susceptible": 129
+        },
+        {
+          "day": 28,
+          "infected": 20,
+          "recovered": 252,
+          "susceptible": 128
+        },
+        {
+          "day": 29,
+          "infected": 17,
+          "recovered": 258,
+          "susceptible": 125
+        },
+        {
+          "day": 30,
+          "infected": 14,
+          "recovered": 261,
+          "susceptible": 125
+        }
+      ]
+    },
+    {
+      "adapter_version": "starsim-adapter-1",
+      "beta_per_day": 0.04,
+      "female_count": 200,
+      "input_attributes_verified": true,
+      "input_hash": "10b550a9ec592ff4c2b7efa94ded21982d6aee2d1795f92de2fcb73671311e0a",
+      "model_version": "3.7.4",
+      "output_hash": "b47a586694da5acbfc31645492ca0955fd83ecc41d494e99fdd4653fd177f806",
+      "population": 400,
+      "region_id": "SYN-3",
+      "rng_seed": 1927224098,
+      "run_id": "c43d94af3040ddb357ad",
+      "scenario": "beta-004",
+      "seed": 33,
+      "trajectory": [
+        {
+          "day": 0,
+          "infected": 20,
+          "recovered": 0,
+          "susceptible": 380
+        },
+        {
+          "day": 1,
+          "infected": 23,
+          "recovered": 0,
+          "susceptible": 377
+        },
+        {
+          "day": 2,
+          "infected": 32,
+          "recovered": 0,
+          "susceptible": 368
+        },
+        {
+          "day": 3,
+          "infected": 40,
+          "recovered": 0,
+          "susceptible": 360
+        },
+        {
+          "day": 4,
+          "infected": 47,
+          "recovered": 0,
+          "susceptible": 353
+        },
+        {
+          "day": 5,
+          "infected": 57,
+          "recovered": 0,
+          "susceptible": 343
+        },
+        {
+          "day": 6,
+          "infected": 70,
+          "recovered": 3,
+          "susceptible": 327
+        },
+        {
+          "day": 7,
+          "infected": 72,
+          "recovered": 12,
+          "susceptible": 316
+        },
+        {
+          "day": 8,
+          "infected": 78,
+          "recovered": 19,
+          "susceptible": 303
+        },
+        {
+          "day": 9,
+          "infected": 77,
+          "recovered": 28,
+          "susceptible": 295
+        },
+        {
+          "day": 10,
+          "infected": 79,
+          "recovered": 34,
+          "susceptible": 287
+        },
+        {
+          "day": 11,
+          "infected": 82,
+          "recovered": 43,
+          "susceptible": 275
+        },
+        {
+          "day": 12,
+          "infected": 93,
+          "recovered": 50,
+          "susceptible": 257
+        },
+        {
+          "day": 13,
+          "infected": 84,
+          "recovered": 68,
+          "susceptible": 248
+        },
+        {
+          "day": 14,
+          "infected": 82,
+          "recovered": 78,
+          "susceptible": 240
+        },
+        {
+          "day": 15,
+          "infected": 87,
+          "recovered": 87,
+          "susceptible": 226
+        },
+        {
+          "day": 16,
+          "infected": 82,
+          "recovered": 99,
+          "susceptible": 219
+        },
+        {
+          "day": 17,
+          "infected": 79,
+          "recovered": 110,
+          "susceptible": 211
+        },
+        {
+          "day": 18,
+          "infected": 77,
+          "recovered": 122,
+          "susceptible": 201
+        },
+        {
+          "day": 19,
+          "infected": 83,
+          "recovered": 130,
+          "susceptible": 187
+        },
+        {
+          "day": 20,
+          "infected": 76,
+          "recovered": 144,
+          "susceptible": 180
+        },
+        {
+          "day": 21,
+          "infected": 65,
+          "recovered": 157,
+          "susceptible": 178
+        },
+        {
+          "day": 22,
+          "infected": 56,
+          "recovered": 170,
+          "susceptible": 174
+        },
+        {
+          "day": 23,
+          "infected": 52,
+          "recovered": 177,
+          "susceptible": 171
+        },
+        {
+          "day": 24,
+          "infected": 43,
+          "recovered": 188,
+          "susceptible": 169
+        },
+        {
+          "day": 25,
+          "infected": 35,
+          "recovered": 199,
+          "susceptible": 166
+        },
+        {
+          "day": 26,
+          "infected": 27,
+          "recovered": 209,
+          "susceptible": 164
+        },
+        {
+          "day": 27,
+          "infected": 26,
+          "recovered": 215,
+          "susceptible": 159
+        },
+        {
+          "day": 28,
+          "infected": 20,
+          "recovered": 222,
+          "susceptible": 158
+        },
+        {
+          "day": 29,
+          "infected": 19,
+          "recovered": 224,
+          "susceptible": 157
+        },
+        {
+          "day": 30,
+          "infected": 15,
+          "recovered": 228,
+          "susceptible": 157
+        }
+      ]
+    }
+  ],
+  "schema_version": "experiment-1",
+  "scientific_hash": "581abdb947cd2631f77ff5a2c754545dc64a6047821fdc240075efe95ab48356",
+  "uncertainty": "Seed variation conditional on fixed synthetic inputs; not empirical confidence intervals",
+  "verification": {
+    "conservation": true,
+    "input_attributes": true,
+    "replay": "pass"
+  }
+}

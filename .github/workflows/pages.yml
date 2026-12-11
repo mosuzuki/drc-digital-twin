@@ -21,16 +21,30 @@ jobs:
       - run: node --check web/lab.js
       - run: node --check web/dynamic.js
       - run: node --check web/dynamic-engine.js
+      - run: node --check web/platform.js
       - run: python scripts/build.py
       - run: python -m pip install shapely==2.1.2
       - run: python scripts/check_topology.py _site/adm1.geojson
+      - run: python scripts/validate_integrated.py --output /tmp/release-validation.json
+      - run: python examples/virtual_drc.py > /tmp/research-example.json
+      - run: python -m pip install playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/check_integrated_web.py --chromium '' > /tmp/ui-validation.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: interface-validation
+          path: |
+            /tmp/drc-integrated-*.png
+            /tmp/ui-validation.json
+            /tmp/release-validation.json
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: build
+    needs: [build, research-engine]
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -45,3 +59,14 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+  research-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-research.lock
+      - run: python -m pip install -r requirements-research.lock
+      - run: RUN_STARSIM_TESTS=1 python -m unittest discover -s tests -p test_integrated.py -v
