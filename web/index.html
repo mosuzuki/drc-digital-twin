@@ -6,6 +6,7 @@
     <title>Virtual DRC · Research atlas</title>
     <link rel="stylesheet" href="./style.css" />
     <script defer src="./app.js"></script>
+    <script defer src="./lab.js"></script>
   </head>
   <body>
     <header class="top">
@@ -110,7 +111,7 @@
               <div id="society-data"></div>
               <p class="note">
                 Facility listings do not establish operational status or
-                capacity. RWI is a modeled relative measure. Zone medians are
+                capacity. GRID3 reports geolocation for fewer than 40% of DHIS2-listed facilities in Kongo Central. RWI is a modeled relative measure; the DRC resource was released in April 2021, and its input observation year remains unresolved. Zone medians are
                 unweighted across source points.
               </p>
             </div>
@@ -119,14 +120,23 @@
         <section id="research">
           <h2>Research</h2>
           <div class="card detail">
-            <h3>Synthetic DRC foundations</h3>
-            <p>
-              The research database contains age–sex margins, household-size
-              margins and versioned tables for synthetic runs and households.
-              Household composition requires additional assumptions and
-              validation. Synthetic records represent hypothetical people and
-              households.
-            </p>
+            <h3>Computational Research Laboratory</h3>
+            <p class="badge">v0.3 Synthetic DRC · v0.4 laboratory foundations</p>
+            <p>Reproducible experiments in a hypothetical region. Synthetic people and households do not represent identifiable people or validated DRC household compositions.</p>
+            <p id="lab-status" role="status">Loading precomputed experiments…</p>
+            <div id="lab-content" hidden>
+              <div class="lab-controls">
+                <label>Assumed size within the 9+ category<select id="lab-tail"><option value="9">9 people</option><option value="11">11 people</option><option value="14">14 people</option></select></label>
+                <label>Random seed<select id="lab-seed"></select></label>
+              </div>
+              <div id="lab-run" aria-live="polite"></div>
+              <p class="note">Each run contains 1,000 hypothetical households. Controls use WorldPop age–sex estimates and DHS household-size percentages. Household members are randomly assigned after selecting an adult head. Kinship and realistic household composition are not modeled.</p>
+              <h3>Sensitivity across 10 seeds</h3>
+              <div id="lab-summary" class="table-scroll"></div>
+              <p class="note">Ranges describe variation across random seeds under these assumptions. They are not confidence intervals for DRC. DHS reports 28.0% female-headed households; that control is held out, not fitted.</p>
+              <details><summary>IPF benchmark · margins and joint distributions</summary><div id="lab-ipf"></div></details>
+              <p class="downloads"><a href="./laboratory.sqlite" download>Laboratory database (SQLite)</a> · <a href="./laboratory.json" download>Experiment records (JSON)</a> · <a href="./synthetic-samples.json.gz" download>Synthetic samples · seed 0 (gzip)</a></p>
+            </div>
             <p class="note">
               RWI data are licensed CC BY-NC 4.0. GRID3 and WorldPop data are CC
               BY 4.0.
@@ -146,10 +156,33 @@
             </p>
           </div>
         </section>
+        <section id="population-models">
+          <h2>Comparing population products</h2>
+          <div class="card detail">
+            <p>GRID3 v4.4 · approximately 100 m · reference years 2022–2024, versus WorldPop R2025A · approximately 1 km · 2025. Both are model estimates produced by WorldPop.</p>
+            <p class="note">GRID3 totals use v8.0 province support. The atlas assigns WorldPop grid-cell centres to v9.0 health areas. Differences combine reference year, boundary support, resolution and model assumptions.</p>
+            <div id="model-totals"></div>
+            <details><summary>Compare all 26 provinces</summary><div id="model-table" class="table-scroll"></div></details>
+            <details><summary>DHS and WorldPop age distributions</summary><div id="dhs-age-table" class="table-scroll"></div><p class="note">DHS 2023–2024 Table 2.7, de facto household population, rounded survey percentages. WorldPop 2025 model estimates. These do not share a reference period or enumeration universe.</p></details>
+          </div>
+        </section>
+        <section id="ebola-study">
+          <h2>Ebola case study · historical evidence</h2>
+          <div class="card detail">
+            <p>Three historical outbreaks, with source-specific observations from WHO, CDC and UKHSA. Reported data remain separate from the synthetic laboratory.</p>
+            <label>Historical outbreak<select id="ebola-outbreak"><option value="COD-east-2018-2020">Eastern DRC · 2018–2020</option><option value="COD-equateur-2020">Équateur · 2020</option><option value="COD-northkivu-2021">North Kivu · February–May 2021</option></select></label>
+            <div id="ebola-table" class="table-scroll"></div>
+            <p class="note">The 2018–2020 UKHSA totals differ from WHO and CDC. Differences are retained unresolved. Publisher agreement is not validation by independent case ascertainment. Death/case ratios are descriptive, unadjusted proportions.</p>
+            <p class="note">Outbreak declaration dates are distinct from onset dates and report dates. The WHO 2018–2020 page gives a 3 July 2020 data cutoff; its publication date is not verified. CDC notes cross-border cases also recorded in Uganda.</p>
+            <p><a href="./ebola.sqlite" download>Ebola evidence (SQLite)</a> · <a href="./ebola.json" download>Source records (JSON)</a></p>
+          </div>
+        </section>
         <section id="methods">
           <h2>Data &amp; Methods</h2>
           <div class="card detail">
             <div id="qa"></div>
+            <div id="phase3-qa"></div>
+            <p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-validation.md">Phase 3 validation record</a> · <a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-methods.md">Synthetic population methods and assumptions</a></p>
             <p>
               <a
                 href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase2.md"

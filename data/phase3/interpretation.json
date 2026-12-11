@@ -1,0 +1,29 @@
+{
+  "rwi": {
+    "provider": "Meta Data for Good",
+    "source_url": "https://data.humdata.org/api/3/action/package_show?id=relative-wealth-index",
+    "metadata_sha256": "7700f1339e35506c99cf19a529b546e9526b63812b2c20835130d88361dedc3a",
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "resource_url": "https://data.humdata.org/dataset/76f2a2ea-ba50-40f5-b79c-db95d668b843/resource/b5585f1a-9ef9-465e-a565-dbe53e9a69a0/download/cod_relative_wealth_index.csv",
+    "resource_created": "2021-04-08T17:41:50.723173",
+    "resource_last_modified": "2021-04-08T17:41:49.374293",
+    "resource_metadata_modified": "2026-05-26T07:37:12.760167",
+    "dataset_date": "[2021-04-01T00:00:00 TO 2023-02-17T23:59:59]",
+    "observation_year": null,
+    "interpretation": "DRC resource was released April 2021; the 2021\u20132023 dataset range covers multiple country resources. Resource creation, model-input dates and current representativeness are distinct. Unweighted spatial point median is not household-weighted wealth."
+  },
+  "health_facilities": {
+    "source_url": "https://www.arcgis.com/sharing/rest/content/items/15b283e3bd3a466a8317109f091c0963?f=json",
+    "metadata_sha256": "220f17e8a587769e3cd69c04d8ede31119059102497185ae9e4249471cdea8a6",
+    "version": "9.0",
+    "license": "CC-BY-4.0",
+    "limitations": [
+      "Provider reports geolocation for fewer than 40% of DHIS2 facilities in Kongo Central.",
+      "Some provinces rely on field records dating to 2018, without new collection.",
+      "Listing does not establish operation, beds, staffing, service readiness or absence of unlisted facilities.",
+      "Not fully validated by government authorities."
+    ]
+  },
+  "retrieved_on": "2026-12-11"
+}

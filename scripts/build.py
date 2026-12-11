@@ -156,6 +156,9 @@ def build(legacy=None):
         sys.path.insert(0, str(ROOT / "scripts"))
         from export_phase2 import export
         export(out)
+    if (ROOT / "data/phase3/lock.json").exists():
+        from export_phase3 import export as export_laboratory
+        export_laboratory(out)
     return out
 
 

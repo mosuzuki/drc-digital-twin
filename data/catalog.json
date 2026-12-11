@@ -67,5 +67,14 @@
       "kind": "estimated",
       "access": "local_review"
     }
+  },
+  "phase3": {
+    "source_manifest": "data/phase3/sources.json",
+    "input_and_output_lock": "data/phase3/lock.json",
+    "dhs_controls": "data/phase3/dhs-controls.json",
+    "interpretation": "data/phase3/interpretation.json",
+    "laboratory": "data/phase3/laboratory.json",
+    "ebola_reports": "modules/ebola/data/reports.json",
+    "methods": "docs/phase3-methods.md"
   }
 }

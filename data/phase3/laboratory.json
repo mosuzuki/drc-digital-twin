@@ -1,0 +1,929 @@
+{
+  "schema_version": 1,
+  "value_kind": "synthetic",
+  "runs": [
+    {
+      "run_id": "717a78ea25a37765",
+      "config": {
+        "households": 1000,
+        "seed": 0,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 50.0,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "d1190d12a9e4d358f944223c5871a725c29f3f94505efb81a414e7402ec2755b"
+    },
+    {
+      "run_id": "d77600b3a30d4eb0",
+      "config": {
+        "households": 1000,
+        "seed": 1,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 52.6,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "0a13a5adb7021c6af80604c16de89214e01d7e18c3a57b9928ad5a5c236114db"
+    },
+    {
+      "run_id": "481c67a31867a72e",
+      "config": {
+        "households": 1000,
+        "seed": 2,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 51.2,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "8e5c21aed6c086a9ff97b243a6b9c1a2d66d8876a37bd99676378438a23d127e"
+    },
+    {
+      "run_id": "40835860ff93b531",
+      "config": {
+        "households": 1000,
+        "seed": 3,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 49.7,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "569ffe0d2c8626232d2fde14cb13167852337666780b8b79482317014e13c3a2"
+    },
+    {
+      "run_id": "eeab593d77539ae8",
+      "config": {
+        "households": 1000,
+        "seed": 4,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 51.7,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "44cb7f2e925a792c7738ed640586910d2e970657bff44c8487661db4a0440dad"
+    },
+    {
+      "run_id": "9079c2a6c0f5e7f0",
+      "config": {
+        "households": 1000,
+        "seed": 5,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 51.2,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "5f11d0b0da1df0186666f38c073f7da5f9ea44ba1039fdc12735c5f369cf21a9"
+    },
+    {
+      "run_id": "c942c66072db6f93",
+      "config": {
+        "households": 1000,
+        "seed": 6,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 51.8,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "0e21439de83474016e72c954361bad612076d4666681f33bac8aa86418a5c1bb"
+    },
+    {
+      "run_id": "349a1f6c9024767f",
+      "config": {
+        "households": 1000,
+        "seed": 7,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 51.3,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "7976032844565267f85b3ff64ad843be305a65d45157eccdaaf79c0a321e2367"
+    },
+    {
+      "run_id": "eadd8164f49c4164",
+      "config": {
+        "households": 1000,
+        "seed": 8,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 49.6,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "7dd7c82a226092ada76db5e05968a18fb8dd82791f1384120810f3c7408eaba4"
+    },
+    {
+      "run_id": "51ba2d25fd85d5c5",
+      "config": {
+        "households": 1000,
+        "seed": 9,
+        "tail_size": 9,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5133,
+        "households": 1000,
+        "mean_household_size": 5.133,
+        "female_head_percent": 53.0,
+        "maximum_age_sex_rounding_error": 0.4964349366070451
+      },
+      "output_sha256": "7b760f842a5621af2402c4624ea5ca992330cb6978181e7efa497369a7aeb1a7"
+    },
+    {
+      "run_id": "db11c19aa73459a5",
+      "config": {
+        "households": 1000,
+        "seed": 0,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 50.2,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "ff267f0340b1e4ea134676a224227f53330e521deafc3935595f7bfe10cc34a0"
+    },
+    {
+      "run_id": "547dded5e138f01d",
+      "config": {
+        "households": 1000,
+        "seed": 1,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 51.6,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "f6c58fdded00f496625de17e94df96c02f672492d5124409f2dc95979c50be39"
+    },
+    {
+      "run_id": "bdc0c77c409d048f",
+      "config": {
+        "households": 1000,
+        "seed": 2,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 51.5,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "c6d3671042670ce9ba876f62c0123b714ef786e4ff85564f43a56bc864e391d4"
+    },
+    {
+      "run_id": "19782d1b43467b73",
+      "config": {
+        "households": 1000,
+        "seed": 3,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 50.8,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "4c86b8472e178bd8020a5bf1f314eb739cf2c5d737bdce8373b5dbf82c95bf17"
+    },
+    {
+      "run_id": "575862f7b0752e35",
+      "config": {
+        "households": 1000,
+        "seed": 4,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 52.0,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "4e3e0717ad1a7ead2737beeb74ef19b3a3ec467e7c44bc0e31081bc91c3048f5"
+    },
+    {
+      "run_id": "a3b542fdda66a28d",
+      "config": {
+        "households": 1000,
+        "seed": 5,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 50.8,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "29dce8dfd1e613392804b616323ea9f8e442ecdb9e1b4b811c405caf706d2806"
+    },
+    {
+      "run_id": "c65297f97349138a",
+      "config": {
+        "households": 1000,
+        "seed": 6,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 50.8,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "d2fb7db5dc06c22bbba6654a5d9dda3e64dc2ffe0c3c6a86b59a50ef75f29574"
+    },
+    {
+      "run_id": "08c1de111aa11eec",
+      "config": {
+        "households": 1000,
+        "seed": 7,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 49.4,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "f9b8c2af292fab649250df87a49c62d1733ac43dee4d26ecd63ce7e82a82931f"
+    },
+    {
+      "run_id": "6ddb078f6c0361dd",
+      "config": {
+        "households": 1000,
+        "seed": 8,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 49.2,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "7e4b082afd61b1b4f958ad1d5a4e5bb706c21b209a5c2b6b67c611f0e722b55b"
+    },
+    {
+      "run_id": "deab2678c77c8aba",
+      "config": {
+        "households": 1000,
+        "seed": 9,
+        "tail_size": 11,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5365,
+        "households": 1000,
+        "mean_household_size": 5.365,
+        "female_head_percent": 50.9,
+        "maximum_age_sex_rounding_error": 0.5138767393316996
+      },
+      "output_sha256": "732e494234126ef9ea0531486ee57aefdb951a6e60ab0a5c2b2c41338d569374"
+    },
+    {
+      "run_id": "f2eb4655af4618e9",
+      "config": {
+        "households": 1000,
+        "seed": 0,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 51.1,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "903e9444598627486681e134e383c7c996347b99748dbc87aede48a8b87b0dcb"
+    },
+    {
+      "run_id": "1a7049261287be9c",
+      "config": {
+        "households": 1000,
+        "seed": 1,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 51.9,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "6e8f98334793d87ef013905491cac4e86e16ea203970ad04f34e92b8e0dd8692"
+    },
+    {
+      "run_id": "7245edfc0f2c4238",
+      "config": {
+        "households": 1000,
+        "seed": 2,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 54.7,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "d91c3a4388927285572870c0ccc4dee8d21a831e1908dbfd7fc093bf3d22ff2a"
+    },
+    {
+      "run_id": "14dd93ce7c241922",
+      "config": {
+        "households": 1000,
+        "seed": 3,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 52.6,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "59f7b62500e1f479affafab5e5a0371a62ef2c89b9ad0d51db61110d8e797009"
+    },
+    {
+      "run_id": "a8243b7ff89c848e",
+      "config": {
+        "households": 1000,
+        "seed": 4,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 52.2,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "d92df40b741b24ceb60e411cb7930a9c296ca7fd1bdb2b81a572a213543a1684"
+    },
+    {
+      "run_id": "0c2afc05dd15e809",
+      "config": {
+        "households": 1000,
+        "seed": 5,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 50.1,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "dfaaae0911ba25e4c9550dc2488b9aa742e18b8d029bd8980af4d9a52e822530"
+    },
+    {
+      "run_id": "cb1ac0edaf5369c6",
+      "config": {
+        "households": 1000,
+        "seed": 6,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 51.1,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "dfc7f68a91f66a25b4646765017f17c6e4273a8eb9a65f4a096a13c371b7f32a"
+    },
+    {
+      "run_id": "19f2ad774c4de845",
+      "config": {
+        "households": 1000,
+        "seed": 7,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 48.6,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "8d886551c59835fe878e53ea71686f8a285cc5e1785353efb29774350b25b489"
+    },
+    {
+      "run_id": "564683f9e92913c8",
+      "config": {
+        "households": 1000,
+        "seed": 8,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 50.1,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "4bca64b5e09971ebde31c5b102f83d63dab70dae77f59e8d0db547d4cd3f6328"
+    },
+    {
+      "run_id": "9bc074ff1eef3143",
+      "config": {
+        "households": 1000,
+        "seed": 9,
+        "tail_size": 14,
+        "model_version": "synthetic-drc-0.3.0",
+        "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+        "region": "hypothetical-national-margin-region",
+        "value_kind": "synthetic",
+        "assumptions": [
+          "national margins transported to a hypothetical region",
+          "9+ fixed at scenario size",
+          "uniform ages within input bins; 90+ uniform 90\u201399",
+          "one adult head per household",
+          "random allocation of other members; no kinship inference"
+        ]
+      },
+      "metrics": {
+        "people": 5713,
+        "households": 1000,
+        "mean_household_size": 5.713,
+        "female_head_percent": 49.5,
+        "maximum_age_sex_rounding_error": 0.49785040663745406
+      },
+      "output_sha256": "56de9046157536bad42baa11e4e90a2f3552dfbe29a02da05a535278c8ba7632"
+    }
+  ],
+  "summary": [
+    {
+      "tail_size": 9,
+      "female_head_mean": 51.21,
+      "female_head_min": 49.6,
+      "female_head_max": 53.0,
+      "female_head_sd": 1.1580155439371265,
+      "interpretation": "seed variability under the stated model; not an empirical confidence interval"
+    },
+    {
+      "tail_size": 11,
+      "female_head_mean": 50.72,
+      "female_head_min": 49.2,
+      "female_head_max": 52.0,
+      "female_head_sd": 0.9065195959149349,
+      "interpretation": "seed variability under the stated model; not an empirical confidence interval"
+    },
+    {
+      "tail_size": 14,
+      "female_head_mean": 51.19,
+      "female_head_min": 48.6,
+      "female_head_max": 54.7,
+      "female_head_sd": 1.7571757643066523,
+      "interpretation": "seed variability under the stated model; not an empirical confidence interval"
+    }
+  ],
+  "ipf_benchmark": {
+    "truth": [
+      [
+        450,
+        550
+      ],
+      [
+        600,
+        400
+      ],
+      [
+        300,
+        700
+      ]
+    ],
+    "fits": [
+      {
+        "name": "independent_seed",
+        "seed_table": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "fitted_table": [
+          [
+            450.0,
+            550.0
+          ],
+          [
+            450.0,
+            550.0
+          ],
+          [
+            450.0,
+            550.0
+          ]
+        ],
+        "iterations": 1,
+        "marginal_residual": 0.0,
+        "joint_total_variation": 0.1
+      },
+      {
+        "name": "known_joint_seed",
+        "seed_table": [
+          [
+            450,
+            550
+          ],
+          [
+            600,
+            400
+          ],
+          [
+            300,
+            700
+          ]
+        ],
+        "fitted_table": [
+          [
+            450.0,
+            550.0
+          ],
+          [
+            600.0,
+            400.0
+          ],
+          [
+            300.0,
+            700.0
+          ]
+        ],
+        "iterations": 1,
+        "marginal_residual": 0.0,
+        "joint_total_variation": 0.0
+      }
+    ]
+  },
+  "input_hash": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421"
+}

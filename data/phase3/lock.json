@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "sha256": {
+    "data/phase3/crosswalk-candidates.json": "d94b5f4b863f8ac3947512d2c88a8676d0b1e20d86f4d9b1bb02eb7aa04aa143",
+    "data/phase3/dhs-controls.json": "df40488963b2fca32713717faa01a14c6fd72c0a46ef09cd776febf92b05e138",
+    "data/phase3/interpretation.json": "8e301b0784eb52eef8896abd76b08d385989e214403ddfcbfff94523779408dd",
+    "data/phase3/laboratory.json": "b220a45539e6d61096ea2ce6170df3b85adb5425b43bb4aa3d035bbc7948e636",
+    "data/phase3/population-comparison.json": "155d3af5bb77e798164944309990dfa6f4d533e739355d0dea94c94455c12c2e",
+    "data/phase3/samples.json.gz": "edd88c4a13be9d7ca9ada4b5d8fb89e2fee964398b1b1fc058274beb0d33f580",
+    "data/phase3/sources.json": "305687b48b0b997aa76246c6c475a9c986832274bc4ff325c168d56947b5e17d",
+    "data/phase3/topology.json": "636fbd7a09a6f58ca6d7168df762b67e6647deee028fad114d49285af0a80c10",
+    "modules/ebola/data/reports.json": "4feab4444b2cfa126acfe790dd4df2d784a79acace05cb45871589216805225f",
+    "research/synthetic.py": "f2434c308cd54223a86cacadf9c1d3f118ad68c8bfba1fa45cd0f2e6fdbf4a91",
+    "scripts/run_laboratory.py": "d52c489738eb8c4366bfd73b2b085c1733fcf5a33dd5b765dfc5e1c32757108e"
+  }
+}

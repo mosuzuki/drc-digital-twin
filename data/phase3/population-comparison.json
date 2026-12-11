@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "value_kind": "estimated",
+  "grid3_version": "4.4",
+  "grid3_release_date": "2025-12-22",
+  "grid3_boundary_version": "8.0",
+  "worldpop_version": "R2025A-UA-v1",
+  "worldpop_aggregation_boundary_version": "GRID3-9.0",
+  "provinces": [
+    {
+      "province": "Bas-Uele",
+      "province_id": "GRID3-v9-province-rWrCdr321Qu",
+      "grid3_reference_year": 2023,
+      "grid3_population": 2025455.6656532288,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 1970957.80652,
+      "relative_difference_percent": -2.6906468533169585,
+      "grid3_valid_cells": 74584,
+      "grid3_resolution_degrees": [
+        0.0008333333300000003,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Bas_Uele"
+    },
+    {
+      "province": "Equateur",
+      "province_id": "GRID3-v9-province-XjeRGfqHMrl",
+      "grid3_reference_year": 2022,
+      "grid3_population": 2739203.995709896,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 2297479.06415,
+      "relative_difference_percent": -16.12603268145489,
+      "grid3_valid_cells": 87191,
+      "grid3_resolution_degrees": [
+        0.0008333333299999998,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Equateur"
+    },
+    {
+      "province": "Haut-Katanga",
+      "province_id": "GRID3-v9-province-F9w3VW1cQmb",
+      "grid3_reference_year": 2023,
+      "grid3_population": 5490352.184736379,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 5042439.84955,
+      "relative_difference_percent": -8.158171281463716,
+      "grid3_valid_cells": 210858,
+      "grid3_resolution_degrees": [
+        0.0008333333300000001,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Haut_Katanga"
+    },
+    {
+      "province": "Haut-Lomami",
+      "province_id": "GRID3-v9-province-fEKDiQIuqeE",
+      "grid3_reference_year": 2023,
+      "grid3_population": 4225857.099583864,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3213849.94628,
+      "relative_difference_percent": -23.947973853718825,
+      "grid3_valid_cells": 123184,
+      "grid3_resolution_degrees": [
+        0.0008333333299965773,
+        0.0008333333299965775
+      ],
+      "grid3_source": "grid3-Haut_Lomami"
+    },
+    {
+      "province": "Haut-Uele",
+      "province_id": "GRID3-v9-province-wy1lwIP18SL",
+      "grid3_reference_year": 2023,
+      "grid3_population": 3422193.2208257318,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3257968.90268,
+      "relative_difference_percent": -4.798803210360714,
+      "grid3_valid_cells": 183115,
+      "grid3_resolution_degrees": [
+        0.0008333333300000002,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Haut_Uele"
+    },
+    {
+      "province": "Ituri",
+      "province_id": "GRID3-v9-province-Q4cbnIAo10f",
+      "grid3_reference_year": 2023,
+      "grid3_population": 9280219.68173647,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 6347112.25457,
+      "relative_difference_percent": -31.606012872075034,
+      "grid3_valid_cells": 435155,
+      "grid3_resolution_degrees": [
+        0.0008333333300000002,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Ituri"
+    },
+    {
+      "province": "Kasa\u00ef",
+      "province_id": "GRID3-v9-province-D15NtionqkH",
+      "grid3_reference_year": 2023,
+      "grid3_population": 4496626.456301928,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 4001771.56673,
+      "relative_difference_percent": -11.005025531493699,
+      "grid3_valid_cells": 95269,
+      "grid3_resolution_degrees": [
+        0.0008333333299965773,
+        0.0008333333299965773
+      ],
+      "grid3_source": "grid3-Kasai"
+    },
+    {
+      "province": "Kasa\u00ef-Central",
+      "province_id": "GRID3-v9-province-I8CuQpdBQfP",
+      "grid3_reference_year": 2023,
+      "grid3_population": 4744051.991854668,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 4698206.9003,
+      "relative_difference_percent": -0.9663699224498771,
+      "grid3_valid_cells": 127142,
+      "grid3_resolution_degrees": [
+        0.0008333333300000003,
+        0.0008333333300000001
+      ],
+      "grid3_source": "grid3-Kasai_Central"
+    },
+    {
+      "province": "Kasa\u00ef-Oriental",
+      "province_id": "GRID3-v9-province-fgHCmGhaP2X",
+      "grid3_reference_year": 2024,
+      "grid3_population": 3497450.282593727,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3869340.93401,
+      "relative_difference_percent": 10.633193365667426,
+      "grid3_valid_cells": 70780,
+      "grid3_resolution_degrees": [
+        0.0008333333300000005,
+        0.0008333333299999999
+      ],
+      "grid3_source": "grid3-Kasai_Oriental"
+    },
+    {
+      "province": "Kinshasa",
+      "province_id": "GRID3-v9-province-TwSa8zUu09Q",
+      "grid3_reference_year": 2023,
+      "grid3_population": 7667466.10334444,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 9518165.36127,
+      "relative_difference_percent": 24.137038664159334,
+      "grid3_valid_cells": 89741,
+      "grid3_resolution_degrees": [
+        0.0008333333299999999,
+        0.0008333333300000002
+      ],
+      "grid3_source": "grid3-Kinshasa"
+    },
+    {
+      "province": "Kongo-Central",
+      "province_id": "GRID3-v9-province-dKdrd8HqZWz",
+      "grid3_reference_year": 2023,
+      "grid3_population": 5237994.049300969,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 7239712.52818,
+      "relative_difference_percent": 38.21536374494677,
+      "grid3_valid_cells": 151493,
+      "grid3_resolution_degrees": [
+        0.00083333333,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Kongo_Central"
+    },
+    {
+      "province": "Kwango",
+      "province_id": "GRID3-v9-province-PvtAI4RUMkr",
+      "grid3_reference_year": 2023,
+      "grid3_population": 2205724.9724925756,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3078448.08421,
+      "relative_difference_percent": 39.566270618553375,
+      "grid3_valid_cells": 77524,
+      "grid3_resolution_degrees": [
+        0.0008333333300000004,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Kwango"
+    },
+    {
+      "province": "Kwilu",
+      "province_id": "GRID3-v9-province-BmKjwqc6BEw",
+      "grid3_reference_year": 2022,
+      "grid3_population": 6168713.406264842,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 7865979.86453,
+      "relative_difference_percent": 27.514107829056265,
+      "grid3_valid_cells": 200729,
+      "grid3_resolution_degrees": [
+        0.0008333333299965773,
+        0.0008333333299965773
+      ],
+      "grid3_source": "grid3-Kwilu"
+    },
+    {
+      "province": "Lomami",
+      "province_id": "GRID3-v9-province-an1cK6GbbVw",
+      "grid3_reference_year": 2022,
+      "grid3_population": 4238848.039715767,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3065106.18781,
+      "relative_difference_percent": -27.690113939174648,
+      "grid3_valid_cells": 139913,
+      "grid3_resolution_degrees": [
+        0.0008333333300000004,
+        0.0008333333300000001
+      ],
+      "grid3_source": "grid3-Lomami"
+    },
+    {
+      "province": "Lualaba",
+      "province_id": "GRID3-v9-province-dJ3v8xc6ZIK",
+      "grid3_reference_year": 2023,
+      "grid3_population": 4124838.5968916416,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 2757607.8050100002,
+      "relative_difference_percent": -33.14628584284357,
+      "grid3_valid_cells": 105519,
+      "grid3_resolution_degrees": [
+        0.0008333333300000001,
+        0.0008333333299999999
+      ],
+      "grid3_source": "grid3-Lualaba"
+    },
+    {
+      "province": "Mai-Ndombe",
+      "province_id": "GRID3-v9-province-u0vP3ZicczY",
+      "grid3_reference_year": 2024,
+      "grid3_population": 1697324.758063823,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 2681651.64436,
+      "relative_difference_percent": 57.99284324462579,
+      "grid3_valid_cells": 73752,
+      "grid3_resolution_degrees": [
+        0.0008333333299999998,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Mai_Ndombe"
+    },
+    {
+      "province": "Maniema",
+      "province_id": "GRID3-v9-province-uyuwe6bqphf",
+      "grid3_reference_year": 2022,
+      "grid3_population": 3320891.708773136,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3117750.00819,
+      "relative_difference_percent": -6.117082952343075,
+      "grid3_valid_cells": 73807,
+      "grid3_resolution_degrees": [
+        0.0008333333299965773,
+        0.0008333333299965773
+      ],
+      "grid3_source": "grid3-Maniema"
+    },
+    {
+      "province": "Mongala",
+      "province_id": "GRID3-v9-province-krWZMdwGDIf",
+      "grid3_reference_year": 2023,
+      "grid3_population": 3257204.5081630945,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 2615515.76659,
+      "relative_difference_percent": -19.7005972441987,
+      "grid3_valid_cells": 89958,
+      "grid3_resolution_degrees": [
+        0.0008333333300000001,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Mongala"
+    },
+    {
+      "province": "Nord-Kivu",
+      "province_id": "GRID3-v9-province-pIAYIpy4hiH",
+      "grid3_reference_year": 2023,
+      "grid3_population": 8624257.913129449,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 8768882.29998,
+      "relative_difference_percent": 1.6769487683152036,
+      "grid3_valid_cells": 323863,
+      "grid3_resolution_degrees": [
+        0.0008333333300000001,
+        0.0008333333300000001
+      ],
+      "grid3_source": "grid3-Nord_Kivu"
+    },
+    {
+      "province": "Nord-Ubangi",
+      "province_id": "GRID3-v9-province-iu4Zj3Zq39m",
+      "grid3_reference_year": 2023,
+      "grid3_population": 1854595.7792406082,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 1928882.4997399999,
+      "relative_difference_percent": 4.005547803511635,
+      "grid3_valid_cells": 74603,
+      "grid3_resolution_degrees": [
+        0.0008333333299999998,
+        0.0008333333299999999
+      ],
+      "grid3_source": "grid3-Nord_Ubangi"
+    },
+    {
+      "province": "Sankuru",
+      "province_id": "GRID3-v9-province-ybgmW3kIGuq",
+      "grid3_reference_year": 2022,
+      "grid3_population": 2627565.442595601,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 2597697.39686,
+      "relative_difference_percent": -1.1367193848498849,
+      "grid3_valid_cells": 68752,
+      "grid3_resolution_degrees": [
+        0.0008333333300000001,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Sankuru"
+    },
+    {
+      "province": "Sud-Kivu",
+      "province_id": "GRID3-v9-province-GnLX8MNgxZw",
+      "grid3_reference_year": 2023,
+      "grid3_population": 6149038.772120357,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 7587359.9738,
+      "relative_difference_percent": 23.390992559698415,
+      "grid3_valid_cells": 248388,
+      "grid3_resolution_degrees": [
+        0.0008333333299999995,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Sud_Kivu"
+    },
+    {
+      "province": "Sud-Ubangi",
+      "province_id": "GRID3-v9-province-JkIljbLc4Ny",
+      "grid3_reference_year": 2023,
+      "grid3_population": 2771979.4046381116,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3688104.55989,
+      "relative_difference_percent": 33.04949357556612,
+      "grid3_valid_cells": 156538,
+      "grid3_resolution_degrees": [
+        0.0008333333299965773,
+        0.0008333333299992418
+      ],
+      "grid3_source": "grid3-Sud_Ubangi"
+    },
+    {
+      "province": "Tanganyika",
+      "province_id": "GRID3-v9-province-hyvduSNKvfe",
+      "grid3_reference_year": 2023,
+      "grid3_population": 4321288.1332809925,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 3298251.20954,
+      "relative_difference_percent": -23.674351077446868,
+      "grid3_valid_cells": 139605,
+      "grid3_resolution_degrees": [
+        0.0008333333299965773,
+        0.0008333333299965775
+      ],
+      "grid3_source": "grid3-Tanganyika"
+    },
+    {
+      "province": "Tshopo",
+      "province_id": "GRID3-v9-province-mnOXJ2Oa5U7",
+      "grid3_reference_year": 2023,
+      "grid3_population": 3726882.954944849,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 4030534.00699,
+      "relative_difference_percent": 8.14758756086679,
+      "grid3_valid_cells": 94102,
+      "grid3_resolution_degrees": [
+        0.0008333333299965773,
+        0.0008333333299992418
+      ],
+      "grid3_source": "grid3-Tshopo"
+    },
+    {
+      "province": "Tshuapa",
+      "province_id": "GRID3-v9-province-ym2K6YcSNl9",
+      "grid3_reference_year": 2023,
+      "grid3_population": 1827944.0811445713,
+      "worldpop_reference_year": 2025,
+      "worldpop_population": 2408888.3915500003,
+      "relative_difference_percent": 31.781295521998103,
+      "grid3_valid_cells": 74661,
+      "grid3_resolution_degrees": [
+        0.00083333333,
+        0.00083333333
+      ],
+      "grid3_source": "grid3-Tshuapa"
+    }
+  ],
+  "grid3_mixed_year_total": 109743969.20310073,
+  "worldpop_assigned_total": 110947664.81329,
+  "limitations": [
+    "GRID3 totals sum province rasters on v8.0 support; WorldPop uses v9.0 health-area cell-centre assignment.",
+    "Reference years differ. Differences cannot be attributed to accuracy or model method alone.",
+    "GRID3 is also produced by WorldPop; products are not independent validations.",
+    "Unsettled or out-of-boundary cells are NoData in GRID3; NoData are not measured zero.",
+    "GRID3 cell uncertainty is available upstream; covariance is unavailable, so no summed confidence interval is asserted."
+  ]
+}

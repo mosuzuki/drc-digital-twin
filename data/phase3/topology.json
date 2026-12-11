@@ -1,0 +1,4182 @@
+{
+  "schema_version": 1,
+  "method": "EPSG:6933 equal-area; topology-preserving 10 m simplification before operations; diagnostic approximations, not survey accuracy",
+  "simplification_m": 10,
+  "inputs": {
+    "health_zones": "a6ce8a5c1ddc4a185262585b399569860c7b22adfb73d491860245129d8e1d04",
+    "health_areas": "23a3929b5b24a1239a541393a3f472e7724ae1d85e4afc816d912bd6216222a5"
+  },
+  "zone_overlap": {
+    "pairs": 1270,
+    "pairwise_area_km2": 8.925259201668943,
+    "pairs_over_1km2": 0,
+    "largest": [
+      {
+        "left": 478,
+        "right": 483,
+        "km2": 0.08678724910589058
+      },
+      {
+        "left": 493,
+        "right": 496,
+        "km2": 0.07806401416662218
+      },
+      {
+        "left": 493,
+        "right": 516,
+        "km2": 0.07373553756401367
+      },
+      {
+        "left": 356,
+        "right": 507,
+        "km2": 0.0653674092960059
+      },
+      {
+        "left": 487,
+        "right": 499,
+        "km2": 0.06180845201450068
+      },
+      {
+        "left": 493,
+        "right": 500,
+        "km2": 0.058370694724445185
+      },
+      {
+        "left": 410,
+        "right": 414,
+        "km2": 0.057554576340082035
+      },
+      {
+        "left": 359,
+        "right": 505,
+        "km2": 0.056531957670312646
+      },
+      {
+        "left": 473,
+        "right": 474,
+        "km2": 0.05522913010060106
+      },
+      {
+        "left": 247,
+        "right": 248,
+        "km2": 0.05269572378247333
+      },
+      {
+        "left": 347,
+        "right": 497,
+        "km2": 0.052051231413328604
+      },
+      {
+        "left": 67,
+        "right": 300,
+        "km2": 0.04973602808658273
+      },
+      {
+        "left": 346,
+        "right": 489,
+        "km2": 0.04932194914311922
+      },
+      {
+        "left": 351,
+        "right": 506,
+        "km2": 0.04871644403510906
+      },
+      {
+        "left": 505,
+        "right": 510,
+        "km2": 0.04847687535678082
+      },
+      {
+        "left": 499,
+        "right": 503,
+        "km2": 0.04839375478509425
+      },
+      {
+        "left": 486,
+        "right": 501,
+        "km2": 0.04791210344194016
+      },
+      {
+        "left": 82,
+        "right": 484,
+        "km2": 0.04591960173362407
+      },
+      {
+        "left": 475,
+        "right": 480,
+        "km2": 0.04560704121975084
+      },
+      {
+        "left": 412,
+        "right": 516,
+        "km2": 0.042202631189574534
+      }
+    ]
+  },
+  "area_overlap": {
+    "pairs": 18422,
+    "pairwise_area_km2": 48.40863123986271,
+    "pairs_over_1km2": 0,
+    "largest": [
+      {
+        "left": 7101,
+        "right": 7132,
+        "km2": 0.09062988750613905
+      },
+      {
+        "left": 6905,
+        "right": 7146,
+        "km2": 0.07507519440314021
+      },
+      {
+        "left": 6710,
+        "right": 7043,
+        "km2": 0.06925372788207379
+      },
+      {
+        "left": 4390,
+        "right": 4540,
+        "km2": 0.06712746746842191
+      },
+      {
+        "left": 7052,
+        "right": 7232,
+        "km2": 0.05891515342407821
+      },
+      {
+        "left": 7232,
+        "right": 7413,
+        "km2": 0.056048824668588876
+      },
+      {
+        "left": 5501,
+        "right": 5532,
+        "km2": 0.054964469743490216
+      },
+      {
+        "left": 5572,
+        "right": 5598,
+        "km2": 0.05333544612392687
+      },
+      {
+        "left": 1296,
+        "right": 1370,
+        "km2": 0.05187607009826867
+      },
+      {
+        "left": 7103,
+        "right": 7142,
+        "km2": 0.05053581264911019
+      },
+      {
+        "left": 6575,
+        "right": 6686,
+        "km2": 0.04931934601499483
+      },
+      {
+        "left": 5713,
+        "right": 6026,
+        "km2": 0.04874635180566991
+      },
+      {
+        "left": 7213,
+        "right": 7237,
+        "km2": 0.048650741446947206
+      },
+      {
+        "left": 1360,
+        "right": 1422,
+        "km2": 0.047719362459584885
+      },
+      {
+        "left": 7004,
+        "right": 7029,
+        "km2": 0.04732961602540838
+      },
+      {
+        "left": 7062,
+        "right": 7110,
+        "km2": 0.04728968961467007
+      },
+      {
+        "left": 6959,
+        "right": 7171,
+        "km2": 0.04630767011760366
+      },
+      {
+        "left": 7139,
+        "right": 7160,
+        "km2": 0.04557228736706246
+      },
+      {
+        "left": 4685,
+        "right": 4939,
+        "km2": 0.043919739773944595
+      },
+      {
+        "left": 6229,
+        "right": 7043,
+        "km2": 0.043604050208364914
+      }
+    ]
+  },
+  "coverage": {
+    "gap_km2": 61.34364784293611,
+    "excess_km2": 27.0623013979609,
+    "zones_gap_over_1km2": 0,
+    "zones_excess_over_1km2": 0,
+    "by_zone": [
+      {
+        "zone_id": "BU_tZm8gm0Xw7",
+        "name": "Aketi",
+        "gap_km2": 0.12823922720414802,
+        "excess_km2": 0.09976614384372093,
+        "zone_km2": 14541.674543623938
+      },
+      {
+        "zone_id": "BU_ger1bMICqJ",
+        "name": "Ango",
+        "gap_km2": 0.054947591592874746,
+        "excess_km2": 0.05448607841411093,
+        "zone_km2": 33545.78219547146
+      },
+      {
+        "zone_id": "BU_IunRTgW6ml",
+        "name": "Bili",
+        "gap_km2": 0.007897651856644886,
+        "excess_km2": 0.0035549139292941757,
+        "zone_km2": 17376.05105368464
+      },
+      {
+        "zone_id": "BU_x4ZI1WbGIm",
+        "name": "Bondo",
+        "gap_km2": 0.01629967432128257,
+        "excess_km2": 0.025280184176598882,
+        "zone_km2": 14963.686257011112
+      },
+      {
+        "zone_id": "BU_QIRIYrKCq3",
+        "name": "Buta",
+        "gap_km2": 0.06186846378451579,
+        "excess_km2": 0.029990437542998984,
+        "zone_km2": 9905.674275564708
+      },
+      {
+        "zone_id": "BU_oXfA9prAW3",
+        "name": "Ganga",
+        "gap_km2": 0.009895705092209899,
+        "excess_km2": 0.005824987667414353,
+        "zone_km2": 9146.005997978706
+      },
+      {
+        "zone_id": "BU_NRJ1C7ZHoY",
+        "name": "Likati",
+        "gap_km2": 0.06362689606868,
+        "excess_km2": 0.027430127524445045,
+        "zone_km2": 11524.595051166487
+      },
+      {
+        "zone_id": "BU_M6BO6oDSW8",
+        "name": "Monga",
+        "gap_km2": 0.04927855775454162,
+        "excess_km2": 0.022197339309274918,
+        "zone_km2": 6735.5766161295005
+      },
+      {
+        "zone_id": "BU_uIx35TNmus",
+        "name": "Poko",
+        "gap_km2": 0.06199194176311044,
+        "excess_km2": 0.07812572447469793,
+        "zone_km2": 18980.093156799736
+      },
+      {
+        "zone_id": "BU_rXkhiP5aE3",
+        "name": "Titule",
+        "gap_km2": 0.011460012336249834,
+        "excess_km2": 0.006557479223745047,
+        "zone_km2": 8706.500647373825
+      },
+      {
+        "zone_id": "BU_Cvsrm8AwFJ",
+        "name": "Viadana",
+        "gap_km2": 0.027991525311524646,
+        "excess_km2": 0.01260991109140905,
+        "zone_km2": 3778.8174244687775
+      },
+      {
+        "zone_id": "rxk1YvYKi7j",
+        "name": "Basankusu",
+        "gap_km2": 0.334326169446543,
+        "excess_km2": 0.11876221507138965,
+        "zone_km2": 11001.118259985624
+      },
+      {
+        "zone_id": "NMRFBOfk41A",
+        "name": "Bikoro",
+        "gap_km2": 0.16015455259742614,
+        "excess_km2": 0.09707366596715687,
+        "zone_km2": 3950.233136617813
+      },
+      {
+        "zone_id": "MMnBp2lllhf",
+        "name": "Bolenge",
+        "gap_km2": 0.1307822508116138,
+        "excess_km2": 0.09611934847147907,
+        "zone_km2": 1472.249030399669
+      },
+      {
+        "zone_id": "lW6uPgrLYfi",
+        "name": "Bolomba",
+        "gap_km2": 0.30505936958488417,
+        "excess_km2": 0.2210864880424469,
+        "zone_km2": 13135.635760905747
+      },
+      {
+        "zone_id": "dseqqnd0Nuw",
+        "name": "Bomongo",
+        "gap_km2": 0.19232934245118208,
+        "excess_km2": 0.09359596524267022,
+        "zone_km2": 9052.076471170569
+      },
+      {
+        "zone_id": "gcWEhRl00iJ",
+        "name": "Djombo",
+        "gap_km2": 0.18398573736883067,
+        "excess_km2": 0.039153175563535494,
+        "zone_km2": 4365.153093124679
+      },
+      {
+        "zone_id": "QltsFPvfG7J",
+        "name": "Iboko",
+        "gap_km2": 0.10955528042845032,
+        "excess_km2": 0.02300366215035919,
+        "zone_km2": 2953.4521391576804
+      },
+      {
+        "zone_id": "ER2ozdS2Ysm",
+        "name": "Ingende",
+        "gap_km2": 0.2811352283432471,
+        "excess_km2": 0.06000114660241005,
+        "zone_km2": 5799.609809178703
+      },
+      {
+        "zone_id": "p40o8g3kdQL",
+        "name": "Irebu",
+        "gap_km2": 0.051987702064986735,
+        "excess_km2": 0.026733321547101913,
+        "zone_km2": 2334.1338153932743
+      },
+      {
+        "zone_id": "N1S6mK9QTE5",
+        "name": "Lilanga Bobangi",
+        "gap_km2": 0.14445425247535082,
+        "excess_km2": 0.08885515704630174,
+        "zone_km2": 5295.570506838336
+      },
+      {
+        "zone_id": "CeO42blQ92C",
+        "name": "Lotumbe",
+        "gap_km2": 0.25489181428100904,
+        "excess_km2": 0.1082377777470927,
+        "zone_km2": 9956.202433674376
+      },
+      {
+        "zone_id": "hH0vfyk0M5B",
+        "name": "Lukolela",
+        "gap_km2": 0.08828488503774741,
+        "excess_km2": 0.019268709123047633,
+        "zone_km2": 6979.624359721616
+      },
+      {
+        "zone_id": "nXXpnAQ8M3v",
+        "name": "Makanza",
+        "gap_km2": 0.30712467369255103,
+        "excess_km2": 0.15486682409436706,
+        "zone_km2": 8614.057657420555
+      },
+      {
+        "zone_id": "pBzecjfopeA",
+        "name": "Mampoko",
+        "gap_km2": 0.18613639072382834,
+        "excess_km2": 0.07170502744926628,
+        "zone_km2": 4391.089193308656
+      },
+      {
+        "zone_id": "DmRUZqBRNzB",
+        "name": "Mbandaka",
+        "gap_km2": 0.06876529162862181,
+        "excess_km2": 0.050712204599615195,
+        "zone_km2": 1519.8159167517308
+      },
+      {
+        "zone_id": "FXSygz18Lfk",
+        "name": "Monieka",
+        "gap_km2": 0.20416591701878342,
+        "excess_km2": 0.11688863733829814,
+        "zone_km2": 7169.378193973125
+      },
+      {
+        "zone_id": "Tt7ZtAGLNOp",
+        "name": "Ntondo",
+        "gap_km2": 0.0801800278085796,
+        "excess_km2": 0.03371483662014674,
+        "zone_km2": 3254.956877994354
+      },
+      {
+        "zone_id": "J0LvPM9HPVN",
+        "name": "Wangata",
+        "gap_km2": 0.01873155790385932,
+        "excess_km2": 0.006733892245881356,
+        "zone_km2": 199.2431208584757
+      },
+      {
+        "zone_id": "NR5cDy2jhiJ",
+        "name": "Kambove",
+        "gap_km2": 0.05312293224531818,
+        "excess_km2": 0.03151320157175257,
+        "zone_km2": 2641.077939316166
+      },
+      {
+        "zone_id": "bAFJ18IAf2S",
+        "name": "Kapolowe",
+        "gap_km2": 0.0843743930448891,
+        "excess_km2": 0.023763759361946735,
+        "zone_km2": 5544.5407317002355
+      },
+      {
+        "zone_id": "Q22qlkhPQDO",
+        "name": "Kikula",
+        "gap_km2": 0.02867726749287193,
+        "excess_km2": 0.011351489452390428,
+        "zone_km2": 44.535381056683846
+      },
+      {
+        "zone_id": "Kth7MQGYcrE",
+        "name": "Kilela Balanda",
+        "gap_km2": 0.06316529654666168,
+        "excess_km2": 0.040032273363424645,
+        "zone_km2": 13655.032264796217
+      },
+      {
+        "zone_id": "fQLRnttyYlx",
+        "name": "Likasi",
+        "gap_km2": 0.01918261664868688,
+        "excess_km2": 0.010833288194425352,
+        "zone_km2": 47.02383689894493
+      },
+      {
+        "zone_id": "rYWmyhhl1LP",
+        "name": "Mitwaba",
+        "gap_km2": 0.09898313806283521,
+        "excess_km2": 0.021638964751177263,
+        "zone_km2": 9741.231606386738
+      },
+      {
+        "zone_id": "qzQdkny6PZ4",
+        "name": "Mufunga Sampwe",
+        "gap_km2": 0.10063365070230007,
+        "excess_km2": 0.02732376128330053,
+        "zone_km2": 15586.934048116887
+      },
+      {
+        "zone_id": "EofZhh5yYMG",
+        "name": "Panda",
+        "gap_km2": 0.035824815371018025,
+        "excess_km2": 0.0209174049253337,
+        "zone_km2": 157.50768842457083
+      },
+      {
+        "zone_id": "GpdRlogsSiE",
+        "name": "Kafubu",
+        "gap_km2": 0.06725351969239182,
+        "excess_km2": 0.02452316936751087,
+        "zone_km2": 7690.915080637954
+      },
+      {
+        "zone_id": "uocpzPZHiEo",
+        "name": "Kamalondo",
+        "gap_km2": 0.004405523810003249,
+        "excess_km2": 0.005809641040338651,
+        "zone_km2": 1.3625894591533005
+      },
+      {
+        "zone_id": "zMfBT8xVQeH",
+        "name": "Kampemba",
+        "gap_km2": 0.03143032485257542,
+        "excess_km2": 0.015589261224670138,
+        "zone_km2": 44.18608765180158
+      },
+      {
+        "zone_id": "Vue5tcMpaGh",
+        "name": "Kasenga",
+        "gap_km2": 0.033623499179358245,
+        "excess_km2": 0.012009205372986722,
+        "zone_km2": 7294.170544770604
+      },
+      {
+        "zone_id": "OcTqzK4K1RV",
+        "name": "Kashobwe",
+        "gap_km2": 0.02517925862789214,
+        "excess_km2": 0.02478216841747067,
+        "zone_km2": 4515.032224190584
+      },
+      {
+        "zone_id": "nhdQUgOeBQU",
+        "name": "Katuba",
+        "gap_km2": 0.011729730790018838,
+        "excess_km2": 0.002694578510264495,
+        "zone_km2": 6.967917403746595
+      },
+      {
+        "zone_id": "IOin37HS2Wz",
+        "name": "Kenya",
+        "gap_km2": 0.04953992437675079,
+        "excess_km2": 0.012720185921541435,
+        "zone_km2": 78.8743412615559
+      },
+      {
+        "zone_id": "iHmCGdXARXG",
+        "name": "Kilwa",
+        "gap_km2": 0.09251553138943046,
+        "excess_km2": 0.06757318567830775,
+        "zone_km2": 11655.655579683564
+      },
+      {
+        "zone_id": "ZMH0kkBQFs9",
+        "name": "Kipushi",
+        "gap_km2": 0.04817162269262793,
+        "excess_km2": 0.03903298190366558,
+        "zone_km2": 2625.8309752330815
+      },
+      {
+        "zone_id": "QA2FRWLQqWE",
+        "name": "Kisanga",
+        "gap_km2": 0.04424084021875476,
+        "excess_km2": 0.027421852853163977,
+        "zone_km2": 160.34721993684113
+      },
+      {
+        "zone_id": "sAsXOxkBdrE",
+        "name": "Kowe",
+        "gap_km2": 0.002779533739558453,
+        "excess_km2": 0.004053866632186068,
+        "zone_km2": 2.0949893346441666
+      },
+      {
+        "zone_id": "H8vCqAKUlyX",
+        "name": "Lubumbashi",
+        "gap_km2": 0.05109088128351154,
+        "excess_km2": 0.021028266886584913,
+        "zone_km2": 143.25686614964224
+      },
+      {
+        "zone_id": "nNFVLFmkaAz",
+        "name": "Lukafu",
+        "gap_km2": 0.09281264091366803,
+        "excess_km2": 0.03095543685683419,
+        "zone_km2": 12013.15722791315
+      },
+      {
+        "zone_id": "QteKQ66ixqO",
+        "name": "Mumbunda",
+        "gap_km2": 0.046085752607647024,
+        "excess_km2": 0.0197094797747639,
+        "zone_km2": 126.91656835406509
+      },
+      {
+        "zone_id": "fdlN13eHB5u",
+        "name": "Pweto",
+        "gap_km2": 0.06789552539494256,
+        "excess_km2": 0.025277084865346796,
+        "zone_km2": 9717.198701609781
+      },
+      {
+        "zone_id": "YFSLTwHFlOk",
+        "name": "Ruashi",
+        "gap_km2": 0.04808725500877413,
+        "excess_km2": 0.024487137964434188,
+        "zone_km2": 109.6579618093636
+      },
+      {
+        "zone_id": "CSwaGvyMS6Z",
+        "name": "Sakania",
+        "gap_km2": 0.07270684667762872,
+        "excess_km2": 0.046093115671936226,
+        "zone_km2": 19716.50128848929
+      },
+      {
+        "zone_id": "BdGu22qs6aS",
+        "name": "Tshamilemba",
+        "gap_km2": 0.05331800974620545,
+        "excess_km2": 0.013748837644425735,
+        "zone_km2": 18.87751179824962
+      },
+      {
+        "zone_id": "uIuYpiQm6m8",
+        "name": "Vangu",
+        "gap_km2": 0.006469400235618949,
+        "excess_km2": 0.0062628919422144215,
+        "zone_km2": 17.60483443238971
+      },
+      {
+        "zone_id": "glucPFMOELN",
+        "name": "Bukama",
+        "gap_km2": 0.16458810754407285,
+        "excess_km2": 0.0429605302679185,
+        "zone_km2": 5102.910077223342
+      },
+      {
+        "zone_id": "FWbGIJwFtFw",
+        "name": "Butumba",
+        "gap_km2": 0.050002427612761406,
+        "excess_km2": 0.026641435489567773,
+        "zone_km2": 4968.374707273697
+      },
+      {
+        "zone_id": "BU8zas1K8mi",
+        "name": "Kabondo Dianda",
+        "gap_km2": 0.053896769605785766,
+        "excess_km2": 0.03469191952042025,
+        "zone_km2": 4336.0484047134605
+      },
+      {
+        "zone_id": "qZdoTKoMddO",
+        "name": "Kinkondja",
+        "gap_km2": 0.05944607205784878,
+        "excess_km2": 0.021567920031492414,
+        "zone_km2": 4348.108129575125
+      },
+      {
+        "zone_id": "QZr08cvgmWI",
+        "name": "Lwamba",
+        "gap_km2": 0.09057095751143915,
+        "excess_km2": 0.010951059390264447,
+        "zone_km2": 4651.293198047249
+      },
+      {
+        "zone_id": "N3b4xbGIP6r",
+        "name": "Malemba Nkulu",
+        "gap_km2": 0.07768165471581483,
+        "excess_km2": 0.005735111567944624,
+        "zone_km2": 1911.9984043227798
+      },
+      {
+        "zone_id": "XdR0dqdFNt4",
+        "name": "Mukanga",
+        "gap_km2": 0.06884806522674669,
+        "excess_km2": 0.020894838952373478,
+        "zone_km2": 4087.1657399259525
+      },
+      {
+        "zone_id": "hdDyVXgN46J",
+        "name": "Mulongo",
+        "gap_km2": 0.11506299974771088,
+        "excess_km2": 0.045458782414749876,
+        "zone_km2": 4262.1300491867705
+      },
+      {
+        "zone_id": "OyzUIt0IaeY",
+        "name": "Baka",
+        "gap_km2": 0.012140727321876781,
+        "excess_km2": 0.005086237310865144,
+        "zone_km2": 197.0892941521749
+      },
+      {
+        "zone_id": "kWcBPRsa7lA",
+        "name": "Kabongo",
+        "gap_km2": 0.1964210420377598,
+        "excess_km2": 0.040237635805853385,
+        "zone_km2": 9511.7166181818
+      },
+      {
+        "zone_id": "T0YXktZkPCF",
+        "name": "Kamina",
+        "gap_km2": 0.09319782959266379,
+        "excess_km2": 0.024065325045512537,
+        "zone_km2": 9756.602555915839
+      },
+      {
+        "zone_id": "guov7iiEM6c",
+        "name": "Kaniama",
+        "gap_km2": 0.19872312755224478,
+        "excess_km2": 0.11791550237388311,
+        "zone_km2": 13292.160890912837
+      },
+      {
+        "zone_id": "RonTeRt1of5",
+        "name": "Kayamba",
+        "gap_km2": 0.07864184232021876,
+        "excess_km2": 0.045376983997941225,
+        "zone_km2": 2978.166204133689
+      },
+      {
+        "zone_id": "i1aUdilicx5",
+        "name": "Kinda",
+        "gap_km2": 0.1359222334524931,
+        "excess_km2": 0.1022869230801406,
+        "zone_km2": 16004.579090304833
+      },
+      {
+        "zone_id": "mSpktJNvGmQ",
+        "name": "Kitenge",
+        "gap_km2": 0.1693180664865436,
+        "excess_km2": 0.11627118608295926,
+        "zone_km2": 8421.017756063737
+      },
+      {
+        "zone_id": "cgc7FkCPcKb",
+        "name": "Songa",
+        "gap_km2": 0.0973484238793582,
+        "excess_km2": 0.03383060008907066,
+        "zone_km2": 15384.989521981233
+      },
+      {
+        "zone_id": "HU_8tDUOqw2rG",
+        "name": "Aba",
+        "gap_km2": 0.027246082120894632,
+        "excess_km2": 0.010833144178630957,
+        "zone_km2": 3341.9541525784434
+      },
+      {
+        "zone_id": "HU_4tjl3IRnb4",
+        "name": "Boma Mangbetu",
+        "gap_km2": 0.01669163917346249,
+        "excess_km2": 0.0038898872892189477,
+        "zone_km2": 1527.9303058686169
+      },
+      {
+        "zone_id": "HU_CRsa2F8I9k",
+        "name": "Doruma",
+        "gap_km2": 0.023421589533908813,
+        "excess_km2": 0.019523917036308545,
+        "zone_km2": 13376.489580479922
+      },
+      {
+        "zone_id": "HU_qJrzPxMhiB",
+        "name": "Dungu",
+        "gap_km2": 0.08216275289435927,
+        "excess_km2": 0.036369262592575495,
+        "zone_km2": 18883.105842330926
+      },
+      {
+        "zone_id": "HU_jKJ6SVmSlR",
+        "name": "Faradje",
+        "gap_km2": 0.0813367914420564,
+        "excess_km2": 0.05978587792506902,
+        "zone_km2": 5870.8739025256455
+      },
+      {
+        "zone_id": "HU_Ejhh9ORsiq",
+        "name": "Gombari",
+        "gap_km2": 0.028612887366528953,
+        "excess_km2": 0.021175892871579668,
+        "zone_km2": 8992.920757878032
+      },
+      {
+        "zone_id": "HU_MW2Rp9DBQz",
+        "name": "Isiro",
+        "gap_km2": 0.02023891557625735,
+        "excess_km2": 0.014518094391700705,
+        "zone_km2": 3260.098627684608
+      },
+      {
+        "zone_id": "HU_Ot4YDRkZjT",
+        "name": "Niangara",
+        "gap_km2": 0.03497759713412201,
+        "excess_km2": 0.015687425107146425,
+        "zone_km2": 9749.168655968882
+      },
+      {
+        "zone_id": "HU_wc0uWanbb2",
+        "name": "Pawa",
+        "gap_km2": 0.012075236938515881,
+        "excess_km2": 0.006542205810195768,
+        "zone_km2": 1838.5361898968183
+      },
+      {
+        "zone_id": "HU_3c40JIFcIv",
+        "name": "Rungu",
+        "gap_km2": 0.022237501789569313,
+        "excess_km2": 0.007196669987473005,
+        "zone_km2": 4936.915017326705
+      },
+      {
+        "zone_id": "HU_TdjRjkMPMy",
+        "name": "Wamba",
+        "gap_km2": 0.0799665655427508,
+        "excess_km2": 0.04000408493727826,
+        "zone_km2": 6811.681408921961
+      },
+      {
+        "zone_id": "HU_j5bnGFLmqp",
+        "name": "Makoro",
+        "gap_km2": 0.06385770784689078,
+        "excess_km2": 0.022066166756846795,
+        "zone_km2": 3999.482021060083
+      },
+      {
+        "zone_id": "HU_5nN79QqhTh",
+        "name": "Watsa",
+        "gap_km2": 0.07390807260035115,
+        "excess_km2": 0.03400612162791612,
+        "zone_km2": 7185.302246224038
+      },
+      {
+        "zone_id": "QAjDPUD5eCo",
+        "name": "Adi",
+        "gap_km2": 0.16203425131954716,
+        "excess_km2": 0.04365406421484576,
+        "zone_km2": 1073.3420582494568
+      },
+      {
+        "zone_id": "CLboGR4F3lj",
+        "name": "Adja",
+        "gap_km2": 0.09807460742994958,
+        "excess_km2": 0.027905803231842597,
+        "zone_km2": 699.494139011322
+      },
+      {
+        "zone_id": "yKlg7zZ2xlH",
+        "name": "Angumu",
+        "gap_km2": 0.07062693185098172,
+        "excess_km2": 0.031350363782349164,
+        "zone_km2": 248.30047698602
+      },
+      {
+        "zone_id": "fM8IqjhdeyL",
+        "name": "Ariwara",
+        "gap_km2": 0.11391562561076554,
+        "excess_km2": 0.05946120437722117,
+        "zone_km2": 675.4671438731002
+      },
+      {
+        "zone_id": "v8PqffapuVl",
+        "name": "Aru",
+        "gap_km2": 0.11178144992828777,
+        "excess_km2": 0.04415515442427371,
+        "zone_km2": 969.6733550932181
+      },
+      {
+        "zone_id": "DFcltLEKLxj",
+        "name": "Aungba",
+        "gap_km2": 0.1547177922358184,
+        "excess_km2": 0.08549270667645185,
+        "zone_km2": 1268.2600591205778
+      },
+      {
+        "zone_id": "yS0pmMtanuT",
+        "name": "Biringi",
+        "gap_km2": 0.1716183730151029,
+        "excess_km2": 0.07272994163769887,
+        "zone_km2": 2204.7512420309063
+      },
+      {
+        "zone_id": "SkEKQLSulmp",
+        "name": "Kambala",
+        "gap_km2": 0.10900108853197853,
+        "excess_km2": 0.057207369504778005,
+        "zone_km2": 1238.034613226001
+      },
+      {
+        "zone_id": "n1N4M95juaC",
+        "name": "Laybo",
+        "gap_km2": 0.13493528658838283,
+        "excess_km2": 0.05395224897214066,
+        "zone_km2": 1367.492232067253
+      },
+      {
+        "zone_id": "qqGoQGSp1Dw",
+        "name": "Logo",
+        "gap_km2": 0.10616009898729026,
+        "excess_km2": 0.05020206148868782,
+        "zone_km2": 389.5053648394896
+      },
+      {
+        "zone_id": "seNn0NUsKYn",
+        "name": "Mahagi",
+        "gap_km2": 0.07375956929151874,
+        "excess_km2": 0.04387101630379589,
+        "zone_km2": 366.6053348515764
+      },
+      {
+        "zone_id": "gyRgzU4sTgY",
+        "name": "Nyarambe",
+        "gap_km2": 0.0830269151922577,
+        "excess_km2": 0.018894337164616037,
+        "zone_km2": 483.8836302003484
+      },
+      {
+        "zone_id": "a2aJcbwnjoK",
+        "name": "Rimba",
+        "gap_km2": 0.11781411033475081,
+        "excess_km2": 0.06383556383762837,
+        "zone_km2": 468.7590134365361
+      },
+      {
+        "zone_id": "Uc3GqWS8C0w",
+        "name": "Bambu",
+        "gap_km2": 0.07149160585882203,
+        "excess_km2": 0.027106881586532447,
+        "zone_km2": 469.2730178561681
+      },
+      {
+        "zone_id": "rLadlFjzCh7",
+        "name": "Boga",
+        "gap_km2": 0.03723934217676912,
+        "excess_km2": 0.027890936138269113,
+        "zone_km2": 986.866094175382
+      },
+      {
+        "zone_id": "GPi6i83o7l6",
+        "name": "Bunia",
+        "gap_km2": 0.04446049418103438,
+        "excess_km2": 0.013751067855799841,
+        "zone_km2": 117.38252975649006
+      },
+      {
+        "zone_id": "ApdB8z3Wrxt",
+        "name": "Damas",
+        "gap_km2": 0.07847657707386259,
+        "excess_km2": 0.0363443073124954,
+        "zone_km2": 1788.000151795063
+      },
+      {
+        "zone_id": "OIhgsXcZf6x",
+        "name": "Drodro",
+        "gap_km2": 0.07065095100276186,
+        "excess_km2": 0.026889894091848648,
+        "zone_km2": 582.355886789944
+      },
+      {
+        "zone_id": "FDNwbfrJhkA",
+        "name": "Fataki",
+        "gap_km2": 0.058155663926437735,
+        "excess_km2": 0.027427786584257253,
+        "zone_km2": 417.1098750549561
+      },
+      {
+        "zone_id": "X8zFJ7DJlRD",
+        "name": "Gety",
+        "gap_km2": 0.08952238185060962,
+        "excess_km2": 0.014923315888189181,
+        "zone_km2": 1722.3812775621566
+      },
+      {
+        "zone_id": "mgcXmrrvCZr",
+        "name": "Jiba",
+        "gap_km2": 0.06728606187544506,
+        "excess_km2": 0.03348845131808246,
+        "zone_km2": 348.026636069558
+      },
+      {
+        "zone_id": "sbyWSsdZ3tj",
+        "name": "Kilo",
+        "gap_km2": 0.03164987010262993,
+        "excess_km2": 0.012786810205534509,
+        "zone_km2": 414.2475230955798
+      },
+      {
+        "zone_id": "i2mtQy4nTmD",
+        "name": "Komanda",
+        "gap_km2": 0.08578209995037855,
+        "excess_km2": 0.02556489888289231,
+        "zone_km2": 3201.091608428798
+      },
+      {
+        "zone_id": "K0KK2tBPIRA",
+        "name": "Linga",
+        "gap_km2": 0.07073043765102725,
+        "excess_km2": 0.022899796528159783,
+        "zone_km2": 416.5736776109854
+      },
+      {
+        "zone_id": "xGWcGHazqtw",
+        "name": "Lita",
+        "gap_km2": 0.04634270874599009,
+        "excess_km2": 0.015275746697882843,
+        "zone_km2": 492.3176758423208
+      },
+      {
+        "zone_id": "xp3Y1OXHZLj",
+        "name": "Lolwa",
+        "gap_km2": 0.06240396970854787,
+        "excess_km2": 0.012248314353652527,
+        "zone_km2": 4637.519907254445
+      },
+      {
+        "zone_id": "RjHZChl5gJQ",
+        "name": "Mambasa",
+        "gap_km2": 0.16059253741539656,
+        "excess_km2": 0.023211459940692722,
+        "zone_km2": 16071.789299213533
+      },
+      {
+        "zone_id": "YpXUkTbtAPA",
+        "name": "Mandima",
+        "gap_km2": 0.11746527674306886,
+        "excess_km2": 0.059779234777896845,
+        "zone_km2": 6224.805191727974
+      },
+      {
+        "zone_id": "YTZmP8g33YJ",
+        "name": "Mangala",
+        "gap_km2": 0.059374949536175246,
+        "excess_km2": 0.026608188951451964,
+        "zone_km2": 558.0268014292693
+      },
+      {
+        "zone_id": "nv8tx681Gjd",
+        "name": "Mongbwalu",
+        "gap_km2": 0.08654051162903018,
+        "excess_km2": 0.019074771728871735,
+        "zone_km2": 3194.099070030349
+      },
+      {
+        "zone_id": "tWlaqwSUheI",
+        "name": "Nia Nia",
+        "gap_km2": 0.1174995223289617,
+        "excess_km2": 0.057929809792121395,
+        "zone_km2": 7483.038272105916
+      },
+      {
+        "zone_id": "TCE5waEW7Fi",
+        "name": "Nizi",
+        "gap_km2": 0.025469899835065257,
+        "excess_km2": 0.019362197047328715,
+        "zone_km2": 192.977945194697
+      },
+      {
+        "zone_id": "mGTaa8TFifO",
+        "name": "Nyankunde",
+        "gap_km2": 0.052388539098161185,
+        "excess_km2": 0.013230625740389185,
+        "zone_km2": 1054.9789873085388
+      },
+      {
+        "zone_id": "hWMdKGgsAIz",
+        "name": "Rethy",
+        "gap_km2": 0.10041334320843541,
+        "excess_km2": 0.042044319419277436,
+        "zone_km2": 668.8202521642063
+      },
+      {
+        "zone_id": "vPxN2nZnBXK",
+        "name": "Rwampara",
+        "gap_km2": 0.05768928503402336,
+        "excess_km2": 0.050094822171363684,
+        "zone_km2": 629.1417308221817
+      },
+      {
+        "zone_id": "rhj4btTd3i0",
+        "name": "Tchomia",
+        "gap_km2": 0.04980616133947839,
+        "excess_km2": 0.027579150630537973,
+        "zone_km2": 363.3730552111747
+      },
+      {
+        "zone_id": "tTRg4cT07K7",
+        "name": "Bulape",
+        "gap_km2": 0.05088746550644088,
+        "excess_km2": 0.041455733516886445,
+        "zone_km2": 6031.732684249565
+      },
+      {
+        "zone_id": "Z3lr3MOHNLH",
+        "name": "Dekese",
+        "gap_km2": 0.15908688731742088,
+        "excess_km2": 0.04346087554935873,
+        "zone_km2": 26483.574639452392
+      },
+      {
+        "zone_id": "g9sayFS8d1p",
+        "name": "Ilebo",
+        "gap_km2": 0.04461843517266273,
+        "excess_km2": 0.022277661628641594,
+        "zone_km2": 752.130304182527
+      },
+      {
+        "zone_id": "y1bSl3YWtJm",
+        "name": "Kakenge",
+        "gap_km2": 0.12731250921318918,
+        "excess_km2": 0.04276420450470489,
+        "zone_km2": 3755.567036412989
+      },
+      {
+        "zone_id": "d9la4YKNnto",
+        "name": "Luebo",
+        "gap_km2": 0.1558310714986774,
+        "excess_km2": 0.0653117195951303,
+        "zone_km2": 5332.691993026341
+      },
+      {
+        "zone_id": "vy2yqOs0J70",
+        "name": "Mikope",
+        "gap_km2": 0.09176506558007981,
+        "excess_km2": 0.01638746632939433,
+        "zone_km2": 10798.917411370127
+      },
+      {
+        "zone_id": "qdhh0JFWiW2",
+        "name": "Mushenge",
+        "gap_km2": 0.08489858108105498,
+        "excess_km2": 0.02907844951940993,
+        "zone_km2": 6823.306636158851
+      },
+      {
+        "zone_id": "dw1XnGf2aaU",
+        "name": "Mweka",
+        "gap_km2": 0.03213384155726641,
+        "excess_km2": 0.01897311084540228,
+        "zone_km2": 3177.467385622997
+      },
+      {
+        "zone_id": "phRBB1s5LJX",
+        "name": "Ndjoko Mpunda",
+        "gap_km2": 0.07930897480321293,
+        "excess_km2": 0.03367157303547681,
+        "zone_km2": 3042.8126977840384
+      },
+      {
+        "zone_id": "bNFyJIkjMdY",
+        "name": "Banga Lubaka",
+        "gap_km2": 0.07770084285570462,
+        "excess_km2": 0.03586288914747411,
+        "zone_km2": 4368.169254024617
+      },
+      {
+        "zone_id": "jCOBMIbRlMV",
+        "name": "Kalonda Ouest",
+        "gap_km2": 0.06976223399795191,
+        "excess_km2": 0.05153871624808205,
+        "zone_km2": 2907.8436712591274
+      },
+      {
+        "zone_id": "BTGp4czwZRN",
+        "name": "Kamonia",
+        "gap_km2": 0.07351932228905686,
+        "excess_km2": 0.028590286210256746,
+        "zone_km2": 4305.946785182951
+      },
+      {
+        "zone_id": "j6OryFADgoN",
+        "name": "Kamwesha",
+        "gap_km2": 0.20573165124232204,
+        "excess_km2": 0.05806074048273867,
+        "zone_km2": 4759.517215285755
+      },
+      {
+        "zone_id": "YyPtkSv7bB3",
+        "name": "Kanzala",
+        "gap_km2": 0.051245800063786665,
+        "excess_km2": 0.016261212486120998,
+        "zone_km2": 508.3054166840594
+      },
+      {
+        "zone_id": "IDFKkakVBRc",
+        "name": "Kitangwa",
+        "gap_km2": 0.09480215690985017,
+        "excess_km2": 0.0399269985902464,
+        "zone_km2": 7876.823466748018
+      },
+      {
+        "zone_id": "g0UqlSRyINa",
+        "name": "Mutena",
+        "gap_km2": 0.08914945773157805,
+        "excess_km2": 0.04409276324388142,
+        "zone_km2": 2636.300977144028
+      },
+      {
+        "zone_id": "ilgYm3DfbGP",
+        "name": "Nyanga",
+        "gap_km2": 0.035329570585464785,
+        "excess_km2": 0.03168511282013509,
+        "zone_km2": 1911.421817448451
+      },
+      {
+        "zone_id": "rsaI3zncNG9",
+        "name": "Tshikapa",
+        "gap_km2": 0.046106102731447614,
+        "excess_km2": 0.028914492472922763,
+        "zone_km2": 1988.7396602239182
+      },
+      {
+        "zone_id": "HYPBUncgldT",
+        "name": "Bena Leka",
+        "gap_km2": 0.14228099117765455,
+        "excess_km2": 0.07970020979449567,
+        "zone_km2": 4268.641539091046
+      },
+      {
+        "zone_id": "CXIGn9khu8A",
+        "name": "Bena Tshadi",
+        "gap_km2": 0.08481982343186985,
+        "excess_km2": 0.0034218058922016715,
+        "zone_km2": 2968.230431755115
+      },
+      {
+        "zone_id": "FwiMpLozKls",
+        "name": "Bilomba",
+        "gap_km2": 0.13627846150905212,
+        "excess_km2": 0.05987401034408154,
+        "zone_km2": 1273.2831722402568
+      },
+      {
+        "zone_id": "MlE1k08houk",
+        "name": "Bobozo",
+        "gap_km2": 0.009510789604939276,
+        "excess_km2": 0.017180146873825804,
+        "zone_km2": 55.61476584050938
+      },
+      {
+        "zone_id": "Al39AWPqFCc",
+        "name": "Bunkonde",
+        "gap_km2": 0.11667536918221506,
+        "excess_km2": 0.06238944417215577,
+        "zone_km2": 1482.080495517718
+      },
+      {
+        "zone_id": "F8Spet7wqMK",
+        "name": "Demba",
+        "gap_km2": 0.16985077550816344,
+        "excess_km2": 0.05724493143721478,
+        "zone_km2": 3189.9701133207277
+      },
+      {
+        "zone_id": "kye1r2XW3YV",
+        "name": "Dibaya",
+        "gap_km2": 0.09953534838687877,
+        "excess_km2": 0.04000112698629584,
+        "zone_km2": 1457.5276723494258
+      },
+      {
+        "zone_id": "m2DHxGhogWK",
+        "name": "Kananga",
+        "gap_km2": 0.04350308192222995,
+        "excess_km2": 0.024511115609470134,
+        "zone_km2": 344.1635704713671
+      },
+      {
+        "zone_id": "Ko8qaFXjOIM",
+        "name": "Katende",
+        "gap_km2": 0.1373476169365633,
+        "excess_km2": 0.04804607554076576,
+        "zone_km2": 3576.6214479667256
+      },
+      {
+        "zone_id": "dwBRSfVBpk6",
+        "name": "Katoka",
+        "gap_km2": 0.016839551019727284,
+        "excess_km2": 0.008529137691611564,
+        "zone_km2": 37.86221780348296
+      },
+      {
+        "zone_id": "ZIEdn6Pptv7",
+        "name": "Lubondaie",
+        "gap_km2": 0.0953014946887721,
+        "excess_km2": 0.05439577135527279,
+        "zone_km2": 1967.1046630090177
+      },
+      {
+        "zone_id": "FTamklKvHl5",
+        "name": "Lubunga",
+        "gap_km2": 0.06404674729974705,
+        "excess_km2": 0.009623934105078476,
+        "zone_km2": 2212.7016521152727
+      },
+      {
+        "zone_id": "SAt8yoeSMjD",
+        "name": "Lukonga",
+        "gap_km2": 0.03993352274530133,
+        "excess_km2": 0.040007906668078345,
+        "zone_km2": 533.1127218741321
+      },
+      {
+        "zone_id": "csMZZqDFCvW",
+        "name": "Mikalayi",
+        "gap_km2": 0.17851457890322642,
+        "excess_km2": 0.042657172437441514,
+        "zone_km2": 3578.852374617231
+      },
+      {
+        "zone_id": "Ied3F9RYVfg",
+        "name": "Muetshi",
+        "gap_km2": 0.12493993993091423,
+        "excess_km2": 0.02920469970051312,
+        "zone_km2": 3277.9622496085476
+      },
+      {
+        "zone_id": "QtlqWolz843",
+        "name": "Mutoto",
+        "gap_km2": 0.12535660137472987,
+        "excess_km2": 0.058478670442820034,
+        "zone_km2": 1730.9632638031694
+      },
+      {
+        "zone_id": "mixGG8ryrT9",
+        "name": "Ndekesha",
+        "gap_km2": 0.18954411520906816,
+        "excess_km2": 0.043912555111096256,
+        "zone_km2": 3306.7365431853063
+      },
+      {
+        "zone_id": "wq3tWiKJkNr",
+        "name": "Ndesha",
+        "gap_km2": 0.015486977640182822,
+        "excess_km2": 0.012197304334437133,
+        "zone_km2": 101.11537811718038
+      },
+      {
+        "zone_id": "U6rNBblejC5",
+        "name": "Tshikaji",
+        "gap_km2": 0.048624222671777885,
+        "excess_km2": 0.02309036987699159,
+        "zone_km2": 439.44791146821177
+      },
+      {
+        "zone_id": "k3UBz1nclY7",
+        "name": "Tshikula",
+        "gap_km2": 0.09017170758179553,
+        "excess_km2": 0.023192485414725177,
+        "zone_km2": 1980.2990788176726
+      },
+      {
+        "zone_id": "r9jRmNpYalx",
+        "name": "Kalomba",
+        "gap_km2": 0.09375744624081277,
+        "excess_km2": 0.04025118972592835,
+        "zone_km2": 1347.1571119153948
+      },
+      {
+        "zone_id": "lRLzCt3aMHM",
+        "name": "Luambo",
+        "gap_km2": 0.18756694222555972,
+        "excess_km2": 0.05498325525139799,
+        "zone_km2": 4418.111078683469
+      },
+      {
+        "zone_id": "etpyShZCZEs",
+        "name": "Luiza",
+        "gap_km2": 0.16189739737483072,
+        "excess_km2": 0.06733487363413194,
+        "zone_km2": 3535.010490922099
+      },
+      {
+        "zone_id": "hi9gSpIVzai",
+        "name": "Masuika",
+        "gap_km2": 0.13327063138729917,
+        "excess_km2": 0.0691498556349694,
+        "zone_km2": 2211.2469224468086
+      },
+      {
+        "zone_id": "AH4FtBD4MqK",
+        "name": "Tshibala",
+        "gap_km2": 0.1840686436974903,
+        "excess_km2": 0.09747690062946322,
+        "zone_km2": 2415.580554631597
+      },
+      {
+        "zone_id": "OxPPcQLweov",
+        "name": "Yangala",
+        "gap_km2": 0.3374480781442647,
+        "excess_km2": 0.09579129654322419,
+        "zone_km2": 5529.722618708196
+      },
+      {
+        "zone_id": "pzMw9DUQ6An",
+        "name": "Bibanga",
+        "gap_km2": 0.08383474678951898,
+        "excess_km2": 0.045680028191128305,
+        "zone_km2": 1501.9346915380538
+      },
+      {
+        "zone_id": "xx5xiY5vVBa",
+        "name": "Bipemba",
+        "gap_km2": 0.019250851326721444,
+        "excess_km2": 0.005889565827034157,
+        "zone_km2": 11.459775114911208
+      },
+      {
+        "zone_id": "ZxyZ7L3ynso",
+        "name": "Bonzola",
+        "gap_km2": 0.020923187458964192,
+        "excess_km2": 0.006250288811196157,
+        "zone_km2": 28.584253442631326
+      },
+      {
+        "zone_id": "GZJ4wCF5dr8",
+        "name": "Cilundu",
+        "gap_km2": 0.04437142329793496,
+        "excess_km2": 0.018443783857297003,
+        "zone_km2": 1244.4264847207833
+      },
+      {
+        "zone_id": "EpoRodQJ1La",
+        "name": "Citenge",
+        "gap_km2": 0.032836399642835884,
+        "excess_km2": 0.005303507334719141,
+        "zone_km2": 225.08911254872575
+      },
+      {
+        "zone_id": "Z5I1TvCKVcG",
+        "name": "Dibindi",
+        "gap_km2": 0.014332147866851733,
+        "excess_km2": 0.0052508555582486,
+        "zone_km2": 4.735145966131619
+      },
+      {
+        "zone_id": "f1b3q0aLFzW",
+        "name": "Diulu",
+        "gap_km2": 0.022949079077960274,
+        "excess_km2": 0.007466554010033174,
+        "zone_km2": 8.860797075587344
+      },
+      {
+        "zone_id": "k7iudxSjdn7",
+        "name": "Kabeya Kamwanga",
+        "gap_km2": 0.016330218585660992,
+        "excess_km2": 0.0048110078314216285,
+        "zone_km2": 2568.2142559764466
+      },
+      {
+        "zone_id": "HN9etyIXrEE",
+        "name": "Kansele",
+        "gap_km2": 0.02222769155131664,
+        "excess_km2": 0.003302571732315343,
+        "zone_km2": 4.168385540378389
+      },
+      {
+        "zone_id": "w9GBwODOJNY",
+        "name": "Kasansa",
+        "gap_km2": 0.06011456365363549,
+        "excess_km2": 0.043713233569625705,
+        "zone_km2": 1330.2001347858604
+      },
+      {
+        "zone_id": "FvSLntNvpao",
+        "name": "Lubilanji",
+        "gap_km2": 0.013815451255758693,
+        "excess_km2": 0.0057083677410912125,
+        "zone_km2": 4.108302735954189
+      },
+      {
+        "zone_id": "ucEXrvC3lau",
+        "name": "Lukelenge",
+        "gap_km2": 0.023041800353042534,
+        "excess_km2": 0.010911732288404943,
+        "zone_km2": 18.340446849082777
+      },
+      {
+        "zone_id": "vyzwR6KnN2M",
+        "name": "Miabi",
+        "gap_km2": 0.014292716677190337,
+        "excess_km2": 0.004903261921166822,
+        "zone_km2": 580.2741501057876
+      },
+      {
+        "zone_id": "v4bwDhzBFks",
+        "name": "Mpokolo",
+        "gap_km2": 0.032371333124975074,
+        "excess_km2": 0.005856601346100366,
+        "zone_km2": 39.66552529266203
+      },
+      {
+        "zone_id": "L4fvzJb0ijt",
+        "name": "Mukumbi",
+        "gap_km2": 0.04721755403141957,
+        "excess_km2": 0.01849258639124924,
+        "zone_km2": 1042.8535606486832
+      },
+      {
+        "zone_id": "HllryitwQ4u",
+        "name": "Muya",
+        "gap_km2": 0.014254958621075594,
+        "excess_km2": 0.012659364211422613,
+        "zone_km2": 9.194903173205194
+      },
+      {
+        "zone_id": "amSVlGShY91",
+        "name": "Nzaba",
+        "gap_km2": 0.021465635278522757,
+        "excess_km2": 0.007423561442451152,
+        "zone_km2": 37.69172938166299
+      },
+      {
+        "zone_id": "sxo8WzGfbXk",
+        "name": "Tshilenge",
+        "gap_km2": 0.03727788314141314,
+        "excess_km2": 0.010344226623387362,
+        "zone_km2": 548.50758757584
+      },
+      {
+        "zone_id": "PuF5BL8Npna",
+        "name": "Tshishimbi",
+        "gap_km2": 0.012254185885749063,
+        "excess_km2": 0.022885939864740013,
+        "zone_km2": 563.822183812383
+      },
+      {
+        "zone_id": "sZ2goXLKmQX",
+        "name": "Bumbu",
+        "gap_km2": 0.019687501299246565,
+        "excess_km2": 0.0051231535538124465,
+        "zone_km2": 4.508698636349467
+      },
+      {
+        "zone_id": "D1jF9OzETge",
+        "name": "Kalamu 1",
+        "gap_km2": 0.012295744187613922,
+        "excess_km2": 0.010730139720492212,
+        "zone_km2": 3.826264010962916
+      },
+      {
+        "zone_id": "Z3DMBdrM8Df",
+        "name": "Kalamu 2",
+        "gap_km2": 0.006351759058550771,
+        "excess_km2": 0.009116104233667316,
+        "zone_km2": 2.1045765288204623
+      },
+      {
+        "zone_id": "TuzDrpZ9zzl",
+        "name": "Kasa Vubu",
+        "gap_km2": 0.007826347934603168,
+        "excess_km2": 0.003245372353296592,
+        "zone_km2": 3.3371723235000967
+      },
+      {
+        "zone_id": "NwNyAitXVsr",
+        "name": "Kingabwa",
+        "gap_km2": 0.015138764221841735,
+        "excess_km2": 0.019754769078653818,
+        "zone_km2": 10.809654331610645
+      },
+      {
+        "zone_id": "Vv9L3W7VMrX",
+        "name": "Kisenso",
+        "gap_km2": 0.0243969558446875,
+        "excess_km2": 0.008101129530469962,
+        "zone_km2": 15.508700750104651
+      },
+      {
+        "zone_id": "tCLXgZBBLQ0",
+        "name": "Lemba",
+        "gap_km2": 0.02402806024162628,
+        "excess_km2": 0.013117592119159877,
+        "zone_km2": 14.248866675565253
+      },
+      {
+        "zone_id": "JhJFxKnFvmJ",
+        "name": "Limete",
+        "gap_km2": 0.02430658161366726,
+        "excess_km2": 0.006926460286531475,
+        "zone_km2": 12.291343624021177
+      },
+      {
+        "zone_id": "SqWL31RNyKx",
+        "name": "Makala",
+        "gap_km2": 0.019112456323625498,
+        "excess_km2": 0.008070747446952473,
+        "zone_km2": 5.1859856479683035
+      },
+      {
+        "zone_id": "UrJlHRGZGGJ",
+        "name": "Matete",
+        "gap_km2": 0.009753729863069938,
+        "excess_km2": 0.006598340643254111,
+        "zone_km2": 4.741773998684272
+      },
+      {
+        "zone_id": "vvrhCzWzc0J",
+        "name": "Ngaba",
+        "gap_km2": 0.006947463477180408,
+        "excess_km2": 0.0044797564044126645,
+        "zone_km2": 2.848382110833785
+      },
+      {
+        "zone_id": "LSvg2jR0rEQ",
+        "name": "Ngiri Ngiri",
+        "gap_km2": 0.0065820659713241615,
+        "excess_km2": 0.0025403621096757615,
+        "zone_km2": 2.9382360439595874
+      },
+      {
+        "zone_id": "QzpHCAKe31e",
+        "name": "Biyela",
+        "gap_km2": 0.013012550503714353,
+        "excess_km2": 0.004575411774307505,
+        "zone_km2": 22.47496578477186
+      },
+      {
+        "zone_id": "wTaqhPcijDM",
+        "name": "Kikimi",
+        "gap_km2": 0.009303389056441723,
+        "excess_km2": 0.008614756485234507,
+        "zone_km2": 15.99029190805017
+      },
+      {
+        "zone_id": "cycttnJlR4L",
+        "name": "Kimbanseke",
+        "gap_km2": 0.022897066734673274,
+        "excess_km2": 0.0072114805803104,
+        "zone_km2": 21.4751993994373
+      },
+      {
+        "zone_id": "ZTt8HbFGrY4",
+        "name": "Kingasani",
+        "gap_km2": 0.01886355956571477,
+        "excess_km2": 0.0020232093967923644,
+        "zone_km2": 4.603620509431249
+      },
+      {
+        "zone_id": "tkbMhp2kIT2",
+        "name": "Maluku 1",
+        "gap_km2": 0.1115634709797975,
+        "excess_km2": 0.05935015145117744,
+        "zone_km2": 2997.136207167968
+      },
+      {
+        "zone_id": "nq4LAyXUm8a",
+        "name": "Maluku 2",
+        "gap_km2": 0.12094168194874287,
+        "excess_km2": 0.05728653460037924,
+        "zone_km2": 5151.757402757282
+      },
+      {
+        "zone_id": "F0zQH8NbaIx",
+        "name": "Masina 1",
+        "gap_km2": 0.02440395029047463,
+        "excess_km2": 0.0030771691282155253,
+        "zone_km2": 7.710284399337514
+      },
+      {
+        "zone_id": "hL8oJfWHx3g",
+        "name": "Masina 2",
+        "gap_km2": 0.010781863321830348,
+        "excess_km2": 0.007700442579135954,
+        "zone_km2": 6.986957515623204
+      },
+      {
+        "zone_id": "rK2ODHilbAP",
+        "name": "Ndjili",
+        "gap_km2": 0.02087311812443513,
+        "excess_km2": 0.007751601113012418,
+        "zone_km2": 9.258447628909007
+      },
+      {
+        "zone_id": "m0D9iUAjJ1G",
+        "name": "Nsele",
+        "gap_km2": 0.06331922341131574,
+        "excess_km2": 0.0439846309748511,
+        "zone_km2": 1337.6974557460592
+      },
+      {
+        "zone_id": "BjbUZ5acV7t",
+        "name": "Bandalungwa",
+        "gap_km2": 0.014884031752437967,
+        "excess_km2": 0.006101626175287645,
+        "zone_km2": 4.28190839541518
+      },
+      {
+        "zone_id": "uw3SOxNTDP4",
+        "name": "Barumbu",
+        "gap_km2": 0.004588596072880271,
+        "excess_km2": 0.005971317123245177,
+        "zone_km2": 3.8851527174968488
+      },
+      {
+        "zone_id": "ShcGSNMpF7z",
+        "name": "Binza Meteo",
+        "gap_km2": 0.02601719718018286,
+        "excess_km2": 0.00855880385916059,
+        "zone_km2": 31.056703865860875
+      },
+      {
+        "zone_id": "m5B0okd0KaZ",
+        "name": "Binza Ozone",
+        "gap_km2": 0.028815793592021268,
+        "excess_km2": 0.009702401062221151,
+        "zone_km2": 32.658055669590055
+      },
+      {
+        "zone_id": "L3vMLScAbZ6",
+        "name": "Gombe",
+        "gap_km2": 0.018871703123964315,
+        "excess_km2": 0.008319971135839049,
+        "zone_km2": 12.56669848732584
+      },
+      {
+        "zone_id": "xZy8t34pvs6",
+        "name": "Kinshasa",
+        "gap_km2": 0.008996948036500665,
+        "excess_km2": 0.002721059328992049,
+        "zone_km2": 3.0938629569760616
+      },
+      {
+        "zone_id": "oeP2sQLMCuy",
+        "name": "Kintambo",
+        "gap_km2": 0.009672625131737873,
+        "excess_km2": 0.0069904713878806805,
+        "zone_km2": 3.848883710095592
+      },
+      {
+        "zone_id": "Ab6jrKWO5EZ",
+        "name": "Kokolo",
+        "gap_km2": 0.012472589460362261,
+        "excess_km2": 0.014561826491923937,
+        "zone_km2": 9.516886059586232
+      },
+      {
+        "zone_id": "qbe5m6fVfMT",
+        "name": "Lingwala",
+        "gap_km2": 0.006264078382643813,
+        "excess_km2": 0.0035143991084147226,
+        "zone_km2": 2.7171381674853823
+      },
+      {
+        "zone_id": "ubl3NORPhsC",
+        "name": "Mont Ngafula 1",
+        "gap_km2": 0.04946103982030786,
+        "excess_km2": 0.028986335028216896,
+        "zone_km2": 340.5925573019749
+      },
+      {
+        "zone_id": "gMhYDNcoZSe",
+        "name": "Mont Ngafula 2",
+        "gap_km2": 0.03545153801463407,
+        "excess_km2": 0.018835814453634393,
+        "zone_km2": 100.0712897535273
+      },
+      {
+        "zone_id": "kyBo3gA8qoh",
+        "name": "Police",
+        "gap_km2": 0.001299015130790786,
+        "excess_km2": 0.0008595670492999538,
+        "zone_km2": 2.2835233523917693
+      },
+      {
+        "zone_id": "nbSOIch7Mbc",
+        "name": "Selembao",
+        "gap_km2": 0.039076858400565635,
+        "excess_km2": 0.02146985514446362,
+        "zone_km2": 20.165820715823404
+      },
+      {
+        "zone_id": "djWn21U4AVy",
+        "name": "Boma",
+        "gap_km2": 0.026885436890353602,
+        "excess_km2": 0.01106853189052702,
+        "zone_km2": 106.86657497720432
+      },
+      {
+        "zone_id": "vquecO03tD0",
+        "name": "Boma Bungu",
+        "gap_km2": 0.19464013231397956,
+        "excess_km2": 0.10995561641622309,
+        "zone_km2": 2425.01008041199
+      },
+      {
+        "zone_id": "bV04pTUIL8A",
+        "name": "Kangu",
+        "gap_km2": 0.1251954767447029,
+        "excess_km2": 0.07294440218225114,
+        "zone_km2": 906.2185504219165
+      },
+      {
+        "zone_id": "F1WHo6oyNag",
+        "name": "Kinkonzi",
+        "gap_km2": 0.14061033868964457,
+        "excess_km2": 0.05481670313349398,
+        "zone_km2": 1072.8550657584603
+      },
+      {
+        "zone_id": "ADqfcJ05GHD",
+        "name": "Kitona",
+        "gap_km2": 0.03416957340409855,
+        "excess_km2": 0.01808731731642101,
+        "zone_km2": 444.94079089894785
+      },
+      {
+        "zone_id": "TQ5nmMVD9uY",
+        "name": "Kizu",
+        "gap_km2": 0.06619209182339786,
+        "excess_km2": 0.049013168326975665,
+        "zone_km2": 408.52826673703305
+      },
+      {
+        "zone_id": "ZekPSH5fUQ0",
+        "name": "Kuimba",
+        "gap_km2": 0.11762291107385137,
+        "excess_km2": 0.054225791422483786,
+        "zone_km2": 651.4695957841691
+      },
+      {
+        "zone_id": "KlQNBFiC8Cf",
+        "name": "Lukula",
+        "gap_km2": 0.2140973523327412,
+        "excess_km2": 0.11313679036987363,
+        "zone_km2": 2525.5712409277457
+      },
+      {
+        "zone_id": "Zbg4fiy6f3t",
+        "name": "Muanda",
+        "gap_km2": 0.09313111683778852,
+        "excess_km2": 0.020257364154769555,
+        "zone_km2": 1161.1548616280456
+      },
+      {
+        "zone_id": "hniXpSX7Zrq",
+        "name": "Tshela",
+        "gap_km2": 0.08015514587521376,
+        "excess_km2": 0.059617527486702196,
+        "zone_km2": 667.0236315801732
+      },
+      {
+        "zone_id": "ZRDAZVZ4HMV",
+        "name": "Vaku",
+        "gap_km2": 0.11187785297953672,
+        "excess_km2": 0.06436377323019427,
+        "zone_km2": 587.6387073040503
+      },
+      {
+        "zone_id": "DD5m0lzETfF",
+        "name": "Inga",
+        "gap_km2": 0.12716522299839617,
+        "excess_km2": 0.07937412433586842,
+        "zone_km2": 1642.4479272250492
+      },
+      {
+        "zone_id": "zuuFyMjjK7i",
+        "name": "Kibunzi",
+        "gap_km2": 0.1457215696335699,
+        "excess_km2": 0.07373469109160484,
+        "zone_km2": 2390.8612065208526
+      },
+      {
+        "zone_id": "DaXi5vRLqh3",
+        "name": "Luozi",
+        "gap_km2": 0.14002580569136325,
+        "excess_km2": 0.06032120841409298,
+        "zone_km2": 2409.1137989790063
+      },
+      {
+        "zone_id": "muQLQumKnyM",
+        "name": "Mangembo",
+        "gap_km2": 0.11815532854490103,
+        "excess_km2": 0.03208796787250671,
+        "zone_km2": 2272.4389341922683
+      },
+      {
+        "zone_id": "pFhuqRaXTSO",
+        "name": "Matadi",
+        "gap_km2": 0.03155074436278644,
+        "excess_km2": 0.021679311800245203,
+        "zone_km2": 186.8217748906817
+      },
+      {
+        "zone_id": "n0NjjahdTLk",
+        "name": "Nsona Mpangu",
+        "gap_km2": 0.242646402850149,
+        "excess_km2": 0.09430960430892436,
+        "zone_km2": 4457.955555704289
+      },
+      {
+        "zone_id": "JBCsFIBR2IO",
+        "name": "Nzanza",
+        "gap_km2": 0.01943731547706686,
+        "excess_km2": 0.012512814789488872,
+        "zone_km2": 14.322348354582818
+      },
+      {
+        "zone_id": "fWrUdkX9JEv",
+        "name": "Seke Banza",
+        "gap_km2": 0.2468747056609073,
+        "excess_km2": 0.1356669741194991,
+        "zone_km2": 2042.6332958906412
+      },
+      {
+        "zone_id": "VGFWIr5Rx1D",
+        "name": "Boko Kivulu",
+        "gap_km2": 0.2758546386302808,
+        "excess_km2": 0.12867357955702438,
+        "zone_km2": 2037.8405566271322
+      },
+      {
+        "zone_id": "MjmIRJaAC1H",
+        "name": "Gombe Matadi",
+        "gap_km2": 0.2728002022719676,
+        "excess_km2": 0.15405293187135582,
+        "zone_km2": 2985.911453371816
+      },
+      {
+        "zone_id": "bBTWb8cD9Z3",
+        "name": "Kimpangu",
+        "gap_km2": 0.15634486091380861,
+        "excess_km2": 0.04834268667119046,
+        "zone_km2": 1349.7664733572192
+      },
+      {
+        "zone_id": "XXKTLp8q7wJ",
+        "name": "Kimpese",
+        "gap_km2": 0.2582334907475441,
+        "excess_km2": 0.12243926743564636,
+        "zone_km2": 3607.9295467430366
+      },
+      {
+        "zone_id": "ZSbsXl7Zsf8",
+        "name": "Kimvula",
+        "gap_km2": 0.251389075216417,
+        "excess_km2": 0.11855397261589963,
+        "zone_km2": 3739.5015985431296
+      },
+      {
+        "zone_id": "pZobW0wXW6e",
+        "name": "Kisantu",
+        "gap_km2": 0.19402383648651625,
+        "excess_km2": 0.08940375345117084,
+        "zone_km2": 1405.535123658319
+      },
+      {
+        "zone_id": "DZV9ipxIsg1",
+        "name": "Kwilu Ngongo",
+        "gap_km2": 0.1610037073981444,
+        "excess_km2": 0.06827841087301877,
+        "zone_km2": 1754.706010288463
+      },
+      {
+        "zone_id": "yb4Q3Xo1EUo",
+        "name": "Massa",
+        "gap_km2": 0.16771674625264235,
+        "excess_km2": 0.09080644835436946,
+        "zone_km2": 1946.3801110627749
+      },
+      {
+        "zone_id": "PDfWsEoWLcy",
+        "name": "Mbanza Ngungu",
+        "gap_km2": 0.09573498853424715,
+        "excess_km2": 0.052080295781491544,
+        "zone_km2": 567.5851053758886
+      },
+      {
+        "zone_id": "fuiphWnOGii",
+        "name": "Ngidinga",
+        "gap_km2": 0.21692094390941752,
+        "excess_km2": 0.1491486571896399,
+        "zone_km2": 3371.688935455312
+      },
+      {
+        "zone_id": "TqMyBh0yNwZ",
+        "name": "Nselo",
+        "gap_km2": 0.1960713874259417,
+        "excess_km2": 0.1267212830578611,
+        "zone_km2": 3377.3650484370337
+      },
+      {
+        "zone_id": "RJDVdKIftDZ",
+        "name": "Sona Bata",
+        "gap_km2": 0.1450250614326655,
+        "excess_km2": 0.07241283896009028,
+        "zone_km2": 1823.5643304431937
+      },
+      {
+        "zone_id": "KG_ZI5aQcbNyT",
+        "name": "Kahemba",
+        "gap_km2": 0.22520701753753775,
+        "excess_km2": 0.13664286507514772,
+        "zone_km2": 11709.164097286537
+      },
+      {
+        "zone_id": "KG_BekhhFKd6T",
+        "name": "Kajiji",
+        "gap_km2": 0.1752178713395675,
+        "excess_km2": 0.1153315952826776,
+        "zone_km2": 8218.412065599005
+      },
+      {
+        "zone_id": "KG_nEv149zsa4",
+        "name": "Kisanji",
+        "gap_km2": 0.206394307707699,
+        "excess_km2": 0.07535589851087822,
+        "zone_km2": 4997.114010074181
+      },
+      {
+        "zone_id": "KG_cR06BVwgLL",
+        "name": "Panzi",
+        "gap_km2": 0.2446750739794855,
+        "excess_km2": 0.04744255715945238,
+        "zone_km2": 9746.264439574827
+      },
+      {
+        "zone_id": "KG_0kuo9rNkUm",
+        "name": "Tembo",
+        "gap_km2": 0.12662039059562472,
+        "excess_km2": 0.05006390520711288,
+        "zone_km2": 6077.931024162912
+      },
+      {
+        "zone_id": "KG_UEYUI9FaP2",
+        "name": "Boko",
+        "gap_km2": 0.11399537505449846,
+        "excess_km2": 0.05670124389931657,
+        "zone_km2": 7127.412222735388
+      },
+      {
+        "zone_id": "KG_YmYhqkBgWa",
+        "name": "Feshi",
+        "gap_km2": 0.22234611480459565,
+        "excess_km2": 0.10760667245652149,
+        "zone_km2": 8990.098772215404
+      },
+      {
+        "zone_id": "KG_gvz9xOsBJS",
+        "name": "Kasongo Lunda",
+        "gap_km2": 0.1766473834953683,
+        "excess_km2": 0.041784920214209105,
+        "zone_km2": 4234.831948973868
+      },
+      {
+        "zone_id": "KG_IL9XBnR44I",
+        "name": "Kenge",
+        "gap_km2": 0.08266419184332822,
+        "excess_km2": 0.04507592663005534,
+        "zone_km2": 5337.365907143155
+      },
+      {
+        "zone_id": "KG_HlYhnJfUtz",
+        "name": "Kimbao",
+        "gap_km2": 0.05947583980445993,
+        "excess_km2": 0.01715045434848941,
+        "zone_km2": 4501.822110169761
+      },
+      {
+        "zone_id": "KG_wgfRNgfHWO",
+        "name": "Kitenda",
+        "gap_km2": 0.1553644843834978,
+        "excess_km2": 0.03246336940425561,
+        "zone_km2": 4123.652126834043
+      },
+      {
+        "zone_id": "KG_FPCGbTQfkE",
+        "name": "Mwela Lembwa",
+        "gap_km2": 0.16616628374547956,
+        "excess_km2": 0.04582530582514396,
+        "zone_km2": 4978.367763003511
+      },
+      {
+        "zone_id": "KG_xhZlnpInkd",
+        "name": "Popokabaka",
+        "gap_km2": 0.3289299443306061,
+        "excess_km2": 0.14307172101326845,
+        "zone_km2": 7314.546829926892
+      },
+      {
+        "zone_id": "KG_ax3Fe9B5YN",
+        "name": "Wamba Luadi",
+        "gap_km2": 0.12887559848161995,
+        "excess_km2": 0.036711315136593425,
+        "zone_km2": 2486.0953642530912
+      },
+      {
+        "zone_id": "k06WV7FTN9D",
+        "name": "Bagata",
+        "gap_km2": 0.03406852460980776,
+        "excess_km2": 0.025719200066581446,
+        "zone_km2": 5615.824602388044
+      },
+      {
+        "zone_id": "KJPFKwgcqyd",
+        "name": "Bandundu",
+        "gap_km2": 0.04308761869915075,
+        "excess_km2": 0.01873893816721482,
+        "zone_km2": 1833.9371656571175
+      },
+      {
+        "zone_id": "IgSLfQbGSnF",
+        "name": "Djuma",
+        "gap_km2": 0.06022382561459996,
+        "excess_km2": 0.003296005293871267,
+        "zone_km2": 3321.7639185178004
+      },
+      {
+        "zone_id": "DrEgd3k7YFu",
+        "name": "Kikongo",
+        "gap_km2": 0.07044451973239312,
+        "excess_km2": 0.05532881501289469,
+        "zone_km2": 6700.200441075727
+      },
+      {
+        "zone_id": "poOqTlUDT0A",
+        "name": "Sia",
+        "gap_km2": 0.07385460719727585,
+        "excess_km2": 0.021972084663140407,
+        "zone_km2": 2988.8563537171713
+      },
+      {
+        "zone_id": "fXTBfVcge4w",
+        "name": "Vanga",
+        "gap_km2": 0.12242206309254025,
+        "excess_km2": 0.02450256632359745,
+        "zone_km2": 2444.9261081238137
+      },
+      {
+        "zone_id": "e6Wpbl5nqcD",
+        "name": "Bulungu",
+        "gap_km2": 0.0862817859947495,
+        "excess_km2": 0.01819648573034711,
+        "zone_km2": 3465.835240040243
+      },
+      {
+        "zone_id": "GuAIPcinFIj",
+        "name": "Gungu",
+        "gap_km2": 0.08109945372858683,
+        "excess_km2": 0.06580843627320056,
+        "zone_km2": 4217.944358059354
+      },
+      {
+        "zone_id": "riGgtQ9beB5",
+        "name": "Idiofa",
+        "gap_km2": 0.062046960419812364,
+        "excess_km2": 0.012891946489734605,
+        "zone_km2": 4941.060084184673
+      },
+      {
+        "zone_id": "jSLnBqCXCzW",
+        "name": "Ipamu",
+        "gap_km2": 0.034588353415130293,
+        "excess_km2": 0.027710606576397134,
+        "zone_km2": 3339.613365846095
+      },
+      {
+        "zone_id": "GaaOhIJU3Bx",
+        "name": "Kikwit Nord",
+        "gap_km2": 0.026971187002304976,
+        "excess_km2": 0.008504569501681606,
+        "zone_km2": 127.66823457790741
+      },
+      {
+        "zone_id": "Y8Hlj8DpZHc",
+        "name": "Kikwit Sud",
+        "gap_km2": 0.03210555915000094,
+        "excess_km2": 0.0099387892861291,
+        "zone_km2": 85.56172284944945
+      },
+      {
+        "zone_id": "GaFyM05saxx",
+        "name": "Kimputu",
+        "gap_km2": 0.036511709008079825,
+        "excess_km2": 0.011609257847352922,
+        "zone_km2": 2870.4617202624945
+      },
+      {
+        "zone_id": "QVjGTE0nOen",
+        "name": "Kingandu",
+        "gap_km2": 0.08442114979094907,
+        "excess_km2": 0.042069999974832524,
+        "zone_km2": 4017.1510998603535
+      },
+      {
+        "zone_id": "O3KmMLK10ru",
+        "name": "Koshibanda",
+        "gap_km2": 0.039376769600488214,
+        "excess_km2": 0.00871565146773328,
+        "zone_km2": 4384.1704158525745
+      },
+      {
+        "zone_id": "WziDY5wD1fX",
+        "name": "Lusanga",
+        "gap_km2": 0.08984729833237187,
+        "excess_km2": 0.03633905035428454,
+        "zone_km2": 4351.264074851336
+      },
+      {
+        "zone_id": "VYlgP4yyY7F",
+        "name": "Masi Manimba",
+        "gap_km2": 0.03436917687558702,
+        "excess_km2": 0.022316277768663535,
+        "zone_km2": 2697.1148753688212
+      },
+      {
+        "zone_id": "N1K2MB4mUJ8",
+        "name": "Moanza",
+        "gap_km2": 0.07435580989570072,
+        "excess_km2": 0.03427325396872584,
+        "zone_km2": 3202.9808068056223
+      },
+      {
+        "zone_id": "tPnKr9Z2phW",
+        "name": "Mokala",
+        "gap_km2": 0.04247970071854236,
+        "excess_km2": 0.0021055977913131702,
+        "zone_km2": 3237.1707283062824
+      },
+      {
+        "zone_id": "JRaVxSGfJ9Z",
+        "name": "Mosango",
+        "gap_km2": 0.0182272386267266,
+        "excess_km2": 0.006368704314976092,
+        "zone_km2": 2598.6095104605256
+      },
+      {
+        "zone_id": "Tt1rjDuQtRh",
+        "name": "Mukedi",
+        "gap_km2": 0.04563003196977844,
+        "excess_km2": 0.007990842963851528,
+        "zone_km2": 4181.065164303384
+      },
+      {
+        "zone_id": "CyHuq664hCU",
+        "name": "Mungindu",
+        "gap_km2": 0.05389772333919043,
+        "excess_km2": 0.02585686837131876,
+        "zone_km2": 2520.413899269792
+      },
+      {
+        "zone_id": "smw3DtURc1n",
+        "name": "Pay Kongila",
+        "gap_km2": 0.08186496769440829,
+        "excess_km2": 0.06577782804046553,
+        "zone_km2": 3325.076169837964
+      },
+      {
+        "zone_id": "NxFuYzZy7Bn",
+        "name": "Yasa Bonga",
+        "gap_km2": 0.09279868349977675,
+        "excess_km2": 0.03295867906576415,
+        "zone_km2": 2672.1986797104755
+      },
+      {
+        "zone_id": "S7r6j8vvjBa",
+        "name": "Kabinda",
+        "gap_km2": 0.35362025621900156,
+        "excess_km2": 0.11660936121992911,
+        "zone_km2": 5414.9020173524095
+      },
+      {
+        "zone_id": "hyVNQXTLM57",
+        "name": "Kalambayi Kabanga",
+        "gap_km2": 0.1520899637498276,
+        "excess_km2": 0.06156033705794788,
+        "zone_km2": 3859.1910772294873
+      },
+      {
+        "zone_id": "HDHPGpYow9n",
+        "name": "Kalonda Est",
+        "gap_km2": 0.2038000894929602,
+        "excess_km2": 0.08270769797122997,
+        "zone_km2": 4142.1939496365585
+      },
+      {
+        "zone_id": "KxcxIF0z6y3",
+        "name": "Kamana",
+        "gap_km2": 0.3242366319651256,
+        "excess_km2": 0.07771630045344617,
+        "zone_km2": 7736.148956229173
+      },
+      {
+        "zone_id": "hhPQBTvWnWR",
+        "name": "Lubao",
+        "gap_km2": 0.2783193393135637,
+        "excess_km2": 0.165042589123088,
+        "zone_km2": 7449.181832230577
+      },
+      {
+        "zone_id": "v92Jk9YbTsC",
+        "name": "Ludimbi Lukula",
+        "gap_km2": 0.23488512466621367,
+        "excess_km2": 0.12825660907727826,
+        "zone_km2": 5510.211433159197
+      },
+      {
+        "zone_id": "Ca5EitY4zzl",
+        "name": "Mulumba",
+        "gap_km2": 0.1471163786101779,
+        "excess_km2": 0.07597921466022382,
+        "zone_km2": 880.8841710931508
+      },
+      {
+        "zone_id": "TQFaajAiBvD",
+        "name": "Ngandajika",
+        "gap_km2": 0.1060716131659143,
+        "excess_km2": 0.028120033954730568,
+        "zone_km2": 835.0403064002656
+      },
+      {
+        "zone_id": "JMyFFcdmIMU",
+        "name": "Tshofa",
+        "gap_km2": 0.26927928270905593,
+        "excess_km2": 0.16983266251499435,
+        "zone_km2": 5704.244405913954
+      },
+      {
+        "zone_id": "vnt8fprZWxI",
+        "name": "Kalenda",
+        "gap_km2": 0.29451285856306414,
+        "excess_km2": 0.09328479874986872,
+        "zone_km2": 3886.674373552886
+      },
+      {
+        "zone_id": "rg471npPLBo",
+        "name": "Kamiji",
+        "gap_km2": 0.11310524997810564,
+        "excess_km2": 0.03895718746433944,
+        "zone_km2": 1400.8643316791124
+      },
+      {
+        "zone_id": "LREYTGTn3sk",
+        "name": "Kanda Kanda",
+        "gap_km2": 0.17815513970558133,
+        "excess_km2": 0.062218360539945214,
+        "zone_km2": 2438.6538786243586
+      },
+      {
+        "zone_id": "gYjfhzYH5ra",
+        "name": "Luputa",
+        "gap_km2": 0.21605818653059908,
+        "excess_km2": 0.08936057395364036,
+        "zone_km2": 3587.6391276405034
+      },
+      {
+        "zone_id": "x0EmG1LRyjy",
+        "name": "Makota",
+        "gap_km2": 0.02554785527585661,
+        "excess_km2": 0.013701085453371365,
+        "zone_km2": 44.87259527313507
+      },
+      {
+        "zone_id": "yft32K4WOYZ",
+        "name": "Mweneditu",
+        "gap_km2": 0.05731973442240053,
+        "excess_km2": 0.03429421437823613,
+        "zone_km2": 535.1951182247187
+      },
+      {
+        "zone_id": "gMiVopcM4An",
+        "name": "Wikong",
+        "gap_km2": 0.09640593844832286,
+        "excess_km2": 0.05712295715203643,
+        "zone_km2": 714.3746096578188
+      },
+      {
+        "zone_id": "kwvvScW5Xgj",
+        "name": "Dilolo",
+        "gap_km2": 0.18589256479935656,
+        "excess_km2": 0.08554861771031165,
+        "zone_km2": 9060.961451269905
+      },
+      {
+        "zone_id": "I42uxuyvTXt",
+        "name": "Kafakumba",
+        "gap_km2": 0.14245829345764882,
+        "excess_km2": 0.03116940776838797,
+        "zone_km2": 10731.222617601217
+      },
+      {
+        "zone_id": "Ux1WH67fWJJ",
+        "name": "Kalamba",
+        "gap_km2": 0.182791592092912,
+        "excess_km2": 0.07295884994061966,
+        "zone_km2": 11069.43398248301
+      },
+      {
+        "zone_id": "qdhfi48INZJ",
+        "name": "Kapanga",
+        "gap_km2": 0.3223889580115046,
+        "excess_km2": 0.07391954465808405,
+        "zone_km2": 13081.931320822716
+      },
+      {
+        "zone_id": "kiFDojGFG3x",
+        "name": "Kasaji",
+        "gap_km2": 0.31523886185350003,
+        "excess_km2": 0.09660797058177686,
+        "zone_km2": 16201.757492241273
+      },
+      {
+        "zone_id": "yIYFKwCgYVZ",
+        "name": "Sandoa",
+        "gap_km2": 0.24183297511976487,
+        "excess_km2": 0.07203578299191425,
+        "zone_km2": 18816.839402538208
+      },
+      {
+        "zone_id": "cw1CZyDiPyA",
+        "name": "Bunkeya",
+        "gap_km2": 0.11271805425339149,
+        "excess_km2": 0.0461775728239896,
+        "zone_km2": 3035.5549759596693
+      },
+      {
+        "zone_id": "mSQE0BqfXOy",
+        "name": "Dilala",
+        "gap_km2": 0.07498275726008857,
+        "excess_km2": 0.02808613581062767,
+        "zone_km2": 552.4734258088959
+      },
+      {
+        "zone_id": "eWGgthNBOZ8",
+        "name": "Fungurume",
+        "gap_km2": 0.18447363911299422,
+        "excess_km2": 0.06607228771182841,
+        "zone_km2": 3963.747179530127
+      },
+      {
+        "zone_id": "yAdgorGUtcE",
+        "name": "Kanzenze",
+        "gap_km2": 0.20028041444302022,
+        "excess_km2": 0.09933654077515867,
+        "zone_km2": 6499.910193910515
+      },
+      {
+        "zone_id": "uFV6BUpJi7E",
+        "name": "Lualaba",
+        "gap_km2": 0.1645072791323051,
+        "excess_km2": 0.09396940075080594,
+        "zone_km2": 6679.2237332820905
+      },
+      {
+        "zone_id": "goYHUDWT3jn",
+        "name": "Lubudi",
+        "gap_km2": 0.1897889774604081,
+        "excess_km2": 0.0731412880787642,
+        "zone_km2": 9749.583665473627
+      },
+      {
+        "zone_id": "xMdqjEKgZLw",
+        "name": "Manika",
+        "gap_km2": 0.05503270528534369,
+        "excess_km2": 0.01687865056566717,
+        "zone_km2": 92.65190237203018
+      },
+      {
+        "zone_id": "S0Ne5rWQhxw",
+        "name": "Mutshatsha",
+        "gap_km2": 0.15858492022550927,
+        "excess_km2": 0.08486319184385344,
+        "zone_km2": 11351.667302191592
+      },
+      {
+        "zone_id": "Vf0Hzcf5ux3",
+        "name": "Banzow Moke",
+        "gap_km2": 0.015125555702780683,
+        "excess_km2": 0.002204273539741465,
+        "zone_km2": 4848.736122022533
+      },
+      {
+        "zone_id": "PIT5UiywHIa",
+        "name": "Inongo",
+        "gap_km2": 0.04397038469102656,
+        "excess_km2": 0.030540574020604238,
+        "zone_km2": 14770.278109738407
+      },
+      {
+        "zone_id": "dQ9r634pZZF",
+        "name": "Kiri",
+        "gap_km2": 0.07177673761194332,
+        "excess_km2": 0.01884896077884611,
+        "zone_km2": 10671.894270943238
+      },
+      {
+        "zone_id": "IIMpZbLeAvx",
+        "name": "Mimia",
+        "gap_km2": 0.025760593841535274,
+        "excess_km2": 0.013756811109731412,
+        "zone_km2": 17093.694086230054
+      },
+      {
+        "zone_id": "Kts0Ppbd4En",
+        "name": "Ntandembelo",
+        "gap_km2": 0.009244959723180374,
+        "excess_km2": 0.005089753231206268,
+        "zone_km2": 3997.0842414463045
+      },
+      {
+        "zone_id": "ZOLJkw5FviP",
+        "name": "Oshwe",
+        "gap_km2": 0.06315521068567975,
+        "excess_km2": 0.017191618183970962,
+        "zone_km2": 23370.31188428942
+      },
+      {
+        "zone_id": "NyvJf4zd0Sj",
+        "name": "Pendjwa",
+        "gap_km2": 0.051472448826509386,
+        "excess_km2": 0.007539489567439865,
+        "zone_km2": 4533.144900050701
+      },
+      {
+        "zone_id": "VOwZTRAt0Ak",
+        "name": "Yumbi",
+        "gap_km2": 0.021508352058366133,
+        "excess_km2": 0.005439489607591843,
+        "zone_km2": 2716.153531790178
+      },
+      {
+        "zone_id": "GcP2B8nmUVo",
+        "name": "Bokoro",
+        "gap_km2": 0.025475940556100397,
+        "excess_km2": 0.014068339258729998,
+        "zone_km2": 11051.123832322508
+      },
+      {
+        "zone_id": "MiaMAqYujLY",
+        "name": "Bolobo",
+        "gap_km2": 0.07551192720643651,
+        "excess_km2": 0.03381623877727945,
+        "zone_km2": 4693.046901437798
+      },
+      {
+        "zone_id": "DlpIIdkVKyg",
+        "name": "Bosobe",
+        "gap_km2": 0.010985227630963598,
+        "excess_km2": 0.002219023688149258,
+        "zone_km2": 3255.820460226313
+      },
+      {
+        "zone_id": "nTMZjDaAgBb",
+        "name": "Kwamouth",
+        "gap_km2": 0.08359867137937128,
+        "excess_km2": 0.0370827131559706,
+        "zone_km2": 14535.497870721256
+      },
+      {
+        "zone_id": "EDu64jGXwRe",
+        "name": "Mushie",
+        "gap_km2": 0.07206760130600934,
+        "excess_km2": 0.030661648470223905,
+        "zone_km2": 9347.574945707029
+      },
+      {
+        "zone_id": "j89PZlq83OT",
+        "name": "Nioki",
+        "gap_km2": 0.046048179551303435,
+        "excess_km2": 0.012673172794100757,
+        "zone_km2": 6011.681802205907
+      },
+      {
+        "zone_id": "ncFyk9qnjro",
+        "name": "Kabambare",
+        "gap_km2": 0.05659551721853023,
+        "excess_km2": 0.04179719711622207,
+        "zone_km2": 10819.207450156975
+      },
+      {
+        "zone_id": "y08g1DjhBXu",
+        "name": "Kampene",
+        "gap_km2": 0.04673961448983789,
+        "excess_km2": 0.022049943352060224,
+        "zone_km2": 5484.884462335313
+      },
+      {
+        "zone_id": "MRRlnyr6MW6",
+        "name": "Kasongo",
+        "gap_km2": 0.02178991713300975,
+        "excess_km2": 0.015437606517456195,
+        "zone_km2": 3107.4353915740758
+      },
+      {
+        "zone_id": "FMXSE1MWvdO",
+        "name": "Kibombo",
+        "gap_km2": 0.015514374021708235,
+        "excess_km2": 0.017894328649819213,
+        "zone_km2": 7584.198499531065
+      },
+      {
+        "zone_id": "MMeukZwYdI1",
+        "name": "Kunda",
+        "gap_km2": 0.05086310327923658,
+        "excess_km2": 0.01716097586025269,
+        "zone_km2": 6881.432312557127
+      },
+      {
+        "zone_id": "rmoJzmAeUZq",
+        "name": "Lusangi",
+        "gap_km2": 0.01882067488906821,
+        "excess_km2": 0.015904042731458946,
+        "zone_km2": 4528.771425281657
+      },
+      {
+        "zone_id": "SWIUdbyuNVh",
+        "name": "Samba",
+        "gap_km2": 0.05741203543380824,
+        "excess_km2": 0.048453342581838275,
+        "zone_km2": 6724.747939273603
+      },
+      {
+        "zone_id": "aPONdpnYXAn",
+        "name": "Saramabila",
+        "gap_km2": 0.031531161220189,
+        "excess_km2": 0.03109673036502045,
+        "zone_km2": 3342.5951125107044
+      },
+      {
+        "zone_id": "BmjuXfI9o9i",
+        "name": "Tunda",
+        "gap_km2": 0.06770493630345817,
+        "excess_km2": 0.011320079926338801,
+        "zone_km2": 15614.416219684046
+      },
+      {
+        "zone_id": "w1BnPOcmluI",
+        "name": "Alunguli",
+        "gap_km2": 0.017136885974595586,
+        "excess_km2": 0.003155767023891072,
+        "zone_km2": 282.3891939918237
+      },
+      {
+        "zone_id": "ZHRREbCOGwG",
+        "name": "Kailo",
+        "gap_km2": 0.0946636699296841,
+        "excess_km2": 0.1606614884294179,
+        "zone_km2": 21930.62729913077
+      },
+      {
+        "zone_id": "IpT4QLSAYMK",
+        "name": "Kalima",
+        "gap_km2": 0.021949535641887622,
+        "excess_km2": 0.0052907608268067015,
+        "zone_km2": 4173.06387946062
+      },
+      {
+        "zone_id": "lbUq2j3aRYh",
+        "name": "Kindu",
+        "gap_km2": 0.019079277002267827,
+        "excess_km2": 0.004440606562880343,
+        "zone_km2": 265.7246721718894
+      },
+      {
+        "zone_id": "ie0dbeVpvnB",
+        "name": "Pangi",
+        "gap_km2": 0.03071778631121544,
+        "excess_km2": 0.017178479921978122,
+        "zone_km2": 4261.506583325872
+      },
+      {
+        "zone_id": "YuGk2dXTvKj",
+        "name": "Ferekeni",
+        "gap_km2": 0.05579713447656342,
+        "excess_km2": 0.07194510120442185,
+        "zone_km2": 6910.138925717725
+      },
+      {
+        "zone_id": "HtQZ7yf79SN",
+        "name": "Lubutu",
+        "gap_km2": 0.2843458769979433,
+        "excess_km2": 0.2794208978848612,
+        "zone_km2": 12478.200291827376
+      },
+      {
+        "zone_id": "BsSB1PA58Qp",
+        "name": "Obokote",
+        "gap_km2": 0.04982214688459028,
+        "excess_km2": 0.030051452010946354,
+        "zone_km2": 4601.954679510764
+      },
+      {
+        "zone_id": "EyMlz2Qvcmt",
+        "name": "Punia",
+        "gap_km2": 0.016799019152878396,
+        "excess_km2": 0.011688418458767669,
+        "zone_km2": 10584.221421421053
+      },
+      {
+        "zone_id": "KxsehuKFqW3",
+        "name": "Bumba",
+        "gap_km2": 0.03330167477999804,
+        "excess_km2": 0.024379487229848822,
+        "zone_km2": 273.0690651963409
+      },
+      {
+        "zone_id": "Kc3iE3HU6mA",
+        "name": "Lolo",
+        "gap_km2": 0.25160706268523425,
+        "excess_km2": 0.10347434872760562,
+        "zone_km2": 3267.727915453987
+      },
+      {
+        "zone_id": "Yo6u0UIHrfc",
+        "name": "Yamaluka",
+        "gap_km2": 0.15204550490205224,
+        "excess_km2": 0.053189851427435444,
+        "zone_km2": 1522.404485682135
+      },
+      {
+        "zone_id": "J1sz6yfmelr",
+        "name": "Yambuku",
+        "gap_km2": 0.4692552343430744,
+        "excess_km2": 0.17014829228986403,
+        "zone_km2": 8614.733196489917
+      },
+      {
+        "zone_id": "wqYpElLVfnN",
+        "name": "Yamongili",
+        "gap_km2": 0.1685707211119766,
+        "excess_km2": 0.05490769988043183,
+        "zone_km2": 3796.9114200875088
+      },
+      {
+        "zone_id": "a0M4XJunan2",
+        "name": "Binga",
+        "gap_km2": 0.3287817775349923,
+        "excess_km2": 0.02779626894355965,
+        "zone_km2": 4733.322895021963
+      },
+      {
+        "zone_id": "DvgAtRmciu7",
+        "name": "Bongandanga",
+        "gap_km2": 0.36760182085655874,
+        "excess_km2": 0.21501017064841074,
+        "zone_km2": 9814.720869780494
+      },
+      {
+        "zone_id": "w70GpRgNj01",
+        "name": "Boso Manzi",
+        "gap_km2": 0.14026202235903948,
+        "excess_km2": 0.031137433664093033,
+        "zone_km2": 5030.403311202167
+      },
+      {
+        "zone_id": "rWbNwJffOMY",
+        "name": "Boso Mondanda",
+        "gap_km2": 0.15219606024582893,
+        "excess_km2": 0.06290689641748923,
+        "zone_km2": 5171.108999114752
+      },
+      {
+        "zone_id": "jm3dqXXoblR",
+        "name": "Bosondjo",
+        "gap_km2": 0.27204368230926274,
+        "excess_km2": 0.1311372840009916,
+        "zone_km2": 5219.783626395551
+      },
+      {
+        "zone_id": "Xol9qIrf1Gi",
+        "name": "Lisala",
+        "gap_km2": 0.23959721498754108,
+        "excess_km2": 0.05623403416946278,
+        "zone_km2": 5359.947017273605
+      },
+      {
+        "zone_id": "YrNj0gTvp4l",
+        "name": "Pimu",
+        "gap_km2": 0.269455331619248,
+        "excess_km2": 0.09934355400401092,
+        "zone_km2": 5339.53535404828
+      },
+      {
+        "zone_id": "NK_OdIUpgaFiL",
+        "name": "Alimbongo",
+        "gap_km2": 0.06506933118102837,
+        "excess_km2": 0.025844658934205383,
+        "zone_km2": 3704.628923838911
+      },
+      {
+        "zone_id": "NK_OcgHFG6Hgf",
+        "name": "Beni",
+        "gap_km2": 0.045174166651049834,
+        "excess_km2": 0.016676308825071515,
+        "zone_km2": 734.7397110498132
+      },
+      {
+        "zone_id": "NK_YQOfpBtVIi",
+        "name": "Biena",
+        "gap_km2": 0.03935274638158897,
+        "excess_km2": 0.029403784530345395,
+        "zone_km2": 1155.7445602720127
+      },
+      {
+        "zone_id": "NK_hsPXKyumLE",
+        "name": "Butembo",
+        "gap_km2": 0.025735006408621374,
+        "excess_km2": 0.01682830158576293,
+        "zone_km2": 79.30728882871576
+      },
+      {
+        "zone_id": "NK_LdesWZTA6h",
+        "name": "Kalunguta",
+        "gap_km2": 0.06986568236685364,
+        "excess_km2": 0.021705743019254424,
+        "zone_km2": 882.3517787723387
+      },
+      {
+        "zone_id": "NK_oDrzgoE1cT",
+        "name": "Kamango",
+        "gap_km2": 0.0458472207816777,
+        "excess_km2": 0.020650854003465263,
+        "zone_km2": 925.6859493353361
+      },
+      {
+        "zone_id": "NK_2Aa3aCwezF",
+        "name": "Katwa",
+        "gap_km2": 0.026617909054851195,
+        "excess_km2": 0.00929157297862898,
+        "zone_km2": 78.40951925685317
+      },
+      {
+        "zone_id": "NK_keR7tMCWYj",
+        "name": "Kyondo",
+        "gap_km2": 0.0529066889252664,
+        "excess_km2": 0.011031885883933527,
+        "zone_km2": 941.2761078305649
+      },
+      {
+        "zone_id": "NK_IJbXkTuyVg",
+        "name": "Lubero",
+        "gap_km2": 0.0715693459242565,
+        "excess_km2": 0.03605032767149609,
+        "zone_km2": 2201.3587735094807
+      },
+      {
+        "zone_id": "NK_H0wRH8uYQA",
+        "name": "Mabalako",
+        "gap_km2": 0.04379446645589057,
+        "excess_km2": 0.018531291822105923,
+        "zone_km2": 878.365190805007
+      },
+      {
+        "zone_id": "NK_6ttcLES4ue",
+        "name": "Manguredjipa",
+        "gap_km2": 0.091951542785885,
+        "excess_km2": 0.07377572959836419,
+        "zone_km2": 7086.884821364139
+      },
+      {
+        "zone_id": "NK_6B9VzDNaZy",
+        "name": "Masereka",
+        "gap_km2": 0.023310422627084913,
+        "excess_km2": 0.01646189597593923,
+        "zone_km2": 347.25197059086275
+      },
+      {
+        "zone_id": "NK_b7EFVoDnsq",
+        "name": "Musienene",
+        "gap_km2": 0.05079703135378912,
+        "excess_km2": 0.0256221418091675,
+        "zone_km2": 1278.9244743317165
+      },
+      {
+        "zone_id": "NK_8ShegKHl9f",
+        "name": "Mutwanga",
+        "gap_km2": 0.06226377105999933,
+        "excess_km2": 0.016236167874876077,
+        "zone_km2": 1551.1784623458602
+      },
+      {
+        "zone_id": "NK_GnVyihvDhT",
+        "name": "Oicha",
+        "gap_km2": 0.05429225100005833,
+        "excess_km2": 0.018376745326709864,
+        "zone_km2": 1264.8071260081506
+      },
+      {
+        "zone_id": "NK_6eth5LA48R",
+        "name": "Vuhovi",
+        "gap_km2": 0.026577416400839604,
+        "excess_km2": 0.014678450232894677,
+        "zone_km2": 399.4478984798819
+      },
+      {
+        "zone_id": "NK_ljUZK02jPH",
+        "name": "Bambo",
+        "gap_km2": 0.015525704349753467,
+        "excess_km2": 0.010396265650484524,
+        "zone_km2": 838.7048814516589
+      },
+      {
+        "zone_id": "NK_9VleaCCSVV",
+        "name": "Binza",
+        "gap_km2": 0.037546091610450326,
+        "excess_km2": 0.016807996470837156,
+        "zone_km2": 1212.4891079893316
+      },
+      {
+        "zone_id": "NK_UI4gdkRcJN",
+        "name": "Birambizo",
+        "gap_km2": 0.016025672180154868,
+        "excess_km2": 0.014185692300219679,
+        "zone_km2": 515.9491647690558
+      },
+      {
+        "zone_id": "NK_CHrrgk0VQy",
+        "name": "Goma",
+        "gap_km2": 0.010762813593413868,
+        "excess_km2": 0.02189342437572949,
+        "zone_km2": 33.66091854761127
+      },
+      {
+        "zone_id": "NK_FXsalWtr0P",
+        "name": "Itebero",
+        "gap_km2": 0.10160795240125975,
+        "excess_km2": 0.07886389574881195,
+        "zone_km2": 5797.713293420899
+      },
+      {
+        "zone_id": "NK_JyGAtCw7sk",
+        "name": "Karisimbi",
+        "gap_km2": 0.026276550733253256,
+        "excess_km2": 0.014842948653865961,
+        "zone_km2": 49.51959654775434
+      },
+      {
+        "zone_id": "NK_Ln1ZwA3DjS",
+        "name": "Katoyi",
+        "gap_km2": 0.06998619847758204,
+        "excess_km2": 0.03359751766578812,
+        "zone_km2": 933.204925145266
+      },
+      {
+        "zone_id": "NK_kS8fhbZ1Q9",
+        "name": "Kayna",
+        "gap_km2": 0.06870708796932556,
+        "excess_km2": 0.026647512798502325,
+        "zone_km2": 1051.5274809767268
+      },
+      {
+        "zone_id": "NK_LGf8DxCvLl",
+        "name": "Kibirizi",
+        "gap_km2": 0.05256889642045022,
+        "excess_km2": 0.022452841527404933,
+        "zone_km2": 1361.1381300567593
+      },
+      {
+        "zone_id": "NK_5TxGT8OCod",
+        "name": "Kibua",
+        "gap_km2": 0.03035732839187626,
+        "excess_km2": 0.013692517752161269,
+        "zone_km2": 2099.643285680389
+      },
+      {
+        "zone_id": "NK_QRWzMYq4Fd",
+        "name": "Kirotshe",
+        "gap_km2": 0.051787536529790144,
+        "excess_km2": 0.0296040604503023,
+        "zone_km2": 926.1038489463324
+      },
+      {
+        "zone_id": "NK_T44R8omuVe",
+        "name": "Masisi",
+        "gap_km2": 0.0546317457019873,
+        "excess_km2": 0.025277680008920674,
+        "zone_km2": 1221.5688540620565
+      },
+      {
+        "zone_id": "NK_du5yBgEmIk",
+        "name": "Mweso",
+        "gap_km2": 0.03290282558759789,
+        "excess_km2": 0.010509363828705973,
+        "zone_km2": 1013.5201557583758
+      },
+      {
+        "zone_id": "NK_RnGV3Z8d0H",
+        "name": "Nyiragongo",
+        "gap_km2": 0.009806524785713486,
+        "excess_km2": 0.007619958851473982,
+        "zone_km2": 398.4033885996334
+      },
+      {
+        "zone_id": "NK_Tgo47mxVPT",
+        "name": "Pinga",
+        "gap_km2": 0.028128357791255373,
+        "excess_km2": 0.013328675790584457,
+        "zone_km2": 8014.328089141935
+      },
+      {
+        "zone_id": "NK_GUI6yaPZqj",
+        "name": "Rutshuru",
+        "gap_km2": 0.021846300456772383,
+        "excess_km2": 0.008428541200760618,
+        "zone_km2": 773.3230183124286
+      },
+      {
+        "zone_id": "NK_IQTs5MFDMS",
+        "name": "Rwanguba",
+        "gap_km2": 0.03684655319692513,
+        "excess_km2": 0.011071786284944141,
+        "zone_km2": 736.3247144795135
+      },
+      {
+        "zone_id": "NK_L6bmsVRSLl",
+        "name": "Walikale",
+        "gap_km2": 0.042096443234527096,
+        "excess_km2": 0.0054305288816120355,
+        "zone_km2": 6549.629950268487
+      },
+      {
+        "zone_id": "a4pMwNr59bj",
+        "name": "Abuzi",
+        "gap_km2": 0.11748752783022778,
+        "excess_km2": 0.03775524403294054,
+        "zone_km2": 11229.126045578729
+      },
+      {
+        "zone_id": "aU2jY9HAg9u",
+        "name": "Bili",
+        "gap_km2": 0.13479639952609812,
+        "excess_km2": 0.031223347899415367,
+        "zone_km2": 6512.559958054865
+      },
+      {
+        "zone_id": "HT0MyE7KoXx",
+        "name": "Bosobolo",
+        "gap_km2": 0.2513952650285491,
+        "excess_km2": 0.13404328811425562,
+        "zone_km2": 6417.975190496095
+      },
+      {
+        "zone_id": "R9J0n0C1U0s",
+        "name": "Businga",
+        "gap_km2": 0.10652887074596704,
+        "excess_km2": 0.019986770510034876,
+        "zone_km2": 5848.151004445131
+      },
+      {
+        "zone_id": "lIWxyiAegfN",
+        "name": "Gbadolite",
+        "gap_km2": 0.07941105213023161,
+        "excess_km2": 0.019630393248479587,
+        "zone_km2": 2075.542162126502
+      },
+      {
+        "zone_id": "N3EOJsjCXzW",
+        "name": "Karawa",
+        "gap_km2": 0.18242805966615308,
+        "excess_km2": 0.05926678998462654,
+        "zone_km2": 3256.4747268209558
+      },
+      {
+        "zone_id": "ARnHjae4l5S",
+        "name": "Loko",
+        "gap_km2": 0.21224220191849436,
+        "excess_km2": 0.12614894112482722,
+        "zone_km2": 5780.511307041891
+      },
+      {
+        "zone_id": "e3onjTOWxjS",
+        "name": "Mobayi Mbongo",
+        "gap_km2": 0.14863338854138466,
+        "excess_km2": 0.09722414256650064,
+        "zone_km2": 7491.9522565340485
+      },
+      {
+        "zone_id": "CSvyaLZJiEt",
+        "name": "Wapinda",
+        "gap_km2": 0.11183597541112922,
+        "excess_km2": 0.07012818905695077,
+        "zone_km2": 3367.843743112843
+      },
+      {
+        "zone_id": "PzrqwW6m5Wz",
+        "name": "Wasolo",
+        "gap_km2": 0.0868459236833836,
+        "excess_km2": 0.042034977359866076,
+        "zone_km2": 1179.9142808283837
+      },
+      {
+        "zone_id": "Bou7OgEKEp1",
+        "name": "Yakoma",
+        "gap_km2": 0.07278778214754508,
+        "excess_km2": 0.027568626286193842,
+        "zone_km2": 1479.6003401795235
+      },
+      {
+        "zone_id": "Qx49Xk4whc5",
+        "name": "Bena Dibele",
+        "gap_km2": 0.10983365807306478,
+        "excess_km2": 0.05416531429524209,
+        "zone_km2": 5600.453178284515
+      },
+      {
+        "zone_id": "lDx3qiOSC3F",
+        "name": "Djalo Ndjeka",
+        "gap_km2": 0.08030570815335565,
+        "excess_km2": 0.059376075530409626,
+        "zone_km2": 1837.546466126043
+      },
+      {
+        "zone_id": "IPDJ2AFLJ1q",
+        "name": "Katako Kombe",
+        "gap_km2": 0.17718684214787717,
+        "excess_km2": 0.03817017226297315,
+        "zone_km2": 14437.938145136519
+      },
+      {
+        "zone_id": "aUOLee25Tko",
+        "name": "Kole",
+        "gap_km2": 0.13440022922768624,
+        "excess_km2": 0.02814192102256848,
+        "zone_km2": 10682.623321111634
+      },
+      {
+        "zone_id": "fJD7wOwwi4M",
+        "name": "Lodja",
+        "gap_km2": 0.11196741070215281,
+        "excess_km2": 0.07330301084693465,
+        "zone_km2": 1869.248177425608
+      },
+      {
+        "zone_id": "L08zgLln431",
+        "name": "Lomela",
+        "gap_km2": 0.32002704757021505,
+        "excess_km2": 0.21789995279876812,
+        "zone_km2": 16128.226722996233
+      },
+      {
+        "zone_id": "x6qA2FLnw1e",
+        "name": "Lusambo",
+        "gap_km2": 0.09940937365663856,
+        "excess_km2": 0.027642100004840166,
+        "zone_km2": 6876.361185951315
+      },
+      {
+        "zone_id": "Bf1FDCIjIoE",
+        "name": "Omendjadi",
+        "gap_km2": 0.1395551719121018,
+        "excess_km2": 0.06473277734533418,
+        "zone_km2": 4863.6697720140555
+      },
+      {
+        "zone_id": "Rw3GsgKRHj5",
+        "name": "Ototo",
+        "gap_km2": 0.11922894148135778,
+        "excess_km2": 0.05239893838253047,
+        "zone_km2": 4407.046905736763
+      },
+      {
+        "zone_id": "hdi8WfQrxeD",
+        "name": "Tshudi Loto",
+        "gap_km2": 0.12321506045298604,
+        "excess_km2": 0.06331185714202373,
+        "zone_km2": 11601.65588464446
+      },
+      {
+        "zone_id": "UXxD0fWI2yS",
+        "name": "Vanga Kete",
+        "gap_km2": 0.1101597784348662,
+        "excess_km2": 0.05125954649697106,
+        "zone_km2": 3279.464784000614
+      },
+      {
+        "zone_id": "TJpOhLF2cXo",
+        "name": "Dikungu",
+        "gap_km2": 0.12829562340949177,
+        "excess_km2": 0.08038629717320199,
+        "zone_km2": 4398.004164154135
+      },
+      {
+        "zone_id": "S6nnhxGaPR3",
+        "name": "Minga",
+        "gap_km2": 0.2157629095299186,
+        "excess_km2": 0.06779576150864661,
+        "zone_km2": 7763.749861109435
+      },
+      {
+        "zone_id": "yzgZ77cqLEc",
+        "name": "Pania Mutombo",
+        "gap_km2": 0.10776902302307215,
+        "excess_km2": 0.058329268945480524,
+        "zone_km2": 5534.8720646725715
+      },
+      {
+        "zone_id": "fjTwDPXTHPR",
+        "name": "Tshumbe",
+        "gap_km2": 0.13830040495594598,
+        "excess_km2": 0.11894741015228116,
+        "zone_km2": 4817.963877221937
+      },
+      {
+        "zone_id": "dw6cxRCsTBH",
+        "name": "Wembo Nyama",
+        "gap_km2": 0.07322096591629759,
+        "excess_km2": 0.042969269696103485,
+        "zone_km2": 3172.9160808652064
+      },
+      {
+        "zone_id": "aOghManYK5E",
+        "name": "Bagira",
+        "gap_km2": 0.01495456381338132,
+        "excess_km2": 0.006769229571771443,
+        "zone_km2": 26.786043560196546
+      },
+      {
+        "zone_id": "Th9eFA4VSq6",
+        "name": "Bunyakiri",
+        "gap_km2": 0.21904820229475938,
+        "excess_km2": 0.08406411701161777,
+        "zone_km2": 2259.195262649729
+      },
+      {
+        "zone_id": "jOxDAa0HM4a",
+        "name": "Ibanda",
+        "gap_km2": 0.020625311440922306,
+        "excess_km2": 0.010290072919420662,
+        "zone_km2": 27.12569051942749
+      },
+      {
+        "zone_id": "Bxi65HPz420",
+        "name": "Idjwi",
+        "gap_km2": 0.1569241046594439,
+        "excess_km2": 0.09104769851959453,
+        "zone_km2": 905.295908541431
+      },
+      {
+        "zone_id": "zqUe1DuDMxH",
+        "name": "Kabare",
+        "gap_km2": 0.08683635506625861,
+        "excess_km2": 0.03351089839730341,
+        "zone_km2": 286.3212039205949
+      },
+      {
+        "zone_id": "bfFprcRp0YO",
+        "name": "Kadutu",
+        "gap_km2": 0.02223188883038997,
+        "excess_km2": 0.010775919785951524,
+        "zone_km2": 13.880338705389411
+      },
+      {
+        "zone_id": "OWrtstWKEly",
+        "name": "Kalehe",
+        "gap_km2": 0.12891223924024814,
+        "excess_km2": 0.044497441472763084,
+        "zone_km2": 567.1821326480267
+      },
+      {
+        "zone_id": "euP5fSU9vky",
+        "name": "Kalole",
+        "gap_km2": 0.1883409914133436,
+        "excess_km2": 0.03378839668333615,
+        "zone_km2": 6732.457397711511
+      },
+      {
+        "zone_id": "iPD8STDLALc",
+        "name": "Kalonge",
+        "gap_km2": 0.12500985466644668,
+        "excess_km2": 0.037105059006875406,
+        "zone_km2": 971.4236330479267
+      },
+      {
+        "zone_id": "rv3KA7DrJCO",
+        "name": "Kamituga",
+        "gap_km2": 0.1234285845860655,
+        "excess_km2": 0.052880708734573845,
+        "zone_km2": 1322.4254777547537
+      },
+      {
+        "zone_id": "lXfXl6ZJQWI",
+        "name": "Kaniola",
+        "gap_km2": 0.13111774199270212,
+        "excess_km2": 0.051396964971821425,
+        "zone_km2": 1224.747376898298
+      },
+      {
+        "zone_id": "TpB2SUwsDbn",
+        "name": "Katana",
+        "gap_km2": 0.09932470453744137,
+        "excess_km2": 0.048858994963375486,
+        "zone_km2": 378.64470502756245
+      },
+      {
+        "zone_id": "a2dADiJAGrT",
+        "name": "Kaziba",
+        "gap_km2": 0.07753160981335672,
+        "excess_km2": 0.0343616208531235,
+        "zone_km2": 402.0530802433222
+      },
+      {
+        "zone_id": "n1r14Rh3NvB",
+        "name": "Kitutu",
+        "gap_km2": 0.1727805644642274,
+        "excess_km2": 0.0553718601548584,
+        "zone_km2": 3129.883887843418
+      },
+      {
+        "zone_id": "UkT2MUS83YY",
+        "name": "Lulingu",
+        "gap_km2": 0.15465535106172196,
+        "excess_km2": 0.04442318678144628,
+        "zone_km2": 5708.856682188181
+      },
+      {
+        "zone_id": "oNybyvjU5ZT",
+        "name": "Minova",
+        "gap_km2": 0.10998314330462274,
+        "excess_km2": 0.06276440800807234,
+        "zone_km2": 999.413513520888
+      },
+      {
+        "zone_id": "cXkCT53xxfk",
+        "name": "Miti Murhesa",
+        "gap_km2": 0.09495839397954557,
+        "excess_km2": 0.035155980727329665,
+        "zone_km2": 420.60203264648754
+      },
+      {
+        "zone_id": "JzBIOZSJfmJ",
+        "name": "Mubumbano",
+        "gap_km2": 0.07497003792511871,
+        "excess_km2": 0.03253361397683447,
+        "zone_km2": 412.1409334282853
+      },
+      {
+        "zone_id": "tJmFpEp4TCb",
+        "name": "Mulungu",
+        "gap_km2": 0.22552643721863322,
+        "excess_km2": 0.0928990832107146,
+        "zone_km2": 7555.94273291047
+      },
+      {
+        "zone_id": "nfYQfVxJRyJ",
+        "name": "Mwana",
+        "gap_km2": 0.07757523520926397,
+        "excess_km2": 0.03468882168833631,
+        "zone_km2": 518.3833451693561
+      },
+      {
+        "zone_id": "Q3HTytyiRyL",
+        "name": "Mwenga",
+        "gap_km2": 0.18428254430426366,
+        "excess_km2": 0.04983380710446977,
+        "zone_km2": 2553.3708192181175
+      },
+      {
+        "zone_id": "sai4xbqW0CL",
+        "name": "Nyangezi",
+        "gap_km2": 0.05760379341854808,
+        "excess_km2": 0.02759765013931924,
+        "zone_km2": 226.54265098315005
+      },
+      {
+        "zone_id": "R1E0VjRQ4SN",
+        "name": "Nyantende",
+        "gap_km2": 0.03637074704326794,
+        "excess_km2": 0.01613316286438187,
+        "zone_km2": 58.574788584338705
+      },
+      {
+        "zone_id": "MOESL4KbKoV",
+        "name": "Shabunda",
+        "gap_km2": 0.27721774755718487,
+        "excess_km2": 0.06414691857820305,
+        "zone_km2": 4917.375738200393
+      },
+      {
+        "zone_id": "x4xQfjclCTo",
+        "name": "Walungu",
+        "gap_km2": 0.10096195743884961,
+        "excess_km2": 0.05779156236602199,
+        "zone_km2": 302.3765087179741
+      },
+      {
+        "zone_id": "roraCGWMUQ0",
+        "name": "Fizi",
+        "gap_km2": 0.21453439439449096,
+        "excess_km2": 0.07321224570925104,
+        "zone_km2": 4580.658474498699
+      },
+      {
+        "zone_id": "CP7PqKqIADY",
+        "name": "Haut Plateau",
+        "gap_km2": 0.12966486565303956,
+        "excess_km2": 0.06034543787297884,
+        "zone_km2": 1423.0699840031673
+      },
+      {
+        "zone_id": "ZwpyTsxIyb3",
+        "name": "Itombwe",
+        "gap_km2": 0.26931062913578857,
+        "excess_km2": 0.054231515981988256,
+        "zone_km2": 3259.257232344396
+      },
+      {
+        "zone_id": "lF2aCHDydzn",
+        "name": "Kimbi Lulenge",
+        "gap_km2": 0.2532196040907474,
+        "excess_km2": 0.11159575880887002,
+        "zone_km2": 4355.684172187334
+      },
+      {
+        "zone_id": "XFUHGajCqjY",
+        "name": "Lemera",
+        "gap_km2": 0.13556687246464214,
+        "excess_km2": 0.05654476367939265,
+        "zone_km2": 830.2759114714277
+      },
+      {
+        "zone_id": "i3NxrFDG9hU",
+        "name": "Minembwe",
+        "gap_km2": 0.15095481087190998,
+        "excess_km2": 0.030396433107102695,
+        "zone_km2": 1690.008191189099
+      },
+      {
+        "zone_id": "pWBu6qPNvdv",
+        "name": "Nundu",
+        "gap_km2": 0.09398854087892544,
+        "excess_km2": 0.05375664018268103,
+        "zone_km2": 1353.3671681187489
+      },
+      {
+        "zone_id": "jkonpGckbPg",
+        "name": "Ruzizi",
+        "gap_km2": 0.1440171728368609,
+        "excess_km2": 0.05924727257671979,
+        "zone_km2": 809.4309894841659
+      },
+      {
+        "zone_id": "mx8PkwuIR5x",
+        "name": "Uvira",
+        "gap_km2": 0.060890409744536064,
+        "excess_km2": 0.030257431606792385,
+        "zone_km2": 335.32435661996186
+      },
+      {
+        "zone_id": "aVeCzXx2CDZ",
+        "name": "Bangabola",
+        "gap_km2": 0.02281063226228847,
+        "excess_km2": 0.023388139502136626,
+        "zone_km2": 1974.9160615747328
+      },
+      {
+        "zone_id": "k31uAjnzhTj",
+        "name": "Bogosenubea",
+        "gap_km2": 0.12938545362872858,
+        "excess_km2": 0.05332225881171605,
+        "zone_km2": 5429.3803547856205
+      },
+      {
+        "zone_id": "izt3XGlBrmK",
+        "name": "Bokonzi",
+        "gap_km2": 0.10257882096124842,
+        "excess_km2": 0.05690796167583437,
+        "zone_km2": 7080.005912873395
+      },
+      {
+        "zone_id": "kYp7VK3USwS",
+        "name": "Bominenge",
+        "gap_km2": 0.04191285104040691,
+        "excess_km2": 0.025195332936409236,
+        "zone_km2": 1633.0233225832446
+      },
+      {
+        "zone_id": "FzA1yCf8PY7",
+        "name": "Boto",
+        "gap_km2": 0.060629615381575,
+        "excess_km2": 0.02174637106905219,
+        "zone_km2": 2008.3165288297098
+      },
+      {
+        "zone_id": "J1nws7yZLvv",
+        "name": "Budjala",
+        "gap_km2": 0.05933523815011112,
+        "excess_km2": 0.02243605489013971,
+        "zone_km2": 3975.516320043046
+      },
+      {
+        "zone_id": "uCYafBxBtO8",
+        "name": "Bulu",
+        "gap_km2": 0.05381801617778015,
+        "excess_km2": 0.030640457522318667,
+        "zone_km2": 2780.853963772118
+      },
+      {
+        "zone_id": "hlvN8zeyDZz",
+        "name": "Bwamanda",
+        "gap_km2": 0.06740845901303823,
+        "excess_km2": 0.06309956685696895,
+        "zone_km2": 2947.4007788796007
+      },
+      {
+        "zone_id": "F2sZHvPlln6",
+        "name": "Gemena",
+        "gap_km2": 0.12793780965393267,
+        "excess_km2": 0.04339418958436463,
+        "zone_km2": 1722.187990986621
+      },
+      {
+        "zone_id": "C6xrZPQNxHd",
+        "name": "Kungu",
+        "gap_km2": 0.05921701553050529,
+        "excess_km2": 0.03050603788220912,
+        "zone_km2": 3258.3027719607467
+      },
+      {
+        "zone_id": "ArdlF8PnpYL",
+        "name": "Libenge",
+        "gap_km2": 0.12940100188238973,
+        "excess_km2": 0.08014694037203894,
+        "zone_km2": 8711.090499362128
+      },
+      {
+        "zone_id": "HL8XdWF8Sne",
+        "name": "Mawuya",
+        "gap_km2": 0.042126067197167924,
+        "excess_km2": 0.024633059416955958,
+        "zone_km2": 3446.3786223800553
+      },
+      {
+        "zone_id": "BWravV88qKy",
+        "name": "Mbaya",
+        "gap_km2": 0.00992274472768162,
+        "excess_km2": 0.023265361133365015,
+        "zone_km2": 1198.4712304511934
+      },
+      {
+        "zone_id": "GMlNzqj2WDG",
+        "name": "Ndage",
+        "gap_km2": 0.06309554032871037,
+        "excess_km2": 0.024164133487494216,
+        "zone_km2": 2925.4274413466233
+      },
+      {
+        "zone_id": "nX75O17I2sY",
+        "name": "Tandala",
+        "gap_km2": 0.08394320380216902,
+        "excess_km2": 0.02281262903239819,
+        "zone_km2": 1991.94427494731
+      },
+      {
+        "zone_id": "QNFYEQrW7Dy",
+        "name": "Zongo",
+        "gap_km2": 0.03166578884642173,
+        "excess_km2": 0.006358015211775423,
+        "zone_km2": 924.4868114233436
+      },
+      {
+        "zone_id": "dihBljVQG6z",
+        "name": "Ankoro",
+        "gap_km2": 0.493048714044996,
+        "excess_km2": 0.17837739865817454,
+        "zone_km2": 9374.533912431025
+      },
+      {
+        "zone_id": "QmaankDWQSm",
+        "name": "Kabalo",
+        "gap_km2": 0.6836780929851088,
+        "excess_km2": 0.2042851429334732,
+        "zone_km2": 14789.356858387337
+      },
+      {
+        "zone_id": "pCawLGK8jaD",
+        "name": "Kiambi",
+        "gap_km2": 0.6477002525165519,
+        "excess_km2": 0.17472294378614334,
+        "zone_km2": 18372.642964632403
+      },
+      {
+        "zone_id": "rDRhOPd3q1u",
+        "name": "Kongolo",
+        "gap_km2": 0.4886678043236559,
+        "excess_km2": 0.07793932973398647,
+        "zone_km2": 8992.138475406924
+      },
+      {
+        "zone_id": "oU2G5jtXxFx",
+        "name": "Manono",
+        "gap_km2": 0.5254137406209474,
+        "excess_km2": 0.17032595639862405,
+        "zone_km2": 6502.9955212318255
+      },
+      {
+        "zone_id": "W7IdWpJnPra",
+        "name": "Mbulula",
+        "gap_km2": 0.30675252445515355,
+        "excess_km2": 0.08751739673162019,
+        "zone_km2": 3681.437932492082
+      },
+      {
+        "zone_id": "kH7KijWY3eF",
+        "name": "Kalemie",
+        "gap_km2": 0.35840618447823214,
+        "excess_km2": 0.12247591592782583,
+        "zone_km2": 9862.455562001765
+      },
+      {
+        "zone_id": "dj29qACRqOf",
+        "name": "Kansimba",
+        "gap_km2": 0.4945959352427474,
+        "excess_km2": 0.14079162356775493,
+        "zone_km2": 13513.363892071466
+      },
+      {
+        "zone_id": "adxBRCwSlWc",
+        "name": "Moba",
+        "gap_km2": 0.3691987705852865,
+        "excess_km2": 0.09077562203182717,
+        "zone_km2": 9925.299965631348
+      },
+      {
+        "zone_id": "SpDmHrCCVal",
+        "name": "Nyemba",
+        "gap_km2": 0.395098631284926,
+        "excess_km2": 0.11420136934186627,
+        "zone_km2": 9051.419965187562
+      },
+      {
+        "zone_id": "uz41FkMd6Gb",
+        "name": "Nyunzu",
+        "gap_km2": 0.6982391261843415,
+        "excess_km2": 0.2605951997302236,
+        "zone_km2": 15864.804815539195
+      },
+      {
+        "zone_id": "jaNYqjAceGA",
+        "name": "Bafwagbogbo",
+        "gap_km2": 0.49280285483586844,
+        "excess_km2": 0.29904588181606584,
+        "zone_km2": 12390.341453742823
+      },
+      {
+        "zone_id": "pLBZiohnxFC",
+        "name": "Bafwasende",
+        "gap_km2": 0.34313372038554185,
+        "excess_km2": 0.20351556647924263,
+        "zone_km2": 17888.345374855184
+      },
+      {
+        "zone_id": "WxBLTUjeyfB",
+        "name": "Banalia",
+        "gap_km2": 0.5051404447139561,
+        "excess_km2": 0.24550667538453233,
+        "zone_km2": 16054.766518171387
+      },
+      {
+        "zone_id": "dxiEfVDsieA",
+        "name": "Bengamisa",
+        "gap_km2": 0.29492178345519293,
+        "excess_km2": 0.21767292979570368,
+        "zone_km2": 6662.266155730203
+      },
+      {
+        "zone_id": "Al5GBxzCgMe",
+        "name": "Kabondo",
+        "gap_km2": 0.0703478786740932,
+        "excess_km2": 0.07715919521708754,
+        "zone_km2": 804.144753817551
+      },
+      {
+        "zone_id": "cbLNDeAYrGo",
+        "name": "Lowa",
+        "gap_km2": 0.5153877946110904,
+        "excess_km2": 0.34055283789246305,
+        "zone_km2": 12528.420143582784
+      },
+      {
+        "zone_id": "I9d1F9TGn33",
+        "name": "Lubunga",
+        "gap_km2": 0.20712174062549732,
+        "excess_km2": 0.10936365997261538,
+        "zone_km2": 930.3670821106437
+      },
+      {
+        "zone_id": "ZHIrX4z487c",
+        "name": "Makiso Kisangani",
+        "gap_km2": 0.09602577148981854,
+        "excess_km2": 0.05613526902185211,
+        "zone_km2": 205.15544369751277
+      },
+      {
+        "zone_id": "wOWB7WbNuSN",
+        "name": "Mangobo",
+        "gap_km2": 0.024085226484886677,
+        "excess_km2": 0.008249609880955624,
+        "zone_km2": 17.928661362424904
+      },
+      {
+        "zone_id": "G2crAXygKeF",
+        "name": "Opala",
+        "gap_km2": 0.5853108810003997,
+        "excess_km2": 0.20800889936728462,
+        "zone_km2": 17516.850589410384
+      },
+      {
+        "zone_id": "G1OIhUfxLw5",
+        "name": "Opienge",
+        "gap_km2": 0.4313792539515449,
+        "excess_km2": 0.21032130642495045,
+        "zone_km2": 21027.741065806604
+      },
+      {
+        "zone_id": "IMkgSD6FVjc",
+        "name": "Tshopo",
+        "gap_km2": 0.06576341497074022,
+        "excess_km2": 0.058970088545775325,
+        "zone_km2": 2256.716685641492
+      },
+      {
+        "zone_id": "ThkZT6koPKj",
+        "name": "Ubundu",
+        "gap_km2": 0.40434442569179735,
+        "excess_km2": 0.17138490446720767,
+        "zone_km2": 15522.76734785261
+      },
+      {
+        "zone_id": "RowlA1nBHee",
+        "name": "Wanierukula",
+        "gap_km2": 0.43695337445522947,
+        "excess_km2": 0.23814615547935708,
+        "zone_km2": 8422.43644855024
+      },
+      {
+        "zone_id": "HHv5opVWeoY",
+        "name": "Yahisuli",
+        "gap_km2": 0.3030736985701172,
+        "excess_km2": 0.0731573342767443,
+        "zone_km2": 3165.5979461179672
+      },
+      {
+        "zone_id": "IQjyCunMvUt",
+        "name": "Yakusu",
+        "gap_km2": 0.38536269799131995,
+        "excess_km2": 0.12418126496973933,
+        "zone_km2": 3221.5957541451203
+      },
+      {
+        "zone_id": "S8Vd8dUvIqT",
+        "name": "Yaleko",
+        "gap_km2": 0.383498825626051,
+        "excess_km2": 0.2513751190922372,
+        "zone_km2": 8056.696957238819
+      },
+      {
+        "zone_id": "yS5rrhCjubi",
+        "name": "Basali",
+        "gap_km2": 0.33527655780450455,
+        "excess_km2": 0.2260644125152254,
+        "zone_km2": 11959.64389561192
+      },
+      {
+        "zone_id": "SxrrguFFktT",
+        "name": "Basoko",
+        "gap_km2": 0.28962888150645766,
+        "excess_km2": 0.09939681380482625,
+        "zone_km2": 4556.2981031288655
+      },
+      {
+        "zone_id": "dtBcztLoZpn",
+        "name": "Isangi",
+        "gap_km2": 0.266561593392209,
+        "excess_km2": 0.11905482799540815,
+        "zone_km2": 3510.5157984113785
+      },
+      {
+        "zone_id": "D4KWg03yZrX",
+        "name": "Yabaondo",
+        "gap_km2": 0.3179348943367183,
+        "excess_km2": 0.11606246412611243,
+        "zone_km2": 4267.160475891101
+      },
+      {
+        "zone_id": "quf7vedArhs",
+        "name": "Yahuma",
+        "gap_km2": 0.6779974703209872,
+        "excess_km2": 0.34541438559622345,
+        "zone_km2": 18882.04335400686
+      },
+      {
+        "zone_id": "CPZTm1VIXB9",
+        "name": "Yalimbongo",
+        "gap_km2": 0.2749698913185827,
+        "excess_km2": 0.20585517942475987,
+        "zone_km2": 5855.005323866625
+      },
+      {
+        "zone_id": "gBHYNsh9EjA",
+        "name": "Befale",
+        "gap_km2": 0.22792935729324473,
+        "excess_km2": 0.10244789509942213,
+        "zone_km2": 11300.383541008398
+      },
+      {
+        "zone_id": "Uyz1XxXNBKB",
+        "name": "Boende",
+        "gap_km2": 0.38226398173817033,
+        "excess_km2": 0.16409325095093352,
+        "zone_km2": 12254.503620841351
+      },
+      {
+        "zone_id": "J7p1ASHGpX4",
+        "name": "Djolu",
+        "gap_km2": 0.21622788826928477,
+        "excess_km2": 0.13798270234008017,
+        "zone_km2": 9107.495176217037
+      },
+      {
+        "zone_id": "hM2ZsK1vEox",
+        "name": "Lingomo",
+        "gap_km2": 0.21594739547718622,
+        "excess_km2": 0.1329202363644825,
+        "zone_km2": 9029.857175813937
+      },
+      {
+        "zone_id": "Oiv2yYIjRrm",
+        "name": "Mompono",
+        "gap_km2": 0.12563251062191988,
+        "excess_km2": 0.06481462481879108,
+        "zone_km2": 5785.51531371948
+      },
+      {
+        "zone_id": "VnNdiJcF3rF",
+        "name": "Monkoto",
+        "gap_km2": 0.26501903296837387,
+        "excess_km2": 0.16209754691332248,
+        "zone_km2": 28438.076056577793
+      },
+      {
+        "zone_id": "qa0zXM6tGPJ",
+        "name": "Wema",
+        "gap_km2": 0.23379964164942357,
+        "excess_km2": 0.18530864671340166,
+        "zone_km2": 13351.149712860895
+      },
+      {
+        "zone_id": "rhVkq8RX6BV",
+        "name": "Bokungu",
+        "gap_km2": 0.19483719735910715,
+        "excess_km2": 0.10518610533274927,
+        "zone_km2": 8285.982675017252
+      },
+      {
+        "zone_id": "PpY62UBIBEf",
+        "name": "Busanga",
+        "gap_km2": 0.09712960407975478,
+        "excess_km2": 0.05342761153426676,
+        "zone_km2": 4078.940686138184
+      },
+      {
+        "zone_id": "S3K6ShnHjIY",
+        "name": "Ikela",
+        "gap_km2": 0.3644515994507547,
+        "excess_km2": 0.16031745141848236,
+        "zone_km2": 15511.388782820206
+      },
+      {
+        "zone_id": "sJNFC3s1djp",
+        "name": "Mondombe",
+        "gap_km2": 0.17418904901895663,
+        "excess_km2": 0.0519306987689325,
+        "zone_km2": 7546.322119890519
+      },
+      {
+        "zone_id": "pVmIEdIFeUJ",
+        "name": "Yalifafu",
+        "gap_km2": 0.18082626044293065,
+        "excess_km2": 0.05213612946373408,
+        "zone_km2": 10433.623687790465
+      }
+    ]
+  },
+  "crosswalk_summary": {
+    "records": 424,
+    "without_uid": 104,
+    "without_uid_top_iou_over_09": 41
+  },
+  "limitations": [
+    "Small slivers can be introduced by independent simplification.",
+    "Gap means health-zone area not covered by its assigned health areas, not an internationally adjudicated national boundary gap.",
+    "Candidate IoU does not establish lineage or validity period. No candidate is automatically promoted."
+  ],
+  "unsimplified_largest_overlap_recheck": {
+    "zone_overlap": [
+      {
+        "left": 478,
+        "right": 483,
+        "approximate_km2": 0.08678724910589058,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 493,
+        "right": 496,
+        "approximate_km2": 0.07806401416662218,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 493,
+        "right": 516,
+        "approximate_km2": 0.07373553756401367,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 356,
+        "right": 507,
+        "approximate_km2": 0.0653674092960059,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 487,
+        "right": 499,
+        "approximate_km2": 0.06180845201450068,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 493,
+        "right": 500,
+        "approximate_km2": 0.058370694724445185,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 410,
+        "right": 414,
+        "approximate_km2": 0.057554576340082035,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 359,
+        "right": 505,
+        "approximate_km2": 0.056531957670312646,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 473,
+        "right": 474,
+        "approximate_km2": 0.05522913010060106,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 247,
+        "right": 248,
+        "approximate_km2": 0.05269572378247333,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 347,
+        "right": 497,
+        "approximate_km2": 0.052051231413328604,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 67,
+        "right": 300,
+        "approximate_km2": 0.04973602808658273,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 346,
+        "right": 489,
+        "approximate_km2": 0.04932194914311922,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 351,
+        "right": 506,
+        "approximate_km2": 0.04871644403510906,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 505,
+        "right": 510,
+        "approximate_km2": 0.04847687535678082,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 499,
+        "right": 503,
+        "approximate_km2": 0.04839375478509425,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 486,
+        "right": 501,
+        "approximate_km2": 0.04791210344194016,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 82,
+        "right": 484,
+        "approximate_km2": 0.04591960173362407,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 475,
+        "right": 480,
+        "approximate_km2": 0.04560704121975084,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 412,
+        "right": 516,
+        "approximate_km2": 0.042202631189574534,
+        "unsimplified_km2": 0.0
+      }
+    ],
+    "area_overlap": [
+      {
+        "left": 7101,
+        "right": 7132,
+        "approximate_km2": 0.09062988750613905,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 6905,
+        "right": 7146,
+        "approximate_km2": 0.07507519440314021,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 6710,
+        "right": 7043,
+        "approximate_km2": 0.06925372788207379,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 4390,
+        "right": 4540,
+        "approximate_km2": 0.06712746746842191,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 7052,
+        "right": 7232,
+        "approximate_km2": 0.05891515342407821,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 7232,
+        "right": 7413,
+        "approximate_km2": 0.056048824668588876,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 5501,
+        "right": 5532,
+        "approximate_km2": 0.054964469743490216,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 5572,
+        "right": 5598,
+        "approximate_km2": 0.05333544612392687,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 1296,
+        "right": 1370,
+        "approximate_km2": 0.05187607009826867,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 7103,
+        "right": 7142,
+        "approximate_km2": 0.05053581264911019,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 6575,
+        "right": 6686,
+        "approximate_km2": 0.04931934601499483,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 5713,
+        "right": 6026,
+        "approximate_km2": 0.04874635180566991,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 7213,
+        "right": 7237,
+        "approximate_km2": 0.048650741446947206,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 1360,
+        "right": 1422,
+        "approximate_km2": 0.047719362459584885,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 7004,
+        "right": 7029,
+        "approximate_km2": 0.04732961602540838,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 7062,
+        "right": 7110,
+        "approximate_km2": 0.04728968961467007,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 6959,
+        "right": 7171,
+        "approximate_km2": 0.04630767011760366,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 7139,
+        "right": 7160,
+        "approximate_km2": 0.04557228736706246,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 4685,
+        "right": 4939,
+        "approximate_km2": 0.043919739773944595,
+        "unsimplified_km2": 0.0
+      },
+      {
+        "left": 6229,
+        "right": 7043,
+        "approximate_km2": 0.043604050208364914,
+        "unsimplified_km2": 0.0
+      }
+    ]
+  },
+  "unsimplified_largest_gap_recheck": [
+    {
+      "zone_id": "uz41FkMd6Gb",
+      "approximate_gap_km2": 0.6982391261843415,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "QmaankDWQSm",
+      "approximate_gap_km2": 0.6836780929851088,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "quf7vedArhs",
+      "approximate_gap_km2": 0.6779974703209872,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "pCawLGK8jaD",
+      "approximate_gap_km2": 0.6477002525165519,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "G2crAXygKeF",
+      "approximate_gap_km2": 0.5853108810003997,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "oU2G5jtXxFx",
+      "approximate_gap_km2": 0.5254137406209474,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "cbLNDeAYrGo",
+      "approximate_gap_km2": 0.5153877946110904,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "WxBLTUjeyfB",
+      "approximate_gap_km2": 0.5051404447139561,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "dj29qACRqOf",
+      "approximate_gap_km2": 0.4945959352427474,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    },
+    {
+      "zone_id": "dihBljVQG6z",
+      "approximate_gap_km2": 0.493048714044996,
+      "unsimplified_gap_km2": 0.0,
+      "unsimplified_excess_km2": 0.0
+    }
+  ]
+}
