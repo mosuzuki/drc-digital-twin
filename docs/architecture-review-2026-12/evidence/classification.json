@@ -1,0 +1,570 @@
+{
+  "baseline": "ad9b8c985e0f6bd1719a3a19c60b20bfc7d1573a",
+  "proposed_only": true,
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": ".gitignore",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "LICENSE",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "README.md",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/catalog.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase2-lock.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase2-quality.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase2-snapshot.json.gz",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase2-sources.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/crosswalk-candidates.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/dhs-controls.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/interpretation.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/laboratory.json",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/lock.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/performance-scale.json",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/performance.json",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/population-comparison.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/samples.json.gz",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/sources.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase3/topology.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/SH.DYN.MORT.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/SP.POP.0014.TO.ZS.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/SP.POP.65UP.TO.ZS.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/SP.POP.TOTL.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/SP.URB.TOTL.IN.ZS.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/ebola-interim.json",
+      "classification": "統合",
+      "rationale": "共通のsource/observation/run契約に統合し旧IDと互換出力を保持する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/experiments.json",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/phase4/temporal.json",
+      "classification": "統合",
+      "rationale": "共通のsource/observation/run契約に統合し旧IDと互換出力を保持する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/synthetic-margin-example.json",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/upstream/adm1-metadata.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/upstream/adm1.geojson.gz",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "data/upstream/wdi-population.json",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/architecture.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/data-catalog.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/legacy-audit.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/methods.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/phase2-validation.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/phase2.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/phase3-data-quality.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/phase3-methods.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/phase3-validation.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/phase4-progress.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "classification": "維持",
+      "rationale": "過去フェーズの記録として保存。採択後に新設計への参照を追記する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "modules/ebola/README.md",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "modules/ebola/data/reports.json",
+      "classification": "統合",
+      "rationale": "共通のsource/observation/run契約に統合し旧IDと互換出力を保持する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "modules/ebola/outbreaks.csv",
+      "classification": "統合",
+      "rationale": "共通のsource/observation/run契約に統合し旧IDと互換出力を保持する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "modules/ebola/prepare.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "modules/ebola/validate.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "requirements-phase2.txt",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "research/dynamic.py",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "research/synthetic.py",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/acquire.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/acquire_phase3.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/acquire_phase4.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/archive_sources.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/benchmark_scale.py",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/build.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/check_topology.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/check_web.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/export_phase2.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/export_phase3.py",
+      "classification": "統合",
+      "rationale": "共通のsource/observation/run契約に統合し旧IDと互換出力を保持する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/export_phase4.py",
+      "classification": "統合",
+      "rationale": "共通のsource/observation/run契約に統合し旧IDと互換出力を保持する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/lock_phase3.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/process_phase2.py",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/process_phase3.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/quality_exact_sample.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/quality_phase3.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/run_laboratory.py",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "scripts/synthetic_margins.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "tests/test_build.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "tests/test_dynamic.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "tests/test_phase2.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "tests/test_phase3.py",
+      "classification": "維持",
+      "rationale": "既存研究資産・検証・再現性・出典を継承する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "web/app.js",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "web/dynamic-engine.js",
+      "classification": "研究用アーカイブへ移動",
+      "rationale": "仮想標本・技術検証として保存し、採択後に主要研究画面から分離する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "web/dynamic.js",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "web/index.html",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "web/lab.js",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    },
+    {
+      "path": "web/style.css",
+      "classification": "改修",
+      "rationale": "時点・出典・契約と研究目的に沿って段階的に改修する",
+      "action_now": "unchanged",
+      "review_reference": "01-current-system.md; 06-migration.md"
+    }
+  ],
+  "out_of_scope": [
+    "全国民の個票生成を既定経路とする開発",
+    "研究課題と接続しない2状態ベンチマークの機能拡張"
+  ]
+}

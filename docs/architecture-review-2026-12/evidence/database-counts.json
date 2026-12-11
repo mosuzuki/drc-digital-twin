@@ -1,0 +1,47 @@
+{
+  "laboratory.sqlite": {
+    "bytes": 3125248,
+    "rows": {
+      "run": 30,
+      "household": 3000,
+      "person": 16211,
+      "evidence": 4
+    }
+  },
+  "dynamic.sqlite": {
+    "bytes": 77824,
+    "rows": {
+      "source": 5,
+      "observation": 130,
+      "revision": 0
+    }
+  },
+  "historical.sqlite": {
+    "bytes": 8192,
+    "rows": {
+      "report": 2
+    }
+  },
+  "ebola.sqlite": {
+    "bytes": 32768,
+    "rows": {
+      "source": 5,
+      "report": 7,
+      "comparison": 4
+    }
+  },
+  "drc.sqlite": {
+    "bytes": 78041088,
+    "rows": {
+      "quality": 10,
+      "source": 46,
+      "geography": 10266,
+      "population": 410640,
+      "indicator": 1557,
+      "crosswalk": 424,
+      "household_margin": 9,
+      "synthetic_run": 0,
+      "synthetic_household": 0
+    }
+  }
+}
