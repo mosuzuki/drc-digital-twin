@@ -1,6 +1,7 @@
 """Build the static site from pinned public data or a separate local preview."""
 import argparse
 import csv
+import gzip
 import hashlib
 import json
 import math
@@ -8,7 +9,6 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
-import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = json.loads((ROOT / "data/catalog.json").read_text())
@@ -22,10 +22,19 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def checked_bytes(raw, source):
+    require(hashlib.sha256(raw).hexdigest() == source["sha256"],
+            f"Checksum mismatch: {source['title']}")
+    return raw
+
+
 def checked_json(path, source):
-    raw = path.read_bytes()
-    require(hashlib.sha256(raw).hexdigest() == source["sha256"], f"Checksum mismatch: {path}")
-    return json.loads(raw)
+    return json.loads(checked_bytes(path.read_bytes(), source))
+
+
+def adm1_bytes():
+    compressed = (ROOT / "data/upstream/adm1.geojson.gz").read_bytes()
+    return checked_bytes(gzip.decompress(compressed), SOURCES["adm1"])
 
 
 def validate_boundary(feature):
@@ -44,14 +53,7 @@ def validate_boundary(feature):
 
 def public_data():
     inputs = ROOT / "data/upstream"
-    boundary_file = inputs / "adm1.geojson"
-    boundary = SOURCES["adm1"]
-    if not boundary_file.exists():
-        with urllib.request.urlopen(boundary["download"], timeout=60) as response:
-            raw = response.read()
-        require(hashlib.sha256(raw).hexdigest() == boundary["sha256"], "ADM1 download changed")
-        boundary_file.write_bytes(raw)
-    geo = checked_json(boundary_file, boundary)
+    geo = json.loads(adm1_bytes())
     ids = set()
     for feature in geo["features"]:
         validate_boundary(feature)
@@ -144,7 +146,7 @@ def build(legacy=None):
         geo, month, qa = legacy_data(legacy)
         manifest.update(mode="local_review", legacy_month=month, legacy_qa=qa)
     shutil.copytree(ROOT / "web", out, dirs_exist_ok=True)
-    shutil.copyfile(ROOT / "data/upstream/adm1.geojson", out / "adm1.geojson")
+    (out / "adm1.geojson").write_bytes(adm1_bytes())
     manifest["catalog"] = CATALOG
     (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, sort_keys=True), encoding="utf-8")
     if legacy:
