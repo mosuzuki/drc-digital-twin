@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -45,11 +46,11 @@ class PublicDataTests(unittest.TestCase):
 
     def test_public_build_is_reproducible(self):
         output = build()
-        expected = {"index.html", "style.css", "app.js", "adm1.geojson", "manifest.json"}
+        expected = {"index.html", "style.css", "app.js", "adm1.geojson", "manifest.json", "research.json", "drc.sqlite"}
         self.assertEqual({p.name for p in output.iterdir()}, expected)
-        snapshot = {p.name: p.read_bytes() for p in output.iterdir()}
-        self.assertEqual(snapshot, {p.name: p.read_bytes() for p in build().iterdir()})
-        self.assertNotIn("legacy_qa", json.loads(snapshot["manifest.json"]))
+        snapshot = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in output.iterdir()}
+        self.assertEqual(snapshot, {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in build().iterdir()})
+        self.assertNotIn("legacy_qa", json.loads((output / "manifest.json").read_text()))
 
 
 @unittest.skipUnless(os.getenv("LEGACY_REPO"), "set LEGACY_REPO to a local drc_mobility clone")

@@ -1,0 +1,43 @@
+{
+  "health_zones": {
+    "records": 519,
+    "invalid": 0,
+    "missing_uid": 0
+  },
+  "health_areas": {
+    "records": 9720,
+    "invalid": 0,
+    "missing_uid": 12
+  },
+  "zone_duplicate_uids": {},
+  "legacy_crosswalk": {
+    "records": 424,
+    "matched": 320
+  },
+  "areas_without_unique_parent": 0,
+  "area_parent_spatial_mismatch": 0,
+  "population": {
+    "national": 111036378.00224596,
+    "unassigned": 88713.18904285153,
+    "assigned": 110947664.81329,
+    "method": "1 km cell-centre allocation; overlapping cells use last feature in ascending source OBJECTID order"
+  },
+  "health_facilities": {
+    "records": 38957,
+    "joined": 38953,
+    "unmatched": 4,
+    "spatial_mismatch": 0
+  },
+  "settlement_names": {
+    "records": 128236,
+    "joined": 128236,
+    "unmatched": 0,
+    "spatial_mismatch": 0
+  },
+  "rwi": {
+    "records": 65606,
+    "unmatched": 336,
+    "ambiguous": 0,
+    "matched": 65270
+  }
+}

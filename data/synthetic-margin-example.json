@@ -1,0 +1,29 @@
+{
+  "value_kind": "synthetic",
+  "method": "largest remainder; seeded tie order",
+  "seed": 20261211,
+  "households": 10000,
+  "categories": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9+"
+  ],
+  "counts": [
+    669,
+    859,
+    1189,
+    1449,
+    1508,
+    1349,
+    1029,
+    789,
+    1159
+  ],
+  "assumptions": "National household-size margins only. 9+ remains open. Household membership, individual people and spatial allocation are unspecified."
+}

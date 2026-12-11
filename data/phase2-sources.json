@@ -1,0 +1,446 @@
+[
+  {
+    "id": "cod_f_00_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_00_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_00_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "3d74b074a7ff54c279b45a701527f19d8c9585613e61c952921143393e073fcb"
+  },
+  {
+    "id": "cod_f_01_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_01_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_01_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "5e128ae90d14b86cc54228d27a8012ee9bcbd0b5971bacd1c5bc460a4ba04fd6"
+  },
+  {
+    "id": "cod_f_05_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_05_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_05_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "7aaa85e854e9a5003d0719b82775fc1ba986445dd7b2f19b3974778736a8bd92"
+  },
+  {
+    "id": "cod_f_10_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_10_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_10_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "da46b0aa43f32e94e730da4036766d1a5d5cf467eae398d216fc75efcbb5fd40"
+  },
+  {
+    "id": "cod_f_15_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_15_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_15_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "4600ac189c70c8492f3af9c64d811dbf06072242163642c6d829743c746ad3be"
+  },
+  {
+    "id": "cod_f_20_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_20_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_20_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "8d99fda3f044f3e28de18c91468ee3ae5e566304121d46fcdffa9d1afcba9853"
+  },
+  {
+    "id": "cod_f_25_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_25_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_25_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "8acc0860b4f00a471228e85db1c492cf452190807e76b9cc7060fec13beb3708"
+  },
+  {
+    "id": "cod_f_30_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_30_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_30_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "5ebe6640d9f21ea05cf2a87a86ad84e0a073a2126263166f819de52dd9ac9f20"
+  },
+  {
+    "id": "cod_f_35_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_35_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_35_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "2f7ee606ca6603d261c3ae21558e37f491335a306b2e9ff799e04341d72b5266"
+  },
+  {
+    "id": "cod_f_40_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_40_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_40_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "8136a046dda70de4409975e848e96244bda24e3dd4684e1049d0c650a9efe564"
+  },
+  {
+    "id": "cod_f_45_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_45_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_45_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "be518d6a5b84042aadf7e662261fc2033fab0a164a8f81882f4c5dda0d48324b"
+  },
+  {
+    "id": "cod_f_50_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_50_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_50_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "7a0fc388f441072c92b0c317052be557002dcbc647433453c7f576fe927deb0c"
+  },
+  {
+    "id": "cod_f_55_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_55_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_55_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "bbf1ea4ce9016f89ca793e121180c4478ecba5f60069acbeb191455ee48adf9d"
+  },
+  {
+    "id": "cod_f_60_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_60_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_60_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "94e8276f1f51dfda7a47a5670cb595b107bf8101214c18fa294e1a4e4910c152"
+  },
+  {
+    "id": "cod_f_65_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_65_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_65_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "f0d8f863c719172dc9a8902bd84a67eec7ee974a784bef951dfe5b65e451ca59"
+  },
+  {
+    "id": "cod_f_70_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_70_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_70_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "5682ad4618c8a282feac30b8e9764e74d887e7b1d13c81ba9e16a3681b6c235b"
+  },
+  {
+    "id": "cod_f_75_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_75_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_75_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "4e71c517b3fada06b4c86f92a7a1cf0492e2bca42a81b7a5aea021d6b618a1ab"
+  },
+  {
+    "id": "cod_f_80_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_80_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_80_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "aaf7d0510f193b4217958a7390d671ebc2ccebe70f5a8ddcab5007638f067021"
+  },
+  {
+    "id": "cod_f_85_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_85_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_85_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "0069ba063d56ad9581a34de1080af1e9eecfc4b19996839cd725cee54b7ea5b8"
+  },
+  {
+    "id": "cod_f_90_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_f_90_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_f_90_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "a031f7614550ea72ae55c79faba72f543e399dba75cc1a319c23ef288c5b10bd"
+  },
+  {
+    "id": "cod_m_00_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_00_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_00_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "615c173290f13fb109906ec0e59cbfaa13cb6b7e01271215481d6b6ace3f4d7b"
+  },
+  {
+    "id": "cod_m_01_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_01_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_01_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "223bf9ccf85c71aba2e7ca97bb0a51747ff0a1627302b38ddd144fec59806b38"
+  },
+  {
+    "id": "cod_m_05_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_05_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_05_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "bdc291c2da26906777a0c012e8f86e49827a5e5b17afd1a10cf6094c738dfc9d"
+  },
+  {
+    "id": "cod_m_10_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_10_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_10_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "927b76b6ae915e631a88d16bb2e035b12bd121247be02907a5f982899ba90dc2"
+  },
+  {
+    "id": "cod_m_15_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_15_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_15_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "c77a740095403765522e60dd26d266346996cb91d766a20dee689a27f4f43d6e"
+  },
+  {
+    "id": "cod_m_20_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_20_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_20_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "8f6ad9e74e31ca657a291bebd6602d1604c8d1d2f0055317c79bed3535b6ba9c"
+  },
+  {
+    "id": "cod_m_25_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_25_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_25_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "bd0aa640fe3a868f1fbf310d3d9d9ada5b1f4e1015f38bc4ec2c4df12b5fd238"
+  },
+  {
+    "id": "cod_m_30_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_30_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_30_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "3c78782bba2bcc99eadec38b9aa3ab2692405d10e3a10f738033eff9e162c54f"
+  },
+  {
+    "id": "cod_m_35_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_35_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_35_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "913c935eb638f4de927cff236a8efcba6e476a8652e48dec00b697dd8d91e99c"
+  },
+  {
+    "id": "cod_m_40_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_40_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_40_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "27de849f057d4c29db620b9b2066b29d72db0a0db11c430d5165685e5b00ab27"
+  },
+  {
+    "id": "cod_m_45_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_45_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_45_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "b1ad21086a27cd51409b467a15c00ed9b4966487d71914ff186a63ce779950bf"
+  },
+  {
+    "id": "cod_m_50_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_50_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_50_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "66d7773b303db7e4445588d0d8edd7a3bdc8bcd6f7adc4dabc34a60e303a44a1"
+  },
+  {
+    "id": "cod_m_55_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_55_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_55_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "c8a8d99aab98a14ef479341d12fb68d94ef0edf765bfa14923af5c4676368b8c"
+  },
+  {
+    "id": "cod_m_60_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_60_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_60_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "374567b4b6e00f7b3b562078ce6f900455a73e0d316ca541521421739a71887a"
+  },
+  {
+    "id": "cod_m_65_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_65_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_65_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "a26da25e47e26f6257ba2ae12c3ac406e162542930a45779e20d700e0a7e00d3"
+  },
+  {
+    "id": "cod_m_70_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_70_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_70_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "6d296a445b6559c5f465baa645d6cd0d7782f35bdf1b9abd8de601ac7cd55341"
+  },
+  {
+    "id": "cod_m_75_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_75_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_75_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "ca390767b74c3e890cab23c2f4ed785973f4d1843f3a5f356a9bfbf76b91ef52"
+  },
+  {
+    "id": "cod_m_80_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_80_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_80_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "9e0b5f32f4c7b64f1bff4926799e33456ff3a06784d81111b542ea4c96d62106"
+  },
+  {
+    "id": "cod_m_85_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_85_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_85_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "60fe8e283ac8508f885b174fb5d0e15b626c9267fdb8b41b7dc89eca894d2eb0"
+  },
+  {
+    "id": "cod_m_90_2025_CN_1km_R2025A_UA_v1",
+    "path": "data/raw/cod_m_90_2025_CN_1km_R2025A_UA_v1.tif",
+    "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/COD/v1/1km_ua/constrained/cod_m_90_2025_CN_1km_R2025A_UA_v1.tif",
+    "version": "R2025A_UA_v1",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "estimated",
+    "sha256": "7b695cd8ccde8dd24b127f9b5271f70b1d76707e1b4a9dd6852832ec27a4bfbf"
+  },
+  {
+    "id": "health_areas",
+    "path": "data/raw/health_areas.geojson.gz",
+    "url": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/ArcGIS/rest/services/GRID3_COD_health_areas_v9_0/FeatureServer/0",
+    "version": "v9.0",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "observed",
+    "sha256": "23a3929b5b24a1239a541393a3f472e7724ae1d85e4afc816d912bd6216222a5",
+    "records": 9720
+  },
+  {
+    "id": "health_facilities",
+    "path": "data/raw/health_facilities.geojson.gz",
+    "url": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/ArcGIS/rest/services/GRID3_COD_health_facilities_v9_0/FeatureServer/0",
+    "version": "v9.0",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "observed",
+    "sha256": "d54b1dedf43a553180298e48bd150476599cb6698ac498125ee92bb374f345bb",
+    "records": 38957
+  },
+  {
+    "id": "health_zones",
+    "path": "data/raw/health_zones.geojson.gz",
+    "url": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/ArcGIS/rest/services/GRID3_COD_health_zones_v9_0/FeatureServer/0",
+    "version": "v9.0",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "observed",
+    "sha256": "a6ce8a5c1ddc4a185262585b399569860c7b22adfb73d491860245129d8e1d04",
+    "records": 519
+  },
+  {
+    "id": "settlement_names",
+    "path": "data/raw/settlement_names.geojson.gz",
+    "url": "https://services3.arcgis.com/BU6Aadhn6tbBEdyk/ArcGIS/rest/services/GRID3_COD_settlement_names_v9_0/FeatureServer/0",
+    "version": "v9.0",
+    "retrieved_on": "2026-12-11",
+    "license": "CC-BY-4.0",
+    "value_kind": "observed",
+    "sha256": "b2c2822882bc7d1920ecf259a739545e1fcf44539cb38560ac164055bcf9eb2e",
+    "records": 128236
+  }
+]

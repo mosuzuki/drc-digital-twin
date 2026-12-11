@@ -225,3 +225,6 @@ __marimo__/
 /_site/
 /_preview/
 /data/upstream/adm1.geojson
+/data/raw/
+/data/processed/
+/data/cache/

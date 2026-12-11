@@ -151,6 +151,11 @@ def build(legacy=None):
     (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, sort_keys=True), encoding="utf-8")
     if legacy:
         (out / "health-zones.geojson").write_text(json.dumps(geo, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    if (ROOT / "data/phase2-snapshot.json.gz").exists():
+        import sys
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from export_phase2 import export
+        export(out)
     return out
 
 

@@ -1,0 +1,2 @@
+outbreak_id,country,province,declared_start,declared_end,cases,deaths,case_definition,value_kind,source_url
+COD-equateur-2020,COD,Equateur,2020-06-01,2020-11-18,130,55,confirmed and probable,observed,https://www.who.int/emergencies/disease-outbreak-news/item/ebola-virus-disease-democratic-republic-of-the-congo-draft
