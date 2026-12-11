@@ -1,5 +1,11 @@
 # DRC Digital Twin
 
+## Adopted implementation direction (2026-12-12)
+- The user approved a regional age–sex cohort core, external software integration tests, interface restructuring, and deployment after validation. The PR #1 reporting-delay-first roadmap was not adopted; use `docs/roadmap.md` and `docs/integrated-platform.md`.
+- Keep `VirtualDRC` disease-independent. Use its versioned cohort/profile contract for research adapters, and contextual evidence links with explicit geography/time eligibility.
+- The Starsim pilot accepts synthetic data only. Real DRC disease mechanisms, calibration and causal interpretations require a separate researcher-reviewed study.
+- Preserve Phase 3/4 experiments in the Technical Archive. Do not expand them as primary research features.
+
 - 変更先は `mosuzuki/drc-digital-twin`。参照元 `mosuzuki/drc_mobility` は読み取り専用。
 - Virtual DRC に疾病固有の入力や出力を混ぜない。疾病モジュールはバージョン付きの公開データ契約を参照する。
 - カタログに一次出典、取得日、版、ライセンス、解像度、データ種別、不確実性、ハッシュを記録する。別主体の条件は資産単位で確認する。

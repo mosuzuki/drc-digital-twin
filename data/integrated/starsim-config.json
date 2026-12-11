@@ -1,0 +1,180 @@
+{
+  "study_id": "synthetic-regional-connection-1",
+  "days": 30,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "scenarios": [
+    {
+      "id": "beta-002",
+      "beta_per_day": 0.02
+    },
+    {
+      "id": "beta-004",
+      "beta_per_day": 0.04
+    }
+  ],
+  "regions": [
+    {
+      "schema_version": "cohort-1",
+      "region_id": "SYN-1",
+      "name": "Hypothetical region 1",
+      "value_kind": "synthetic",
+      "population_model": "explicit-test-fixture",
+      "reference_year": null,
+      "boundary_version": "synthetic-no-real-geography",
+      "unit": "persons",
+      "cohorts": [
+        {
+          "sex": "f",
+          "age_start": 0,
+          "age_end_exclusive": 15,
+          "count": 20
+        },
+        {
+          "sex": "f",
+          "age_start": 15,
+          "age_end_exclusive": 65,
+          "count": 60
+        },
+        {
+          "sex": "f",
+          "age_start": 65,
+          "age_end_exclusive": 90,
+          "count": 20
+        },
+        {
+          "sex": "m",
+          "age_start": 0,
+          "age_end_exclusive": 15,
+          "count": 24
+        },
+        {
+          "sex": "m",
+          "age_start": 15,
+          "age_end_exclusive": 65,
+          "count": 56
+        },
+        {
+          "sex": "m",
+          "age_start": 65,
+          "age_end_exclusive": 90,
+          "count": 20
+        }
+      ],
+      "context": {
+        "listed_facilities": 1,
+        "value_kind": "synthetic",
+        "used_by_model": false
+      }
+    },
+    {
+      "schema_version": "cohort-1",
+      "region_id": "SYN-2",
+      "name": "Hypothetical region 2",
+      "value_kind": "synthetic",
+      "population_model": "explicit-test-fixture",
+      "reference_year": null,
+      "boundary_version": "synthetic-no-real-geography",
+      "unit": "persons",
+      "cohorts": [
+        {
+          "sex": "f",
+          "age_start": 0,
+          "age_end_exclusive": 15,
+          "count": 30
+        },
+        {
+          "sex": "f",
+          "age_start": 15,
+          "age_end_exclusive": 65,
+          "count": 90
+        },
+        {
+          "sex": "f",
+          "age_start": 65,
+          "age_end_exclusive": 90,
+          "count": 30
+        },
+        {
+          "sex": "m",
+          "age_start": 0,
+          "age_end_exclusive": 15,
+          "count": 36
+        },
+        {
+          "sex": "m",
+          "age_start": 15,
+          "age_end_exclusive": 65,
+          "count": 84
+        },
+        {
+          "sex": "m",
+          "age_start": 65,
+          "age_end_exclusive": 90,
+          "count": 30
+        }
+      ],
+      "context": {
+        "listed_facilities": 2,
+        "value_kind": "synthetic",
+        "used_by_model": false
+      }
+    },
+    {
+      "schema_version": "cohort-1",
+      "region_id": "SYN-3",
+      "name": "Hypothetical region 3",
+      "value_kind": "synthetic",
+      "population_model": "explicit-test-fixture",
+      "reference_year": null,
+      "boundary_version": "synthetic-no-real-geography",
+      "unit": "persons",
+      "cohorts": [
+        {
+          "sex": "f",
+          "age_start": 0,
+          "age_end_exclusive": 15,
+          "count": 40
+        },
+        {
+          "sex": "f",
+          "age_start": 15,
+          "age_end_exclusive": 65,
+          "count": 120
+        },
+        {
+          "sex": "f",
+          "age_start": 65,
+          "age_end_exclusive": 90,
+          "count": 40
+        },
+        {
+          "sex": "m",
+          "age_start": 0,
+          "age_end_exclusive": 15,
+          "count": 48
+        },
+        {
+          "sex": "m",
+          "age_start": 15,
+          "age_end_exclusive": 65,
+          "count": 112
+        },
+        {
+          "sex": "m",
+          "age_start": 65,
+          "age_end_exclusive": 90,
+          "count": 40
+        }
+      ],
+      "context": {
+        "listed_facilities": 3,
+        "value_kind": "synthetic",
+        "used_by_model": false
+      }
+    }
+  ]
+}

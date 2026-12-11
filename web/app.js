@@ -10,6 +10,9 @@ async function main() {
   const response = await fetch("./research.json");
   if (!response.ok) throw new Error("Research data unavailable");
   const data = await response.json();
+  const profileResponse = await fetch("./virtual-drc.json");
+  if (!profileResponse.ok) throw new Error("Integrated profiles unavailable");
+  const integrated = await profileResponse.json();
   let records,
     paths = [],
     selected = 0;
@@ -17,10 +20,7 @@ async function main() {
     context = canvas.getContext("2d");
   const colors = ["#d3e8cd", "#a4cda3", "#6ea987", "#3d7c62", "#205343"];
   const sum = (values) => values.reduce((a, b) => a + b, 0);
-  const value = (r) =>
-    el("metric").value === "population"
-      ? sum(r.population)
-      : r[el("metric").value];
+  const value = (r) => integrated.profiles[r.id].metrics[el("metric").value];
   for (const p of data.provinces)
     el("filter").append(new Option(p.name, p.name));
   function draw() {
@@ -106,6 +106,19 @@ async function main() {
         ? "Unavailable"
         : Number(v).toLocaleString("en", { maximumFractionDigits: 2 });
     el("coverage").textContent = `${r.id} · GRID3 v9.0`;
+    el("area-name").dataset.region = r.id;
+    if (el("regional-profile")) {
+      const p=integrated.profiles[r.id],box=el("regional-profile");box.replaceChildren();
+      for(const [key,label] of [["population","Population · 2025"],["density","People / km²"],["rwi","Relative Wealth Index"],["facilities","Listed facilities"],["settlements","Named settlements"]]) {
+        const line=text("p"),v=p.metrics[key];line.append(text("span",label),text("strong",v==null?"Unavailable":Number(v).toLocaleString("en",{maximumFractionDigits:key==="rwi"?3:1})));box.append(line);
+      }
+      const note=text("p",p.quality.context_only||"Different source years. Listings do not measure capacity; RWI is regional context, not individual wealth.");note.className="note";box.append(note);
+      if(p.context_region_id){const parent=integrated.profiles[p.context_region_id];box.append(text("p",`Parent Zone context · ${parent.name}: ${parent.metrics.facilities??"unavailable"} listed facilities; not allocated to this Area.`));}
+      const details=text("details");details.append(text("summary","Sources and quality"),text("p",`Source UID: ${p.source_uid||"not supplied"}. Historical boundary validity: ${p.historical_validity}.`));
+      for(const [key,d] of Object.entries(integrated.definitions)){const line=text("p",`${key}: ${d.kind}; ${d.reference_period||"reference year unresolved"}. ${d.method}. `);if(d.source_id&&integrated.sources[d.source_id]){const a=text("a","Source");a.href=integrated.sources[d.source_id].url;line.append(a);}details.append(line);}box.append(details);
+      el("python-region").textContent=`from virtual_drc import VirtualDRC\n\nwith VirtualDRC("_site/drc.sqlite") as drc:\n    profile = drc.profile("${r.id}")\n    cohorts = drc.cohorts("${r.id}")\n    quality = drc.quality("${r.id}")`;
+      window.dispatchEvent(new CustomEvent("vdr-region",{detail:p}));
+    }
     el("population-title").textContent =
       `${r.name} · ${fmt.format(sum(r.population))} people`;
     el("pyramid").replaceChildren();
@@ -152,15 +165,16 @@ async function main() {
     el("area").replaceChildren(...records.map((r, i) => new Option(r.name, i)));
     for (const o of el("metric").options)
       o.disabled =
-        (level === "areas" && o.value !== "population") ||
+        (level === "areas" && !["population","density"].includes(o.value)) ||
         (level === "provinces" && o.value === "rwi");
     if (el("metric").selectedOptions[0].disabled)
       el("metric").value = "population";
     choose(0);
   }
   el("area").addEventListener("change", () => choose(Number(el("area").value)));
-  for (const id of ["filter", "level", "metric"])
+  for (const id of ["filter", "level"])
     el(id).addEventListener("change", change);
+  el("metric").addEventListener("change",()=>choose(selected));
   canvas.addEventListener("click", (event) => {
     const rect = canvas.getBoundingClientRect(),
       ratio = canvas.width / rect.width;

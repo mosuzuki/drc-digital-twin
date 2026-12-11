@@ -1,0 +1,347 @@
+{
+  "reviewed_on": "2026-12-11",
+  "repositories": [
+    {
+      "repo": "mesa/mesa",
+      "canonical": "mesa/mesa",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "archived": false,
+      "head": "7336e92ef676bef02d31bc57a39c9985edb1f4af",
+      "head_date": "2026-12-11T09:51:05Z",
+      "url": "https://github.com/mesa/mesa",
+      "root_files": [
+        ".coderabbit.yaml",
+        ".github",
+        ".gitignore",
+        ".pre-commit-config.yaml",
+        ".readthedocs.yml",
+        ".vale.ini",
+        "AGENTS.md",
+        "CITATION.cff",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "HISTORY.md",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "benchmarks",
+        "binder",
+        "codecov.yaml",
+        "docs",
+        "mesa",
+        "pyproject.toml",
+        "tests"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/mesa/mesa/blob/7336e92ef676bef02d31bc57a39c9985edb1f4af/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/mesa/mesa/blob/7336e92ef676bef02d31bc57a39c9985edb1f4af/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "BDI-pathogens/OpenABM-Covid19",
+      "canonical": "BDI-pathogens/OpenABM-Covid19",
+      "branch": "master",
+      "license": "GPL-3.0",
+      "archived": false,
+      "head": "367a0d3c9c8ce9c73c0b872537c06c71a9a58337",
+      "head_date": "2025-10-09T11:31:43Z",
+      "url": "https://github.com/BDI-pathogens/OpenABM-Covid19",
+      "root_files": [
+        ".Rbuildignore",
+        ".github",
+        ".gitignore",
+        "CONTRIBUTING.md",
+        "DESCRIPTION",
+        "LICENSE",
+        "Makefile",
+        "NAMESPACE",
+        "OpenABM-Covid19.Rproj",
+        "R",
+        "README.md",
+        "configure.ac",
+        "documentation",
+        "examples",
+        "inst",
+        "man",
+        "package-for-CRAN.sh",
+        "performance",
+        "python",
+        "src",
+        "tests"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/BDI-pathogens/OpenABM-Covid19/blob/367a0d3c9c8ce9c73c0b872537c06c71a9a58337/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/BDI-pathogens/OpenABM-Covid19/blob/367a0d3c9c8ce9c73c0b872537c06c71a9a58337/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "PublicHealthDynamicsLab/FRED",
+      "canonical": "PublicHealthDynamicsLab/FRED",
+      "branch": "FRED-v5.7.0",
+      "license": "NOASSERTION",
+      "archived": false,
+      "head": "bd25f048f8e390ff697bdfa83a0bd3c2e19d6046",
+      "head_date": "2024-05-10T14:29:17Z",
+      "url": "https://github.com/PublicHealthDynamicsLab/FRED",
+      "root_files": [
+        ".gitignore",
+        "LICENSE",
+        "Makefile",
+        "README.md",
+        "VERSION",
+        "bin",
+        "data",
+        "docs",
+        "etc",
+        "include",
+        "library",
+        "models",
+        "pybin",
+        "src",
+        "tests"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/PublicHealthDynamicsLab/FRED/blob/bd25f048f8e390ff697bdfa83a0bd3c2e19d6046/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/PublicHealthDynamicsLab/FRED/blob/bd25f048f8e390ff697bdfa83a0bd3c2e19d6046/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "EMOD-Hub/EMOD",
+      "canonical": "EMOD-Hub/EMOD",
+      "branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "head": "8fbc3d40a4d7cab770e96ca1efc5c3a1a0ad122f",
+      "head_date": "2026-12-09T17:04:02Z",
+      "url": "https://github.com/EMOD-Hub/EMOD",
+      "root_files": [
+        ".gitattributes",
+        ".github",
+        ".gitignore",
+        "Dependencies",
+        "Eradication",
+        "EradicationKernel.sln",
+        "LICENSE",
+        "NOTICES.TXT",
+        "README.md",
+        "Regression",
+        "SConscript",
+        "SConstruct",
+        "Scripts",
+        "UnitTest++",
+        "baseReportLib",
+        "cajun",
+        "campaign",
+        "componentTests",
+        "docs",
+        "interventions",
+        "libsqlite",
+        "lz4",
+        "mkdocs.yml",
+        "pypi",
+        "rapidjson",
+        "reporters",
+        "snappy",
+        "utils"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/EMOD-Hub/EMOD/blob/8fbc3d40a4d7cab770e96ca1efc5c3a1a0ad122f/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/EMOD-Hub/EMOD/blob/8fbc3d40a4d7cab770e96ca1efc5c3a1a0ad122f/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "synthpops/synthpops",
+      "canonical": "synthpops/synthpops",
+      "branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "head": "14002c7b257e40788e5315e855b321e9fb8bb595",
+      "head_date": "2026-06-02T22:50:58Z",
+      "url": "https://github.com/synthpops/synthpops",
+      "root_files": [
+        ".github",
+        ".gitignore",
+        ".readthedocs.yml",
+        "CHANGELOG.rst",
+        "LICENSE",
+        "MANIFEST.in",
+        "README.md",
+        "data",
+        "docs",
+        "examples",
+        "examples_to_be_refactored",
+        "requirements_frozen.txt",
+        "setup.py",
+        "synthpops",
+        "synthpops_process_raw_data",
+        "tests"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/synthpops/synthpops/blob/14002c7b257e40788e5315e855b321e9fb8bb595/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/synthpops/synthpops/blob/14002c7b257e40788e5315e855b321e9fb8bb595/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "UDST/synthpop",
+      "canonical": "UDST/synthpop",
+      "branch": "develop",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "head": "6fb13991c9d3ede2d8cf80512bd1102e37b98971",
+      "head_date": "2021-10-28T12:53:21Z",
+      "url": "https://github.com/UDST/synthpop",
+      "root_files": [
+        ".gitignore",
+        ".pytest_cache",
+        ".travis.yml",
+        "CONTRIBUTING.md",
+        "LICENSE.txt",
+        "MANIFEST.in",
+        "README.rst",
+        "demos",
+        "requirements-dev.txt",
+        "scripts",
+        "setup.cfg",
+        "setup.py",
+        "synthpop"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE.txt",
+          "url": "https://github.com/UDST/synthpop/blob/6fb13991c9d3ede2d8cf80512bd1102e37b98971/LICENSE.txt"
+        },
+        {
+          "path": "README.rst",
+          "url": "https://github.com/UDST/synthpop/blob/6fb13991c9d3ede2d8cf80512bd1102e37b98971/README.rst"
+        }
+      ]
+    },
+    {
+      "repo": "SakanaAI/AI-Scientist-v2",
+      "canonical": "SakanaAI/AI-Scientist-v2",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "archived": false,
+      "head": "e248f3b4cc49bf583d675087da232282754b1bdc",
+      "head_date": "2026-12-09T09:56:11Z",
+      "url": "https://github.com/SakanaAI/AI-Scientist-v2",
+      "root_files": [
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "ai_scientist",
+        "bfts_config.yaml",
+        "docs",
+        "launch_scientist_bfts.py",
+        "requirements.txt"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/SakanaAI/AI-Scientist-v2/blob/e248f3b4cc49bf583d675087da232282754b1bdc/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/SakanaAI/AI-Scientist-v2/blob/e248f3b4cc49bf583d675087da232282754b1bdc/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "SamuelSchmidgall/AgentLaboratory",
+      "canonical": "SamuelSchmidgall/AgentLaboratory",
+      "branch": "main",
+      "license": "MIT",
+      "archived": false,
+      "head": "d9017d90e329112d2a80b7712f37ee9094d2cd27",
+      "head_date": "2025-08-20T21:46:42Z",
+      "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
+      "root_files": [
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "agents.py",
+        "ai_lab_repo.py",
+        "app.py",
+        "common_imports.py",
+        "experiment_configs",
+        "inference.py",
+        "media",
+        "mlesolver.py",
+        "papersolver.py",
+        "readme",
+        "requirements.txt",
+        "tools.py",
+        "utils.py"
+      ],
+      "inspection": "repository metadata; root layout; README and licence at pinned commit; not executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/LICENSE"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/SamuelSchmidgall/AgentLaboratory/blob/d9017d90e329112d2a80b7712f37ee9094d2cd27/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "starsimhub/starsim",
+      "head": "2f4870faacddce84739687e821bb4b21607c3581",
+      "license": "MIT",
+      "inspection": "official docs; pinned LICENSE, starsim/run.py, tests/test_run.py; not installed/executed",
+      "documents": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/starsimhub/starsim/blob/2f4870faacddce84739687e821bb4b21607c3581/LICENSE"
+        },
+        {
+          "path": "starsim/run.py",
+          "url": "https://github.com/starsimhub/starsim/blob/2f4870faacddce84739687e821bb4b21607c3581/starsim/run.py"
+        },
+        {
+          "path": "tests/test_run.py",
+          "url": "https://github.com/starsimhub/starsim/blob/2f4870faacddce84739687e821bb4b21607c3581/tests/test_run.py"
+        }
+      ]
+    }
+  ]
+}

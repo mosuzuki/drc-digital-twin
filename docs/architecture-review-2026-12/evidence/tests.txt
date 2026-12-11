@@ -1,0 +1,35 @@
+test_pinned_snapshot_and_join_coverage (test_build.LegacyDataTests.test_pinned_snapshot_and_join_coverage) ... ok
+test_country_and_period (test_build.PublicDataTests.test_country_and_period) ... ok
+test_geographic_checks (test_build.PublicDataTests.test_geographic_checks) ... ok
+test_public_build_is_reproducible (test_build.PublicDataTests.test_public_build_is_reproducible) ... ok
+test_source_metadata (test_build.PublicDataTests.test_source_metadata) ... ok
+test_unexpected_bytes_are_rejected (test_build.PublicDataTests.test_unexpected_bytes_are_rejected) ... ok
+test_conservation_and_replay (test_dynamic.DynamicTests.test_conservation_and_replay) ... ok
+test_exact_limits (test_dynamic.DynamicTests.test_exact_limits) ... ok
+test_invalid (test_dynamic.DynamicTests.test_invalid) ... ok
+test_geography_and_missingness (test_phase2.ResearchTests.test_geography_and_missingness) ... ok
+test_population_conservation (test_phase2.ResearchTests.test_population_conservation) ... ok
+test_synthetic_margin_reproducibility (test_phase2.ResearchTests.test_synthetic_margin_reproducibility) ... ok
+test_dhs_rounding_and_distinct_universes (test_phase3.EvidenceTests.test_dhs_rounding_and_distinct_universes) ... ok
+test_geographic_diagnostics_and_crosswalk_status (test_phase3.EvidenceTests.test_geographic_diagnostics_and_crosswalk_status) ... ok
+test_historical_reports_preserve_conflicts (test_phase3.EvidenceTests.test_historical_reports_preserve_conflicts) ... ok
+test_population_products_reconcile_separately (test_phase3.EvidenceTests.test_population_products_reconcile_separately) ... ok
+test_source_locks_and_metadata (test_phase3.EvidenceTests.test_source_locks_and_metadata) ... ok
+test_sqlite_foreign_keys_and_module_separation (test_phase3.EvidenceTests.test_sqlite_foreign_keys_and_module_separation) ... ok
+test_integerization_conserves_total_and_bounds (test_phase3.SyntheticTests.test_integerization_conserves_total_and_bounds) ... ok
+test_invalid_scenarios_rejected (test_phase3.SyntheticTests.test_invalid_scenarios_rejected) ... ok
+test_ipf_converges_and_preserves_odds_ratio (test_phase3.SyntheticTests.test_ipf_converges_and_preserves_odds_ratio) ... ok
+test_ipf_zeros_and_infeasibility (test_phase3.SyntheticTests.test_ipf_zeros_and_infeasibility) ... ok
+test_marginal_fit_does_not_identify_joint (test_phase3.SyntheticTests.test_marginal_fit_does_not_identify_joint) ... ok
+test_output_sample_hashes (test_phase3.SyntheticTests.test_output_sample_hashes) ... ok
+test_people_households_and_margins (test_phase3.SyntheticTests.test_people_households_and_margins) ... ok
+test_replay_all_registered_runs (test_phase3.SyntheticTests.test_replay_all_registered_runs) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 15.384s
+
+OK
+Research database 78041088
+Research database 78041088
+Research database 78041088
+Research database 78041088

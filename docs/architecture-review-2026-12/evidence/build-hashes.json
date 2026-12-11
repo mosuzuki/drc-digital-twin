@@ -1,0 +1,20 @@
+{
+  "adm1.geojson": "90c46567a40feb5b0795427a9af13c8660ae50cb8c76fa8955162657f29ccaa7",
+  "app.js": "cdf270141601c772b6fc2d2544ee1141b8dace8877cae03864605bf76b2299e9",
+  "drc.sqlite": "ff91f52fe71df59da63fd4e20bb1be90b5ba83cd0c1478103d9a4c4d91a4764b",
+  "dynamic-engine.js": "7edf6a5e816b3249d81ea1b9a0fdef894eba88d2d6168ee850bc835ab8a1a8ab",
+  "dynamic.js": "3eef3a682d2d08a7aee97b5f7bd2b0270aa5b3308d0fe949c262432e892d93ef",
+  "dynamic.json": "fb8914873d0ca269e51075475f60c9baccc065aec5218bb815fdf56d5a4f107a",
+  "dynamic.sqlite": "919a4c26f2bee504ef443a7e221bb30418811cf4419384c76c20633ca70c3908",
+  "ebola.json": "7781fe88cc9ad8c78de14f33a0f1e01fc612b778c475a2bee083d70f7d3fd3a9",
+  "ebola.sqlite": "c14c91a9eda06cf83c89ac751341e925d512b8089314867be26e545732cdb1e0",
+  "historical.sqlite": "3a93f029a51ad776af600b3fb0cae117174a01e514a0622a1f76c013fc9b84fc",
+  "index.html": "2050cd72e48a7fa001488d6eefaee60f78dc3045a7c598459794ffc0871a43ea",
+  "lab.js": "53d679a30afda7a953f4611db18b31861855c17b9768f2f359a0568ff7662fbb",
+  "laboratory.json": "163dfec81ce694ae198065931f005e0a2621e8ee26aa94963bc5322eb0510ef8",
+  "laboratory.sqlite": "c8fa6a991989dea50cf70ac432898443ea7a3f3a809d07778c9def04222d0427",
+  "manifest.json": "8bc0fe434d1bad2451162965bd4367dd135a7ff6963e7be57e8df8827a8207d8",
+  "research.json": "fe6baf4298ca900cbbc61632c0c2a8fb0021968fce85d0aea535e27ed417fce6",
+  "style.css": "17cf2b1581b70ffa65d485a482fc859937a8abc862245667a59fdeafc93555cc",
+  "synthetic-samples.json.gz": "edd88c4a13be9d7ca9ada4b5d8fb89e2fee964398b1b1fc058274beb0d33f580"
+}

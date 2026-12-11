@@ -1,0 +1,69 @@
+{
+  "checks": "pass",
+  "release": {
+    "snapshot_id": "vdr-0cad4a0b05fe16995d98",
+    "input_hashes": {
+      "data/phase2-snapshot.json.gz": "be153d040d7648242b6238aa9f842a128e7db218c209cf0ef5d47b38da5f7421",
+      "data/phase3/dhs-controls.json": "df40488963b2fca32713717faa01a14c6fd72c0a46ef09cd776febf92b05e138",
+      "data/phase3/population-comparison.json": "155d3af5bb77e798164944309990dfa6f4d533e739355d0dea94c94455c12c2e",
+      "data/phase3/sources.json": "305687b48b0b997aa76246c6c475a9c986832274bc4ff325c168d56947b5e17d"
+    },
+    "counts": {
+      "provinces": 26,
+      "zones": 519,
+      "areas": 9720
+    },
+    "national_population": 111036378.00224596,
+    "assigned_population": 110947664.81329,
+    "unassigned_population": 88713.18904285153,
+    "quality": {
+      "area_parent_spatial_mismatch": 0,
+      "areas_without_unique_parent": 0,
+      "health_areas": {
+        "invalid": 0,
+        "missing_uid": 12,
+        "records": 9720
+      },
+      "health_facilities": {
+        "joined": 38953,
+        "records": 38957,
+        "spatial_mismatch": 0,
+        "unmatched": 4
+      },
+      "health_zones": {
+        "invalid": 0,
+        "missing_uid": 0,
+        "records": 519
+      },
+      "legacy_crosswalk": {
+        "matched": 320,
+        "records": 424
+      },
+      "population": {
+        "assigned": 110947664.81329,
+        "method": "1 km cell-centre allocation; overlapping cells use last feature in ascending source OBJECTID order",
+        "national": 111036378.00224596,
+        "unassigned": 88713.18904285153
+      },
+      "rwi": {
+        "ambiguous": 0,
+        "matched": 65270,
+        "records": 65606,
+        "unmatched": 336
+      },
+      "settlement_names": {
+        "joined": 128236,
+        "records": 128236,
+        "spatial_mismatch": 0,
+        "unmatched": 0
+      },
+      "zone_duplicate_uids": {}
+    }
+  },
+  "previous_release_diff": null,
+  "database_sha256": "095f126f1ad6f506304b6822c8f08f747fa7ac5ec37cf0eb2f0fbd8c298998ae",
+  "limits": [
+    "Display geometry, not a complete topology audit",
+    "No validation of disease prediction or intervention effects"
+  ]
+}
