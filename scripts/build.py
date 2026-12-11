@@ -159,6 +159,8 @@ def build(legacy=None):
     if (ROOT / "data/phase3/lock.json").exists():
         from export_phase3 import export as export_laboratory
         export_laboratory(out)
+    from export_phase4 import export as export_dynamic
+    export_dynamic(out)
     return out
 
 

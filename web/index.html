@@ -7,13 +7,14 @@
     <link rel="stylesheet" href="./style.css" />
     <script defer src="./app.js"></script>
     <script defer src="./lab.js"></script>
+<script defer src="./dynamic-engine.js"></script><script defer src="./dynamic.js"></script>
   </head>
   <body>
     <header class="top">
       <div class="wrap top-inner">
         <a class="brand" href="./">DRC Digital Twin</a>
         <nav aria-label="Primary">
-          <a href="#geography">Geography</a><a href="#population">Population</a
+          <a href="#overview">Research Overview</a><a href="#dynamic">Dynamic DRC</a><a href="#historical">Historical Outbreaks</a><a href="#geography">Geography</a><a href="#population">Population</a
           ><a href="#society">Society</a><a href="#research">Research</a
           ><a href="#methods">Data &amp; Methods</a>
         </nav>
@@ -27,7 +28,11 @@
       </section>
       <p id="status" role="status">Loading research atlas…</p>
       <div id="atlas" hidden>
-        <section id="geography">
+        <section id="overview" class="card detail"><h2>Research Overview</h2><p>An epidemiological research platform connecting population context, historical observations and reproducible experiments. Virtual DRC preserves the geography, population and society atlas below. Dynamic DRC currently provides national annual estimates; subnational temporal change remains unavailable. The laboratory tests hypothetical mechanisms and does not forecast Ebola.</p></section>
+<section id="dynamic" class="card detail"><h2>Dynamic DRC</h2><p>World Bank national annual estimates, 2000–2025. Missing years remain unavailable. These are retrospective estimates from one retrieved release, not a history of revisions. No Health Zone trends are inferred.</p><label>Indicator<select id="time-indicator"></select></label><details><summary>Annual values</summary><div id="time-series" class="table-scroll">Loading…</div></details><p><a href="./dynamic.sqlite" download>Temporal research database</a> · <a href="./dynamic.json" download>Data and sources</a></p></section>
+<section id="historical" class="card detail"><h2>Historical Outbreaks</h2><p>Équateur 2020 pilot: cumulative reported burden at available reporting cutoffs. Differences between reports are not onset incidence. Intervening dates are missing, not zero. Outbreak locations are described at province level; historical boundaries are not assumed identical to the current atlas.</p><p><a href="./historical.sqlite" download>Historical reporting database</a></p><div id="historical-time" class="table-scroll"></div></section>
+<section id="dynamic-lab" class="card detail"><h2>Research Laboratory · run an experiment</h2><p>Hypothetical A ↔ B transitions in 1,000 people for 60 abstract steps. No disease interpretation. Ten seeds per run; reverse probability fixed at 0.1. Browser LCG32 and Python random use different streams and are not bit-identical.</p><label>A → B probability<select id="transition-p"><option>0.02</option><option>0.05</option><option>0.1</option></select></label><button id="dynamic-run" type="button">Run 10 experiments</button> <button id="dynamic-download" type="button" disabled>Save conditions and results</button><p id="dynamic-message" role="status"></p><details><summary>Time steps and seed variation</summary><div id="dynamic-results" class="table-scroll"></div></details></section>
+<section id="geography">
           <h2>Geography</h2>
           <div class="layout">
             <article class="card">

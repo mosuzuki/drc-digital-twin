@@ -6,3 +6,10 @@
 - 取得年月日、対象期間、リリース日を区別する。欠測は null とし、元データに明示された真のゼロと区別する。人名・個票や非公開データを追加しない。
 - 更新は差分のあるブランチで評価する。件数、範囲、欠測、キーの重複、結合率、地理的妥当性と帰属を確認し、差が生じた理由を記録する。人による確認を経て main に反映する。
 - `python -m unittest discover -s tests -v` と `python scripts/build.py` を実行する。既存入力を変更するときは `LEGACY_REPO` を指定した検証も行う。`_preview/` は公開物に含めない。
+
+## Phase 4 updates
+- Preserve valid_time (reference period) separately from recorded_on (retrieval). Never interpolate missing observations silently.
+- Append revision records with supersedes, reason and review_status; do not overwrite reviewed values without a diff.
+- Register literature DOI/URL, study population, model assumptions, validation independence and reuse licence before adopting external code.
+- Routine source refreshes require hash, coverage, missingness and aggregation diffs. Changes to scientific model structure, parameter meaning or inference require researcher review before production research use. Experimental benchmarks must remain labelled synthetic.
+- Re-run experiments when model code, input hashes, RNG version or conditions change. Preserve old run identifiers and outputs.

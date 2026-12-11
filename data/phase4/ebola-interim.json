@@ -1,0 +1,17 @@
+{
+  "source_url": "https://www.who.int/emergencies/disease-outbreak-news/item/ebola-virus-disease-democratic-republic-of-the-congo",
+  "source_sha256": "e2a3cc93ccc84822bf01d488398f6a2eb0d43b2755461e195ea79545ca17b581",
+  "retrieved_on": "2026-12-11",
+  "outbreak_id": "COD-equateur-2020",
+  "reported_on": "2020-09-03",
+  "data_as_of": "2020-09-01",
+  "cases": 110,
+  "confirmed": 104,
+  "probable": 6,
+  "deaths": 47,
+  "case_definition": "confirmed and probable",
+  "value_kind": "observed",
+  "revision_of": null,
+  "unit": "cumulative reported cases; not incidence by onset",
+  "response": "Ministry of Health led response with WHO and partners, as reported on 3 September; start date unspecified"
+}
