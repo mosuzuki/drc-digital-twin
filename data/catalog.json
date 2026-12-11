@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "adm1": {
+      "title": "geoBoundaries gbOpen COD ADM1",
+      "provider": "geoBoundaries / © OpenStreetMap contributors / Wambacher",
+      "source_url": "https://www.geoboundaries.org/api/current/gbOpen/COD/ADM1/",
+      "retrieved_on": "2026-12-11",
+      "version": "COD-ADM1-28894549 / 1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc",
+      "license": "ODbL-1.0",
+      "license_url": "https://www.openstreetmap.org/copyright",
+      "resolution": "ADM1, 26 provinces, generalized geometry, 2017 boundary vintage",
+      "uncertainty": "Boundary generalization and vintage affect spatial overlay. The display is unsuitable for area or topology analysis.",
+      "kind": "observed",
+      "access": "public",
+      "download": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COD/ADM1/geoBoundaries-COD-ADM1_simplified.geojson",
+      "sha256": "90c46567a40feb5b0795427a9af13c8660ae50cb8c76fa8955162657f29ccaa7"
+    },
+    "wdi_population": {
+      "title": "World Development Indicators: population, total",
+      "provider": "World Bank (including UN World Population Prospects inputs)",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CD",
+      "retrieved_on": "2026-12-11",
+      "version": "SP.POP.TOTL / WDI API lastupdated 2026-11-11",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "resolution": "COD national annual, 2020–2025",
+      "uncertainty": "Estimates are subject to revisions. This extract has no uncertainty intervals.",
+      "kind": "estimated",
+      "access": "public",
+      "download": "https://api.worldbank.org/v2/country/COD/indicator/SP.POP.TOTL?format=json&date=2020:2025",
+      "sha256": "2c0b92eb0cdf37d2621222e6536ba04d8ff6a9de6962a8e8704f1234efd46be0"
+    },
+    "legacy_health_zones": {
+      "title": "Legacy health-zone boundaries",
+      "provider": "drc_mobility; dashboard cites HDX DRC health data and GRID3",
+      "source_url": "https://data.humdata.org/dataset/drc-health-data",
+      "retrieved_on": "2026-12-11",
+      "version": "drc_mobility@9cfd2604baf9fd9364f77916f377e688672e817a; upstream release unverified",
+      "license": null,
+      "resolution": "Health zone, 424 geometries",
+      "uncertainty": "104 geometries lack a source ID; geographic coverage and area provenance are unverified.",
+      "kind": "observed",
+      "access": "local_review"
+    },
+    "legacy_population": {
+      "title": "Legacy health-zone population",
+      "provider": "drc_mobility; dashboard credits Flowminder / HDX",
+      "source_url": "https://www.flowminder.org/resources/data-release-notes/data-release-notes-democratic-republic-of-the-congo",
+      "retrieved_on": "2026-12-11",
+      "version": "drc_mobility@9cfd2604baf9fd9364f77916f377e688672e817a; Flowminder release unverified",
+      "license": null,
+      "resolution": "Health zone, monthly, 2020-03–2026-04",
+      "uncertainty": "Mobile-phone coverage and zero interpretation are unresolved. This pilot treats nonpositive population as unavailable.",
+      "kind": "estimated",
+      "access": "local_review"
+    },
+    "legacy_rwi": {
+      "title": "Legacy health-zone Relative Wealth Index",
+      "provider": "drc_mobility; candidate upstream Data for Good at Meta",
+      "source_url": "https://ai.meta.com/ai-for-good/datasets/relative-wealth-index/",
+      "retrieved_on": "2026-12-11",
+      "version": "drc_mobility@9cfd2604baf9fd9364f77916f377e688672e817a; upstream release unverified",
+      "license": null,
+      "resolution": "Health zone aggregate from modeled input",
+      "uncertainty": "Aggregation weights and vintage are unknown. Average source point error is not a zone interval.",
+      "kind": "estimated",
+      "access": "local_review"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the demographic and geographic foundations of the DRC Digital Twin.">
+  <title>Virtual DRC · DRC Digital Twin</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="top"><div class="wrap top-inner">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"></span> DRC Digital Twin</a>
+    <nav aria-label="Primary"><a href="#explorer">Explorer</a><a href="#sources">Data catalogue</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <p class="country">Democratic Republic of the Congo</p>
+      <h1 id="title">Virtual DRC</h1>
+      <p>A research atlas for exploring geography and population estimates.</p>
+    </section>
+    <p id="status" role="status">Loading atlas…</p>
+    <noscript>Enable JavaScript to explore the map and data catalogue.</noscript>
+    <div id="atlas" hidden>
+      <section id="explorer" class="layout" aria-labelledby="map-title">
+        <article class="card map-card">
+          <div class="card-head"><div><h2 id="map-title">Province explorer</h2><p id="map-caption"></p></div>
+          <label id="layer-control" hidden>Map layer<select id="layer">
+            <option value="province">Provinces</option>
+            <option value="population">Health-zone population</option>
+            <option value="density">Health-zone density</option>
+            <option value="wealth">Health-zone median RWI</option>
+          </select></label></div>
+          <canvas id="map" role="img" aria-label="Map of the Democratic Republic of the Congo. Use the area menu to select a region with the keyboard."></canvas>
+          <div id="legend" class="legend"></div>
+          <p class="credit"><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> ·
+          <a href="https://www.geoboundaries.org/">geoBoundaries</a> ·
+          <a href="./adm1.geojson" download>Download province boundaries (ODbL)</a></p>
+        </article>
+        <aside class="sidebar" aria-label="Area and population">
+          <section class="card detail">
+            <h2>Selected area</h2>
+            <label>Area<select id="area"></select></label>
+            <p id="area-name" class="area-name"></p>
+            <p id="area-value" aria-live="polite"></p>
+          </section>
+          <section class="card detail">
+            <h2>National population</h2>
+            <label>Reference year<select id="year"></select></label>
+            <p id="total" class="total"></p>
+            <p class="note">Estimate · World Bank WDI</p>
+            <a href="#source-wdi_population">Series details</a>
+          </section>
+        </aside>
+      </section>
+      <section id="sources" aria-labelledby="source-title">
+        <h2 id="source-title">Data catalogue</h2>
+        <div id="catalogue" class="catalogue"></div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="https://github.com/mosuzuki/drc-digital-twin">Project repository</a> · <a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/methods.md">Methods and limitations</a></div></footer>
+</body>
+</html>

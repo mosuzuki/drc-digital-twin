@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/_site/
+/_preview/
+/data/upstream/adm1.geojson
