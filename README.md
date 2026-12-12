@@ -4,7 +4,7 @@
 
 Virtual DRC SDK v0.5では、地域・年齢性別人口をPythonから読み、社会・保健医療・地理・品質情報と一緒に利用できます。Starsimによる仮想地域の接続試験と、過去エボラ資料の地域context参照を実装しています。実DRCの伝播予測・介入評価は未実装です。
 
-- [Research Laboratory](https://mosuzuki.github.io/drc-digital-twin/#research) では、感染症とは独立したLorenz-96の観測前後、真値、誤差、区間を再生できます。[研究比較と再現手順](docs/assimilation.md) · [動画](https://mosuzuki.github.io/drc-digital-twin/media/assimilation.mp4)
+- [Technical Archive](https://mosuzuki.github.io/drc-digital-twin/technical-archive.html) に仮想実験と再現手順を保存しています。[外部モデル出力の表示手順](https://mosuzuki.github.io/drc-digital-twin/#methods)
 - [Virtual DRC](https://mosuzuki.github.io/drc-digital-twin/#virtual-drc) · [Outbreak Library](https://mosuzuki.github.io/drc-digital-twin/#library) · [Data & Methods](https://mosuzuki.github.io/drc-digital-twin/#methods)
 - [既存リポジトリの監査](docs/legacy-audit.md) · [データカタログ](docs/data-catalog.md) · [機械可読カタログ](data/catalog.json)
 - [アーキテクチャとデータ契約](docs/architecture.md) · [方法論](docs/methods.md) · [ロードマップ](docs/roadmap.md)
@@ -62,4 +62,4 @@ python examples/virtual_drc.py
 python scripts/validate_integrated.py
 ```
 
-See [API and reproduction](docs/integrated-platform.md), [validation](docs/integrated-validation.md), [update runbook](docs/update-operations.md), and the [adopted roadmap](docs/roadmap.md). The public interface separates Outbreak Replay, Research Laboratory, Virtual DRC, Outbreak Library and Data & Methods. Earlier household/IPF/two-state experiments remain in the Technical Archive.
+See [API and reproduction](docs/integrated-platform.md), [validation](docs/integrated-validation.md), [update runbook](docs/update-operations.md), and the [adopted roadmap](docs/roadmap.md). The public interface separates Outbreak Replay, Virtual DRC, Outbreak Library and Data & Methods. Earlier household/IPF/two-state experiments remain in the Technical Archive.

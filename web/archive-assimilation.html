@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Archived data assimilation experiments · Technical Archive</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./replay.css" />
+    <link rel="stylesheet" href="./research.css" />
+    <script>
+      window.currentScreen = "research";
+      window.onFirstScreen = () => Promise.resolve();
+      window.datasetFor = async (path) => {
+        const r = await fetch(path);
+        if (!r.ok) throw Error("Archive data unavailable");
+        return r.json();
+      };
+    </script>
+    <script defer src="./surface.js"></script>
+    <script defer src="./assimilation.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="./technical-archive.html">← Technical Archive</a
+        ><a href="./">Outbreak Replay</a>
+      </div>
+    </header>
+    <main>
+      <section id="research" aria-label="Archived experiments">
+        <div class="da-head">
+          <div>
+            <h1>Data assimilation <span>Laboratory</span></h1>
+            <p>
+              Lorenz–96 · 40 sites on a periodic ring · Synthetic physics only
+            </p>
+          </div>
+          <label
+            >Observation network<select id="da-case">
+              <option value="standard">20 sites · σ 1.5</option>
+              <option value="sparse">10 sites · σ 1.5</option>
+              <option value="noisy">20 sites · σ 3</option>
+              <option value="overconfident">20 sites · σ 3, assumed 1.5</option>
+            </select></label
+          >
+          <label>Estimator<select id="da-method"></select></label
+          ><label>Compare with<select id="da-alt"></select></label>
+        </div>
+        <p id="da-status" role="status">Loading synthetic trajectories…</p>
+        <div id="da-content" hidden>
+          <div class="da-layout">
+            <div class="da-board">
+              <div class="da-row">
+                <b>State across the ring</b><span>Site ↓ &nbsp; Time →</span
+                ><span class="da-scale">−10 <i></i> +10</span>
+              </div>
+              <div id="da-fields"></div>
+              <div class="da-row da-key">
+                <span
+                  >Click a cell to inspect its site and time · Gray =
+                  missing</span
+                ><span>Signed error ±4 &nbsp; · &nbsp; Width 0–10</span>
+              </div>
+            </div>
+            <aside>
+              <div class="da-row">
+                <b id="da-step"></b
+                ><select aria-label="Selected site" id="da-site"></select>
+              </div>
+              <div class="da-values" id="da-values"></div>
+              <div class="da-row">
+                <b>All-site RMSE</b><small>This step</small>
+              </div>
+              <div id="da-gain"></div>
+              <div id="da-slice">
+                <div>Truth<br />Before<br />After<br />Compare</div>
+                <canvas
+                  width="40"
+                  height="4"
+                  id="da-ring"
+                  aria-label="Current state along sites 0 to 39. Click to select site."
+                ></canvas>
+              </div>
+              <p id="da-note"></p>
+              <a href="#virtual-drc">Virtual DRC atlas ↗</a> · Separate
+              geography
+            </aside>
+          </div>
+          <div class="da-track">
+            <div class="transport">
+              <button id="da-reset" aria-label="Start">↺</button
+              ><button id="da-prev" aria-label="Previous step">❮</button>
+              <button id="da-play">▶ Play</button
+              ><button id="da-next" aria-label="Next step">❯</button>
+              <select id="da-speed" aria-label="Steps per second">
+                <option value="1">1 step/s</option>
+                <option selected value="4">4 steps/s</option>
+                <option value="10">10 steps/s</option>
+              </select>
+              <input
+                id="da-time"
+                type="range"
+                aria-label="Model step"
+                min="0"
+                max="119"
+                step="1"
+              />
+              <span id="da-count"></span>
+            </div>
+            <div class="da-row" id="da-series">
+              <b id="da-local"></b><span style="color: #1a3651">━ Truth</span
+              ><span style="color: #a24916" id="da-dots"></span
+              ><span style="color: #677c91">┄ Before</span
+              ><span style="color: #00776a">━ After · central 90%</span
+              ><span style="color: #8046ab" id="da-second"></span>
+            </div>
+            <canvas
+              id="da-chart"
+              aria-label="State and observations by time, click to seek"
+            ></canvas>
+          </div>
+          <details id="da-eval" open>
+            <summary>
+              Validation · mean of three independent test runs per condition
+            </summary>
+            <div class="table-scroll" id="da-results"></div>
+            <p>
+              Lower error and CRPS are better. Read coverage against 90%
+              together with interval width. Blind RMSE uses true states at odd
+              sites. Held-out RMSE uses their noisy readings. Cost includes
+              different workloads. RSS is the process peak so far.
+            </p>
+          </details>
+        </div>
+        <details>
+          <summary>
+            How to read this experiment · assumptions, sources and
+            reproducibility
+          </summary>
+          <p>
+            Each column is a snapshot of a one-dimensional synthetic system.
+            Follow the cursor across all six fields. Compare the background
+            before observing with the estimate after observing. Error is
+            estimate minus truth. Colors saturate at the legend limits. The line
+            plot shows the entire evaluation window for inspection. Future
+            values are withheld from filters.
+          </p>
+          <p>
+            Replay uses test seed 701, steps 401–520, Δt 0.05. Fixed gaps
+            represent missing sensors. Odd sites are always reserved for
+            testing. The shaded band spans the empirical 5th and 95th
+            percentiles of the selected method. Values are dimensionless and
+            rounded for playback. No real-world data enter this experiment.
+          </p>
+          <p>
+            <a
+              href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/assimilation.md"
+              >Research review and protocol ↗</a
+            >
+            ·
+            <a
+              href="https://github.com/mosuzuki/drc-digital-twin/tree/main/scripts/da"
+              >Code ↗</a
+            >
+            · <a href="./assimilation/scores.json">Per-run scores ↓</a> ·
+            <a id="da-download" download>Display data ×100 ↓</a>
+          </p>
+        </details>
+      </section>
+    </main>
+  </body>
+</html>

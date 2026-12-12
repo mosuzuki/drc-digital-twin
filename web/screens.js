@@ -15,7 +15,8 @@
     "ebola-study": "library",
     quality: "methods",
     validation: "replay",
-    assimilation: "research",
+    assimilation: "methods",
+    research: "methods",
   };
   const primary = [...document.querySelectorAll(".top nav a")];
   const visited = new Set();
@@ -63,7 +64,10 @@
       screen,
     );
     $("epidemiology").hidden = screen !== "library";
-    if (hash === "validation") $("validation").open = true;
+    if (hash === "validation") {
+      $("validation").hidden = false;
+      $("open-import").setAttribute("aria-expanded", "true");
+    }
     if (screen === "virtual-drc") {
       for (const a of $("topics").children) {
         if (a.hash === "#" + sub) a.setAttribute("aria-current", "page");

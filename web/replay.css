@@ -426,9 +426,7 @@ body {
   .viewport {
     height: 445px;
   }
-  #availability {
-    display: none;
-  }
+  #availability { font-size: 11px; }
 }
 @media (max-width: 780px) {
   #replay h1 {
@@ -531,4 +529,28 @@ body {
 }
 #notice {
   overflow-wrap: anywhere;
+}
+
+#replay #open-import {
+  color: #086456;
+  border-color: #86b8ae;
+}
+#validation {
+  background: white;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0 0 12px;
+}
+#validation input { max-width: 100%; }
+#validation p:empty { display: none; }
+#replay .seg { max-width: 100%; }
+@media (max-width: 500px) {
+  #replay .seg { display:grid; grid-template-columns:1fr 1fr; width:100%; }
+  #replay #outbreak { max-width:100%; }
 }
