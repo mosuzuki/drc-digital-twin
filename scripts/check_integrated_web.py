@@ -67,6 +67,7 @@ def main():
                     "index.html",
                     "screens.js",
                     "research.css",
+                    "archive-assimilation.html",
                     "assimilation.js",
                     "assimilation/scores.json",
                     "assimilation/standard.json",
@@ -89,7 +90,13 @@ def main():
 
             assert page.locator("#evidence").is_hidden()
             page.locator("#studio").wait_for(state="visible", timeout=120000)
-            assert page.locator(".top nav a").count() == 5
+            assert page.locator(".top nav a").all_text_contents() == [
+                "Outbreak Replay", "Virtual DRC", "Outbreak Library", "Data & Methods"
+            ]
+            assert page.locator("#research, #da-content, [data-open='2']").count() == 0
+            assert page.locator("#outbreak option").count() == 2
+            assert page.locator("#layers button:disabled").count() == 3
+            assert "No reviewed" in page.inner_text("#availability")
             assert page.locator("#lab-tail,#experiment-summary").count() == 0
             assert page.locator("#time").get_attribute("max") == "76"
             assert "133" in page.inner_text("#numbers")
@@ -137,12 +144,66 @@ def main():
                     "m=>document.querySelector('#metric').value===m", arg=measure
                 )
                 assert page.inner_text("#area-name") == "Beni"
-            visit("research")
-            page.locator("#da-content").wait_for()
-            assert (
-                page.locator("#evidence").is_hidden()
-                and page.locator("#replay").is_hidden()
+            visit("replay")
+            assert page.input_value("#region") == "NK_OcgHFG6Hgf"
+            assert page.input_value("#time") == "40"
+            page.click("#country")
+            page.click("#plus")
+            page.click("#minus")
+            page.click("#focus")
+            page.select_option("#borders", "areas")
+            assert page.locator("#region option").count() == 9721
+            page.select_option("#region", index=1)
+            assert "No value" in page.inner_text("#report-quality")
+            page.select_option("#outbreak", "1")
+            page.wait_for_function(
+                "document.querySelector('#jump').value==='2026-12-09'"
             )
+            assert "13,037" in page.inner_text(
+                "#numbers"
+            ) and "13,025" in page.inner_text("#report-quality")
+            page.screenshot(path=args.screenshots + "-current.png")
+            page.select_option("#indicator", "2")
+            assert "81" in page.inner_text("#numbers")
+            page.click("#reset")
+            assert "—" in page.inner_text("#numbers")
+            page.click("#save")
+            for control in ["csv", "settings", "png", "plot"]:
+                with page.expect_download() as info:
+                    page.click("#" + control)
+                assert info.value.path().stat().st_size > 150
+            page.click("#save")
+            root = ROOT / "_site/replay"
+            manifest = root / "island.manifest.json"
+            page.click("#open-import")
+            page.set_input_files("#import-surface", manifest)
+            page.get_by_text("Import rejected", exact=False).wait_for()
+            page.set_input_files(
+                "#import-surface", [manifest, *sorted(root.glob("island-*.json"))]
+            )
+            page.wait_for_function(
+                "document.querySelector('#import-status').textContent.includes('Files checked')",
+                timeout=60000,
+            )
+            assert page.input_value("#outbreak") == "3"
+            page.locator('[data-layer="uncertainty"]').click()
+            assert page.input_value("#field") == "width"
+            page.click("#next")
+            page.wait_for_function("document.querySelector('#time').value==='1'")
+            assert page.input_value("#field") == "width"
+            page.locator('[data-layer="uncertainty"]').click()
+            assert page.input_value("#field") == "value"
+            assert page.locator('#outbreak option[value="3"]').count() == 1
+            page.select_option("#outbreak", "0")
+            page.locator("#indicator").wait_for()
+            assert page.locator('[data-layer="uncertainty"]').is_disabled()
+            visit("methods")
+            page.click('a[href="#validation"]')
+            page.locator("#import-surface").wait_for()
+            visit("methods")
+            page.locator('#methods a[href="./technical-archive.html"]').first.click()
+            page.click('a[href="./archive-assimilation.html"]')
+            page.locator("#da-content").wait_for()
             assert page.locator("#da-fields canvas").count() == 6
             assert page.locator("#da-results tbody tr").count() == 4
             page.screenshot(path=args.screenshots + "-assimilation.png")
@@ -209,36 +270,8 @@ def main():
             page.set_viewport_size({"width": 390, "height": 844})
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
             page.set_viewport_size({"width": 1440, "height": 1000})
-            visit("replay")
-            assert page.input_value("#region") == "NK_OcgHFG6Hgf"
-            assert page.input_value("#time") == "40"
-            page.click("#country")
-            page.click("#plus")
-            page.click("#minus")
-            page.click("#focus")
-            page.select_option("#borders", "areas")
-            assert page.locator("#region option").count() == 9721
-            page.select_option("#region", index=1)
-            assert "No value" in page.inner_text("#report-quality")
-            page.select_option("#outbreak", "1")
-            page.wait_for_function(
-                "document.querySelector('#jump').value==='2026-12-09'"
-            )
-            assert "13,037" in page.inner_text(
-                "#numbers"
-            ) and "13,025" in page.inner_text("#report-quality")
-            page.screenshot(path=args.screenshots + "-current.png")
-            page.select_option("#indicator", "2")
-            assert "81" in page.inner_text("#numbers")
-            page.click("#reset")
-            assert "—" in page.inner_text("#numbers")
-            page.click("#save")
-            for control in ["csv", "settings", "png", "plot"]:
-                with page.expect_download() as info:
-                    page.click("#" + control)
-                assert info.value.path().stat().st_size > 150
-            page.click("#save")
-            page.select_option("#outbreak", "2")
+            page.click('a[href="./technical-archive.html"]')
+            page.click('a[href="./?outbreak=2#replay"]')
             page.wait_for_function(
                 "document.querySelector('#kind').textContent.includes('DEMO')"
             )
@@ -280,19 +313,6 @@ def main():
                 return {frames:40,wall_ms:Math.round(performance.now()-start),heap_bytes:performance.memory?.usedJSHeapSize}
             }""")
             assert "0" in page.inner_text("#numbers")
-            root = ROOT / "_site/replay"
-            manifest = root / "island.manifest.json"
-            page.click("#validation summary")
-            page.set_input_files("#import-surface", manifest)
-            page.get_by_text("Import rejected", exact=False).wait_for()
-            page.set_input_files(
-                "#import-surface", [manifest, *sorted(root.glob("island-*.json"))]
-            )
-            page.wait_for_function(
-                "document.querySelector('#import-status').textContent.includes('Files checked')",
-                timeout=60000,
-            )
-            assert page.input_value("#outbreak") == "3"
             assert page.evaluate("""async () => {
                 const m=await (await fetch('./replay/island.manifest.json')).json();
                 const data=await (await fetch('./replay/'+m.frames[0].file)).json();
@@ -396,10 +416,9 @@ def main():
             visit("methods")
             page.get_by_text("National annual context", exact=False).first.click()
             page.locator("#context-series tbody tr").first.wait_for()
-            page.goto(url + "?lab=direct#research", wait_until="networkidle")
-            page.locator("#da-content").wait_for()
+            assert page.locator("#research").count() == 0
             assert page.evaluate(
-                "!performance.getEntriesByType('resource').some(r=>r.name.endsWith('/research.json'))"
+                "!performance.getEntriesByType('resource').some(r=>r.name.endsWith('/assimilation.js'))"
             )
             page.goto(
                 url + "technical-archive.html", wait_until="networkidle", timeout=120000

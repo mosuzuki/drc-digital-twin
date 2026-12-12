@@ -1,6 +1,6 @@
 # Data assimilation laboratory · DA-1
 
-[Interactive lab](https://mosuzuki.github.io/drc-digital-twin/#research) · [10-second example](https://mosuzuki.github.io/drc-digital-twin/media/assimilation.mp4) · [Frozen scores](../data/assimilation/scores.json) · [Code](../scripts/da)
+[Interactive lab](https://mosuzuki.github.io/drc-digital-twin/archive-assimilation.html) · [10-second example](https://mosuzuki.github.io/drc-digital-twin/media/assimilation.mp4) · [Frozen scores](../data/assimilation/scores.json) · [Code](../scripts/da)
 
 **Research question.** If only some sites report noisy values, how well can we recover all sites, and when do the intervals become misleading? This synthetic, dimensionless physics experiment is isolated from surveillance, population data and outbreak inference. No disease-specific assumptions or production research parameters changed. Review date 2026-12-12. This is a targeted methods review, without a systematic search or pooled ranking.
 

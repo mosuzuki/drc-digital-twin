@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="./replay.css" />
     <link rel="stylesheet" href="./research.css" />
     <script defer src="./screens.js"></script>
-    <script defer src="./assimilation.js"></script>
     <script defer src="./surface.js"></script>
     <script defer src="./replay.js"></script>
     <script defer src="./app.js?v=da1"></script>
@@ -34,7 +33,6 @@
         >
         <nav aria-label="Primary">
           <a href="#replay">Outbreak Replay</a>
-          <a href="#research">Research Laboratory</a>
           <a href="#virtual-drc">Virtual DRC</a>
           <a href="#library">Outbreak Library</a>
           <a href="#methods">Data &amp; Methods</a>
@@ -48,15 +46,32 @@
           <select id="outbreak" aria-label="Outbreak">
             <option value="0">Ebola · Eastern DRC 2018–20</option>
             <option value="1">Ebola · DRC 2026</option>
-            <option value="2">Synthetic island · DEMO</option>
           </select>
           <div class="tools">
+            <button
+              id="open-import"
+              aria-controls="validation"
+              aria-expanded="false"
+              disabled
+            >
+              Import surface
+            </button>
             <button id="share">Copy link</button
             ><button id="save">Export ↓</button
             ><button id="full" aria-label="Fullscreen" title="Fullscreen">
               ⛶
             </button>
           </div>
+        </div>
+        <div id="validation" hidden>
+          <label for="import-surface"
+            >Select a surface-1 manifest and all dated JSON grids
+            together.</label
+          >
+          <input type="file" id="import-surface" multiple accept=".json" />
+          <span>Private preview · Files stay in your browser.</span>
+          <a href="#methods">Format &amp; review criteria →</a>
+          <p id="import-status" role="status"></p>
         </div>
         <div id="export-tools" hidden>
           <button id="png">Map PNG</button><button id="plot">Curve PNG</button
@@ -71,7 +86,8 @@
             <div class="seg" id="layers">
               <button data-layer="observed">Observed</button
               ><button data-layer="estimated">Reconstructed</button
-              ><button data-layer="forecast">Forecast</button>
+              ><button data-layer="forecast">Forecast</button
+              ><button data-layer="uncertainty">Uncertainty</button>
             </div>
             <select id="indicator" aria-label="Indicator"></select
             ><span id="availability"></span
@@ -187,173 +203,6 @@
             ><a href="#library">Coverage &amp; limits →</a>
           </div>
         </div>
-        <details id="validation">
-          <summary>Import surface files &amp; review scientific limits</summary>
-          <div class="card detail">
-            <h3>Surface viewer · local files</h3>
-            <p>
-              Select one surface-1 manifest and all its dated JSON grids
-              together. Files stay in your browser. Import checks dimensions,
-              dates, file hashes, units, interval bounds and totals. Scientific
-              validity requires independent review.
-            </p>
-            <input type="file" id="import-surface" multiple accept=".json" />
-            <p id="import-status" role="status"></p>
-            <a
-              href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/replay.md"
-              >Format, limitations &amp; tests ↗</a
-            >
-            <h3>What can we learn?</h3>
-            <p>
-              Compare when and where reported burden changed. Changing coverage
-              and revisions can shift apparent peaks. Published aggregates do
-              not identify infection times, transmission routes or intervention
-              effects. No reviewed DRC reconstruction or forecast surface is
-              available. The legacy national projection has no spatial grid or
-              recorded backtest origins.
-            </p>
-          </div>
-        </details>
-      </section>
-      <section id="research" aria-label="Research Laboratory" hidden>
-        <div class="da-head">
-          <div>
-            <h1>Data assimilation <span>Laboratory</span></h1>
-            <p>
-              Lorenz–96 · 40 sites on a periodic ring · Synthetic physics only
-            </p>
-          </div>
-          <label
-            >Observation network<select id="da-case">
-              <option value="standard">20 sites · σ 1.5</option>
-              <option value="sparse">10 sites · σ 1.5</option>
-              <option value="noisy">20 sites · σ 3</option>
-              <option value="overconfident">20 sites · σ 3, assumed 1.5</option>
-            </select></label
-          >
-          <label>Estimator<select id="da-method"></select></label
-          ><label>Compare with<select id="da-alt"></select></label>
-        </div>
-        <p id="da-status" role="status">Loading synthetic trajectories…</p>
-        <div id="da-content" hidden>
-          <div class="da-layout">
-            <div class="da-board">
-              <div class="da-row">
-                <b>State across the ring</b><span>Site ↓ &nbsp; Time →</span
-                ><span class="da-scale">−10 <i></i> +10</span>
-              </div>
-              <div id="da-fields"></div>
-              <div class="da-row da-key">
-                <span
-                  >Click a cell to inspect its site and time · Gray =
-                  missing</span
-                ><span>Signed error ±4 &nbsp; · &nbsp; Width 0–10</span>
-              </div>
-            </div>
-            <aside>
-              <div class="da-row">
-                <b id="da-step"></b
-                ><select aria-label="Selected site" id="da-site"></select>
-              </div>
-              <div class="da-values" id="da-values"></div>
-              <div class="da-row">
-                <b>All-site RMSE</b><small>This step</small>
-              </div>
-              <div id="da-gain"></div>
-              <div id="da-slice">
-                <div>Truth<br />Before<br />After<br />Compare</div>
-                <canvas
-                  width="40"
-                  height="4"
-                  id="da-ring"
-                  aria-label="Current state along sites 0 to 39. Click to select site."
-                ></canvas>
-              </div>
-              <p id="da-note"></p>
-              <a href="#virtual-drc">Virtual DRC atlas ↗</a> · Separate
-              geography
-            </aside>
-          </div>
-          <div class="da-track">
-            <div class="transport">
-              <button id="da-reset" aria-label="Start">↺</button
-              ><button id="da-prev" aria-label="Previous step">❮</button>
-              <button id="da-play">▶ Play</button
-              ><button id="da-next" aria-label="Next step">❯</button>
-              <select id="da-speed" aria-label="Steps per second">
-                <option value="1">1 step/s</option>
-                <option selected value="4">4 steps/s</option>
-                <option value="10">10 steps/s</option>
-              </select>
-              <input
-                id="da-time"
-                type="range"
-                aria-label="Model step"
-                min="0"
-                max="119"
-                step="1"
-              />
-              <span id="da-count"></span>
-            </div>
-            <div class="da-row" id="da-series">
-              <b id="da-local"></b><span style="color: #1a3651">━ Truth</span
-              ><span style="color: #a24916" id="da-dots"></span
-              ><span style="color: #677c91">┄ Before</span
-              ><span style="color: #00776a">━ After · central 90%</span
-              ><span style="color: #8046ab" id="da-second"></span>
-            </div>
-            <canvas
-              id="da-chart"
-              aria-label="State and observations by time, click to seek"
-            ></canvas>
-          </div>
-          <details id="da-eval" open>
-            <summary>
-              Validation · mean of three independent test runs per condition
-            </summary>
-            <div class="table-scroll" id="da-results"></div>
-            <p>
-              Lower error and CRPS are better. Read coverage against 90%
-              together with interval width. Blind RMSE uses true states at odd
-              sites. Held-out RMSE uses their noisy readings. Cost includes
-              different workloads. RSS is the process peak so far.
-            </p>
-          </details>
-        </div>
-        <details>
-          <summary>
-            How to read this experiment · assumptions, sources and
-            reproducibility
-          </summary>
-          <p>
-            Each column is a snapshot of a one-dimensional synthetic system.
-            Follow the cursor across all six fields. Compare the background
-            before observing with the estimate after observing. Error is
-            estimate minus truth. Colors saturate at the legend limits. The line
-            plot shows the entire evaluation window for inspection. Future
-            values are withheld from filters.
-          </p>
-          <p>
-            Replay uses test seed 701, steps 401–520, Δt 0.05. Fixed gaps
-            represent missing sensors. Odd sites are always reserved for
-            testing. The shaded band spans the empirical 5th and 95th
-            percentiles of the selected method. Values are dimensionless and
-            rounded for playback. No real-world data enter this experiment.
-          </p>
-          <p>
-            <a
-              href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/assimilation.md"
-              >Research review and protocol ↗</a
-            >
-            ·
-            <a
-              href="https://github.com/mosuzuki/drc-digital-twin/tree/main/scripts/da"
-              >Code ↗</a
-            >
-            · <a href="./assimilation/scores.json">Per-run scores ↓</a> ·
-            <a id="da-download" download>Display data ×100 ↓</a>
-          </p>
-        </details>
       </section>
       <div class="wrap" id="evidence" hidden>
         <p id="status" role="status">Loading integrated regional atlas…</p>
@@ -562,14 +411,6 @@
                 <a href="./replay/catalog.json">Sources, dates &amp; hashes</a>
                 · <a href="./replay/links.json">Name links</a>
               </p>
-              <h3><a href="#replay" data-open="2">Synthetic island ↗</a></h3>
-              <p>
-                Two moving fields over 40 fictional days. Every displayed value
-                is illustrative. Fades between frames are visual only. The
-                interval is a scenario range. This island has no geographic link
-                to DRC.
-                <a href="./replay/island.manifest.json">Sample manifest</a>
-              </p>
             </div>
           </section>
           <section id="epidemiology">
@@ -616,8 +457,8 @@
               <div class="card detail">
                 <p>
                   Three historical outbreaks, with source-specific observations
-                  from WHO, CDC and UKHSA. Reported data remain separate from
-                  the synthetic laboratory.
+                  from WHO, CDC and UKHSA. Reported counts retain their source
+                  definitions.
                 </p>
                 <label
                   >Historical outbreak<select id="ebola-outbreak">
@@ -664,25 +505,46 @@
             </div>
           </section>
           <section id="methods">
-            <p>
-              <a href="#research">Data assimilation lab</a> ·
-              <a
-                href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/assimilation.md"
-                >Methods, comparative review &amp; replication</a
-              >
-              · <a href="./assimilation/scores.json">48 evaluations ↓</a> ·
-              <a href="./technical-archive.html">Technical Archive</a>
-            </p>
             <div class="section-title">
               <div>
-                <p class="eyebrow">04 · Data &amp; Methods</p>
-                <h2>Traceable inputs. Explicit limitations.</h2>
+                <p class="eyebrow">Sources and validation</p>
+                <h2>Data &amp; Methods</h2>
               </div>
             </div>
+            <article class="card detail">
+              <h3>External model outputs</h3>
+              <p>
+                Run models in your own computing environment. In
+                <a href="#validation">Outbreak Replay → Import surface</a>,
+                select one <code>*.manifest.json</code> file and all its dated
+                JSON grids together. Use a separate surface-1 manifest for each
+                indicator and, for DRC, each phase.
+              </p>
+              <p>
+                Choose the model, then Reconstructed or Forecast as available.
+                Uncertainty shows interval width or, for multiple outputs
+                without intervals, model spread. Select bounds or point
+                estimates in the statistic menu. The curve uses the supplied
+                aggregate and available interval. Use the outbreak list to
+                return to observations.
+              </p>
+              <p>
+                File checks cover dates, dimensions, units, hashes, bounds and
+                totals. A local preview never publishes files. Publication
+                requires scientific review and clearance for public release. No
+                reviewed DRC model surfaces are registered. Reported counts do
+                not identify infection times or transmission routes.
+              </p>
+              <a
+                href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/replay.md"
+                >Input specification and validation checks ↗</a
+              >
+              · <a href="./technical-archive.html">Technical Archive →</a>
+            </article>
             <div class="kind-key">
               <span>Observed · source records</span
               ><span>Estimated · population &amp; survey</span
-              ><span>Synthetic · hypothetical inputs</span
+              ><span>Synthetic · archive only</span
               ><span>Model output · computed trajectories</span>
             </div>
             <section id="quality">
@@ -690,17 +552,6 @@
               <div class="card detail">
                 <div id="qa"></div>
                 <div id="phase3-qa"></div>
-                <p>
-                  <a
-                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-validation.md"
-                    >Phase 3 validation record</a
-                  >
-                  ·
-                  <a
-                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-methods.md"
-                    >Synthetic population methods and assumptions</a
-                  >
-                </p>
                 <p>
                   <a
                     href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase2.md"
@@ -750,9 +601,8 @@
               <article class="card detail">
                 <h3>Technical Archive</h3>
                 <p>
-                  Preserved household, IPF and two-state experiments from
-                  earlier phases. Engineering history, not validated DRC
-                  society.
+                  Archived experiments, source code, validation records and
+                  reproduction instructions.
                 </p>
                 <a href="./technical-archive.html">Open the archive →</a>
               </article>

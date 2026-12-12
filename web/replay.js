@@ -864,10 +864,16 @@
     set("counter", at + 1 + " / " + frames.length);
     $("replay").style.setProperty("--accent", activeColor());
     for (const b of $("layers").children) {
-      b.disabled = model
-        ? !frames.some((x) => x.phase === b.dataset.layer)
-        : b.dataset.layer !== "observed";
-      b.classList.toggle("active", phase() === b.dataset.layer);
+      const layer = b.dataset.layer;
+      const uncertainty = layer === "uncertainty";
+      b.disabled = uncertainty
+        ? !model || (!model.interval_type && model.models.length < 2)
+        : model
+          ? !frames.some((x) => x.phase === layer)
+          : layer !== "observed";
+      const active = uncertainty ? !!model && stat() !== "value" : phase() === layer;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-pressed", String(active));
     }
     set(
       "attribution",
@@ -1021,7 +1027,7 @@
       "availability",
       model
         ? "Visual fades between supplied frames"
-        : "Health Zone shading · model surfaces unavailable",
+        : "No reviewed DRC model surfaces registered.",
     );
     $("time").max = frames.length - 1;
     $("jump").min = frames[0].reference_date;
@@ -1124,8 +1130,17 @@
   };
   for (const b of $("layers").children)
     b.onclick = () => {
-      if (model)
-        haltAndSeek(frames.findIndex((f) => f.phase === b.dataset.layer));
+      if (!model) return;
+      const layer = b.dataset.layer;
+      if (layer === "uncertainty") {
+        $("field").value = stat() === "value"
+          ? (model.interval_type ? "width" : "difference")
+          : "value";
+        render();
+      } else {
+        $("field").value = "value";
+        haltAndSeek(phase() === layer ? at : frames.findIndex(f => f.phase === layer));
+      }
     };
   $("outbreak").onchange = () => choose().catch(fail);
   for (const a of document.querySelectorAll("[data-open]"))
@@ -1465,12 +1480,19 @@
       "series.csv",
     );
   };
+  $("open-import").onclick = () => {
+    const panel = $("validation");
+    panel.hidden = !panel.hidden;
+    $("open-import").setAttribute("aria-expanded", String(!panel.hidden));
+    if (!panel.hidden) $("import-surface").focus();
+  };
   $("import-surface").onchange = async (e) => {
     stop();
     set("import-status", "Checking frames…");
+    $("import-surface").disabled = true;
     try {
       external = await Surface.open(e.target.files);
-      if ($("outbreak").options.length === 3)
+      if (!$("outbreak").querySelector('option[value="3"]'))
         $("outbreak").add(new Option("Local surface · private preview", "3"));
       $("outbreak").value = "3";
       await choose();
@@ -1478,6 +1500,9 @@
       location.hash = "replay";
     } catch (err) {
       set("import-status", "Import rejected · " + err.message);
+    } finally {
+      e.target.value = "";
+      e.target.disabled = false;
     }
   };
   new ResizeObserver(() => {
@@ -1520,8 +1545,11 @@
       if (index.snapshot_id !== e.detail.integrated.contract.snapshot_id)
         throw Error("Data versions differ. Reload after release update.");
       const id = new URLSearchParams(location.search).get("outbreak");
+      // Only explicit archive links open the preserved synthetic fixture.
+      if (id === "2") $("outbreak").add(new Option("Archive · Synthetic island", "2"));
       if (["0", "1", "2"].includes(id)) $("outbreak").value = id;
       await choose(location.search.length > 0);
+      $("open-import").disabled = false;
     } catch (e) {
       fail(e);
     }

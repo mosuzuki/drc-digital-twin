@@ -24,9 +24,35 @@
       <section class="intro">
         <p class="country">Democratic Republic of the Congo</p>
         <h1>Technical Archive</h1>
-        <p>Preserved Phase 3–4 technical experiments. Not validated DRC society or disease dynamics.</p><p><a href="./">Return to the integrated research platform</a></p>
+        <p>Preserved technical experiments and reproduction materials. Not validated DRC society or disease dynamics.</p><p><a href="./">Return to the integrated research platform</a></p>
       </section>
-      <p id="status" role="status">Loading research atlas…</p>
+      <section class="card detail">
+<h2>Archived experiments</h2>
+<p>These demonstrations are retained for reproducibility. They are outside the active research programme.</p>
+<h3><a href="./archive-assimilation.html">Data assimilation · Lorenz-96 ↗</a></h3>
+<p>Ensemble and particle filters, smoothing, conditional diffusion and the Lorenz-63 replication.</p>
+<p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/assimilation.md">Study and reproduction guide</a> · <a href="https://github.com/mosuzuki/drc-digital-twin/tree/main/scripts/da">Code</a> · <a href="./assimilation/scores.json">Scores</a> · <a href="./media/assimilation.mp4">Video</a></p>
+              <h3><a href="./?outbreak=2#replay">Synthetic island ↗</a></h3>
+              <p>
+                Two moving fields over 40 fictional days. Every displayed value
+                is illustrative. Fades between frames are visual only. The
+                interval is a scenario range. This island has no geographic link
+                to DRC.
+                <a href="./replay/island.manifest.json">Sample manifest</a>
+              </p>
+                <p>
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-validation.md"
+                    >Phase 3 validation record</a
+                  >
+                  ·
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-methods.md"
+                    >Synthetic population methods and assumptions</a
+                  >
+                </p>
+</section>
+<p id="status" role="status">Loading research atlas…</p>
       <div id="atlas" hidden>
         <section id="overview" class="card detail"><h2>Research Overview</h2><p>An epidemiological research platform connecting population context, historical observations and reproducible experiments. Virtual DRC preserves the geography, population and society atlas below. Dynamic DRC currently provides national annual estimates; subnational temporal change remains unavailable. The laboratory tests hypothetical mechanisms and does not forecast Ebola.</p></section>
 <section id="dynamic" class="card detail"><h2>Dynamic DRC</h2><p>World Bank national annual estimates, 2000–2025. Missing years remain unavailable. These are retrospective estimates from one retrieved release, not a history of revisions. No Health Zone trends are inferred.</p><label>Indicator<select id="time-indicator"></select></label><details><summary>Annual values</summary><div id="time-series" class="table-scroll">Loading…</div></details><p><a href="./dynamic.sqlite" download>Temporal research database</a> · <a href="./dynamic.json" download>Data and sources</a></p></section>
