@@ -8,7 +8,7 @@
     <script defer src="./app.js"></script>
     <script defer src="./lab.js"></script>
 <script defer src="./dynamic-engine.js"></script><script defer src="./dynamic.js"></script>
-  </head>
+  <script defer src="./starsim.js"></script></head>
   <body>
     <header class="top">
       <div class="wrap top-inner">
@@ -201,7 +201,12 @@
           </div>
         </section>
       </div>
-    </main>
+    <section id="laboratory"><div class="section-title"><div><p class="eyebrow">03 · Research Laboratory</p><h2>Regional cohorts to reproducible runs</h2></div><span class="badge">Synthetic inputs · model outputs</span></div><p class="section-description">Starsim 3.7.4: three hypothetical regions, two transmission assumptions and three seeds. A working integration test, not an Ebola model or a prediction for DRC.</p>
+<div class="layout"><div class="card detail"><div class="lab-controls"><label>Hypothetical region<select id="experiment-region"></select></label><label>Transmission assumption<select id="experiment-scenario"></select></label></div><p id="experiment-status" role="status">Loading executed study…</p><div id="experiment-chart" role="img" aria-label="Simulated infected population over time"></div><div id="experiment-summary" class="table-scroll"></div><p class="note">Line: mean across seeds. Shading: seed range, not an empirical confidence interval.</p></div><aside class="card detail"><h3>Run record</h3><div id="experiment-meta"></div><h3>Reproduce offline</h3><pre>python -m venv .venv
+.venv/bin/pip install -r requirements-research.lock
+.venv/bin/python scripts/run_integrated.py --verify
+python scripts/build.py</pre><p><a href="./experiment.json" download>Conditions, trajectories and checks ↓</a></p><p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/research/starsim_adapter.py">Adapter code</a> · <a href="https://docs.starsim.org/">Starsim documentation</a></p></aside></div><details><summary>Assumptions and limitations</summary><div id="experiment-assumptions" class="card detail"></div></details></section>
+</main>
     <footer>
       <div class="wrap">
         <a href="https://github.com/mosuzuki/drc-digital-twin"

@@ -1,141 +1,636 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DRC Digital Twin · Integrated Research Platform</title><link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script><script defer src="./lab.js"></script><script defer src="./platform.js"></script></head><body>
-<header class="top"><div class="wrap top-inner"><a class="brand" href="./"><span class="mark"></span>DRC Digital Twin</a><nav aria-label="Primary"><a href="#overview">Overview</a><a href="#virtual-drc">Virtual DRC</a><a href="#epidemiology">Epidemiological Research</a><a href="#laboratory">Research Laboratory</a><a href="#methods">Data &amp; Methods</a></nav></div></header>
-<main class="wrap"><section id="overview" class="intro"><p class="country">Democratic Republic of the Congo · Research platform</p><h1>One country.<br>Connected evidence.</h1><p class="lead">A shared representation of population, place and health context — connecting public data with reproducible epidemiological research.</p>
-<div class="overview-grid"><article class="card detail"><p class="eyebrow">Available now</p><h2>Virtual DRC for research code</h2><p>Query regions and age–sex cohorts, compare population products and inspect linked social, health and quality information through Python.</p><a class="action" href="#virtual-drc">Explore the country →</a></article><article class="card detail"><p class="eyebrow">Connection tested</p><h2>An external research engine</h2><p>Starsim executes a registered study with synthetic regional cohorts. Inspect conditions, repeated runs and reproducibility checks.</p><a href="#laboratory">Inspect the experiment →</a></article><article class="card detail"><p class="eyebrow">Research boundary</p><h2>Validation before prediction</h2><p>DRC transmission forecasts, causal intervention effects, historical population trajectories and realistic household networks are not implemented.</p><a href="#epidemiology">Research questions and gaps →</a></article></div>
-<div class="country-stats"><div><strong>26</strong><span>Province health-service aggregates</span></div><div><strong>519</strong><span>Health Zones</span></div><div><strong>9,720</strong><span>Health Areas</span></div><div><strong>40</strong><span>Age–sex strata · WorldPop 2025</span></div></div></section>
-<p id="status" role="status">Loading integrated regional atlas…</p><div id="atlas" hidden>
-<section id="virtual-drc"><div class="section-title"><div><p class="eyebrow">01 · Virtual DRC</p><h2>Population, place and health context</h2></div><a href="./drc.sqlite" download>Research database ↓</a></div><p class="section-description">Select a region on the map or in the list. Population, age structure, social indicators and limitations stay connected. Values retain their own years and spatial supports.</p>
-<section id="geography">
-          <h3>Regional atlas</h3>
-          <div class="layout">
-            <article class="card">
-              <div class="card-head">
-                <label
-                  >Geographic level<select id="level">
-                    <option value="provinces">Province</option>
-                    <option value="zones">Health Zone</option>
-                    <option value="areas">Health Area</option>
-                  </select></label
-                ><label
-                  >Map measure<select id="metric">
-                    <option value="population">Population estimate</option><option value="density">Population density / km²</option>
-                    <option value="facilities">Listed health facilities</option>
-                    <option value="settlements">Named settlements</option>
-                    <option value="rwi">Median Relative Wealth Index</option>
-                  </select></label
-                >
-              </div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Outbreak Replay · DRC Digital Twin</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./replay.css" />
+    <script defer src="./surface.js"></script>
+    <script defer src="./replay.js"></script>
+    <script defer src="./app.js?v=replay1"></script>
+    <script defer src="./lab.js"></script>
+    <script defer src="./platform.js?v=replay1"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="./"
+          ><svg
+            width="31"
+            height="32"
+            viewBox="0 0 32 32"
+            fill="none"
+            stroke="#5fe1cc"
+            stroke-width="2"
+          >
+            <path
+              d="m2 10 14-7 14 7-14 7zM2 16l14 7 14-7M2 22l14 7 14-7"
+            /></svg
+          >DRC Digital Twin</a
+        >
+        <nav aria-label="Primary">
+          <a href="#replay">Outbreak Replay</a
+          ><a href="#virtual-drc">Virtual DRC</a
+          ><a href="#library">Outbreak Library</a
+          ><a href="#validation">Research &amp; Validation</a
+          ><a href="#methods">Data &amp; Methods</a
+          ><a href="./technical-archive.html">Technical Archive ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="replay" aria-label="Outbreak Replay">
+        <div class="headline">
+          <h1>Outbreak replay</h1>
+          <select id="outbreak" aria-label="Outbreak">
+            <option value="0">Ebola · Eastern DRC 2018–20</option>
+            <option value="1">Ebola · DRC 2026</option>
+            <option value="2">Synthetic island · DEMO</option>
+          </select>
+          <div class="tools">
+            <button id="share">Copy link</button
+            ><button id="save">Export ↓</button
+            ><button id="full" aria-label="Fullscreen" title="Fullscreen">
+              ⛶
+            </button>
+          </div>
+        </div>
+        <div id="export-tools" hidden>
+          <button id="png">Map PNG</button><button id="plot">Curve PNG</button
+          ><button id="csv">Series CSV</button
+          ><button id="settings">View JSON</button>
+        </div>
+        <div id="notice" role="status">
+          Loading boundaries and public reports…
+        </div>
+        <div id="studio" hidden>
+          <div class="toolbar">
+            <div class="seg" id="layers">
+              <button data-layer="observed">Observed</button
+              ><button data-layer="estimated">Reconstructed</button
+              ><button data-layer="forecast">Forecast</button>
+            </div>
+            <select id="indicator" aria-label="Indicator"></select
+            ><span id="availability"></span
+            ><button id="options">Map settings</button>
+          </div>
+          <div id="options-panel" hidden>
+            <label
+              >Context<select id="backdrop">
+                <option value="">Boundaries only</option>
+                <option value="population">Population</option>
+                <option value="density">Population density</option>
+                <option value="facilities">Listed facilities</option>
+                <option value="settlements">Named settlements</option>
+                <option value="rwi">RWI</option>
+              </select></label
+            >
+            <label
+              >Scale<select id="range">
+                <option value="1">Fixed across dates</option>
+                <option value="0.5">Fixed · half maximum</option>
+                <option value="2">Fixed · double maximum</option>
+              </select></label
+            >
+            <label
+              >Opacity
+              <input id="opacity" type="range" min="10" max="100" value="95"
+            /></label>
+            <label
+              ><input type="checkbox" id="labels" checked /> Map labels</label
+            >
+            <label><input type="checkbox" id="edges" checked /> Borders</label>
+            <label><input type="checkbox" id="contours" /> Contours</label>
+            <label
+              ><input type="checkbox" id="fade" checked /> Visual fade
+              only</label
+            >
+          </div>
+          <div id="surface-tools" hidden>
+            <b id="surface-badge"></b
+            ><select id="model" aria-label="Model"></select
+            ><select id="field" aria-label="Surface statistic"></select
+            ><span id="surface-note"></span>
+          </div>
+          <div class="desk">
+            <div class="viewport">
               <canvas
-                id="map"
-                role="img"
-                aria-label="DRC thematic map. Select a geographic unit using the adjacent selector."
+                id="scene"
+                aria-label="Interactive outbreak map, drag to pan, use controls to zoom"
               ></canvas>
-              <p id="legend" class="legend"></p>
-              <p class="credit">
-                GRID3 / CIESIN / DRC Ministry of Health · CC BY 4.0. Generalized
-                display boundaries.
-              </p>
-            </article>
-            <aside class="sidebar">
-              <div class="card detail">
-                <label
-                  >Province filter<select id="filter">
-                    <option value="">All provinces</option>
-                  </select></label
-                ><label>Geographic unit<select id="area"></select></label>
-                <p id="area-name" class="area-name"></p>
-                <p id="area-value"></p>
-                <p id="coverage" class="note"></p><div id="regional-profile"></div><p id="region-evidence" class="note"></p>
+              <div class="viewport-left">
+                <select id="borders" aria-label="Boundary level">
+                  <option value="provinces">Province</option>
+                  <option value="zones" selected>Health Zone</option>
+                  <option value="areas">Health Area</option></select
+                ><button id="country">All DRC</button
+                ><button id="focus">Fit reports</button>
               </div>
+              <div class="zoom">
+                <button id="plus" aria-label="Zoom in">+</button
+                ><button id="minus" aria-label="Zoom out">−</button>
+              </div>
+              <div id="map-key"></div>
+              <div id="tip" hidden></div>
+              <span id="attribution"></span>
+            </div>
+            <aside id="facts">
+              <div class="eyeline">
+                <b id="kind"></b><time id="cutoff"></time>
+              </div>
+              <h2 id="scope"></h2>
+              <select id="region" aria-label="Select region"></select>
+              <div id="numbers"></div>
+              <p id="report-quality"></p>
+              <div id="ranking"></div>
+              <div id="profile"></div>
             </aside>
           </div>
-        </section><section id="population">
-          <h2>Population</h2>
-          <p>
-            WorldPop 2025 · R2025A UA v1 · approximately 1 km · model estimates
-          </p>
-          <div class="layout">
-            <div class="card detail">
-              <h3 id="population-title"></h3>
-              <div id="pyramid" aria-label="Population by age and sex"></div>
-              <p class="note">
-                Female · Male. Counts retain the input age categories.
-              </p>
+          <div class="track">
+            <div class="transport">
+              <button id="reset" aria-label="Reset" title="First frame">
+                ↺</button
+              ><button id="prev" aria-label="Previous">❮</button
+              ><button id="play">▶ Play</button
+              ><button id="next" aria-label="Next">❯</button>
+              <select id="speed" aria-label="Playback speed">
+                <option>0.5×</option>
+                <option selected>1×</option>
+                <option>2×</option>
+                <option>4×</option>
+              </select>
+              <input
+                id="time"
+                type="range"
+                aria-label="Frame"
+                min="0"
+                step="1"
+              /><input type="date" id="jump" aria-label="Jump to cutoff" /><span
+                id="counter"
+              ></span>
             </div>
-            <div class="card detail">
-              <h3>Population reconciliation</h3>
-              <div id="reconciliation"></div>
-              <p class="note">
-                Boundary assignment uses grid-cell centres. WDI and WorldPop
-                retain their respective estimates.
-              </p>
+            <div class="curve-caption">
+              <strong id="series-label"></strong><span id="curve-note"></span>
             </div>
+            <canvas
+              id="curve"
+              aria-label="Epidemic curve, click to select a date"
+            ></canvas>
           </div>
-        </section><div class="card detail"><h3>Use this region in Python</h3><pre id="python-region"></pre><p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/examples/virtual_drc.py">Runnable example</a> · <a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/integrated-platform.md">API and reproducibility guide</a></p></div><details><summary>Population products and national household context</summary><section id="population-models">
-          <h2>Comparing population products</h2>
-          <div class="card detail">
-            <p>GRID3 v4.4 · approximately 100 m · reference years 2022–2024, versus WorldPop R2025A · approximately 1 km · 2025. Both are model estimates produced by WorldPop.</p>
-            <p class="note">GRID3 totals use v8.0 province support. The atlas assigns WorldPop grid-cell centres to v9.0 health areas. Differences combine reference year, boundary support, resolution and model assumptions.</p>
-            <div id="model-totals"></div>
-            <details><summary>Compare all 26 provinces</summary><div id="model-table" class="table-scroll"></div></details>
-            <details><summary>DHS and WorldPop age distributions</summary><div id="dhs-age-table" class="table-scroll"></div><p class="note">DHS 2023–2024 Table 2.7, de facto household population, rounded survey percentages. WorldPop 2025 model estimates. These do not share a reference period or enumeration universe.</p></details>
+          <div class="footline">
+            <a id="citation" target="_blank" rel="noopener"></a
+            ><a id="map-source" target="_blank" rel="noopener">Zone table ↗</a
+            ><span id="period"></span
+            ><a href="#library">Coverage &amp; limits ↓</a>
           </div>
-        </section><section id="society">
-          <h2>Society</h2>
-          <div class="layout">
-            <div class="card detail">
-              <h3>Household size</h3>
-              <div id="households"></div>
-              <p class="note">
-                National household percentages · DHS 2023–2024, Table 2.8. The
-                9+ group remains open-ended.
-              </p>
+        </div>
+      </section>
+      <div class="wrap">
+        <p id="status" role="status">Loading integrated regional atlas…</p>
+        <div id="atlas" hidden>
+          <section id="virtual-drc">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">01 · Virtual DRC</p>
+                <h2>Population, place and health context</h2>
+              </div>
+              <a href="./drc.sqlite" download>Research database ↓</a>
             </div>
-            <div class="card detail">
-              <h3>Health and wealth data</h3>
-              <div id="society-data"></div>
-              <p class="note">
-                Facility listings do not establish operational status or
-                capacity. GRID3 reports geolocation for fewer than 40% of DHIS2-listed facilities in Kongo Central. RWI is a modeled relative measure; the DRC resource was released in April 2021, and its input observation year remains unresolved. Zone medians are
-                unweighted across source points.
-              </p>
-            </div>
-          </div>
-        </section></details></section>
-<section id="epidemiology"><div class="section-title"><div><p class="eyebrow">02 · Epidemiological Research</p><h2>Ebola: observations in social context</h2></div><span class="badge observed">Observed reports</span></div><p class="section-description">Historical reports are linked to current regional context without allocating outbreak totals to individual provinces or inventing historical denominators.</p><div class="overview-grid"><article class="card detail"><h3>Implemented</h3><p>Source-specific totals and descriptive death/case proportions, two cumulative cutoffs for Équateur 2020, and contextual links to Virtual DRC.</p></article><article class="card detail"><h3>Research questions</h3><p>How does social and health-system context affect the interpretation of observed burden? Which observations can identify and evaluate a future transmission model?</p></article><article class="card detail"><h3>Evaluation status</h3><p>No calibrated Ebola model or validated forecasts. Historical denominators, ascertainment, mobility and intervention coverage need further evidence.</p></article></div>
-<section id="ebola-study">
-          <h2>Ebola case study · historical evidence</h2>
-          <div class="card detail">
-            <p>Three historical outbreaks, with source-specific observations from WHO, CDC and UKHSA. Reported data remain separate from the synthetic laboratory.</p>
-            <label>Historical outbreak<select id="ebola-outbreak"><option value="COD-east-2018-2020">Eastern DRC · 2018–2020</option><option value="COD-equateur-2020">Équateur · 2020</option><option value="COD-northkivu-2021">North Kivu · February–May 2021</option></select></label>
-            <div id="ebola-table" class="table-scroll"></div>
-            <p class="note">The 2018–2020 UKHSA totals differ from WHO and CDC. Differences are retained unresolved. Publisher agreement is not validation by independent case ascertainment. Death/case ratios are descriptive, unadjusted proportions.</p>
-            <p class="note">Outbreak declaration dates are distinct from onset dates and report dates. The WHO 2018–2020 page gives a 3 July 2020 data cutoff; its publication date is not verified. CDC notes cross-border cases also recorded in Uganda.</p>
-            <p><a href="./ebola.sqlite" download>Ebola evidence (SQLite)</a> · <a href="./ebola.json" download>Source records (JSON)</a></p>
-          </div>
-        </section><div class="card detail"><h3>Regional context and reporting chronology</h3><div id="study-context"></div><div id="study-reports" class="table-scroll"></div><p class="note">Cumulative differences are not onset incidence. Report dates, cutoffs and observation intervals differ. Unknown revision relationships remain unresolved.</p><a href="./study.json" download>Linked evidence and constraints ↓</a></div></section>
-<section id="laboratory"><div class="section-title"><div><p class="eyebrow">03 · Research Laboratory</p><h2>Regional cohorts to reproducible runs</h2></div><span class="badge">Synthetic inputs · model outputs</span></div><p class="section-description">Starsim 3.7.4: three hypothetical regions, two transmission assumptions and three seeds. A working integration test, not an Ebola model or a prediction for DRC.</p>
-<div class="layout"><div class="card detail"><div class="lab-controls"><label>Hypothetical region<select id="experiment-region"></select></label><label>Transmission assumption<select id="experiment-scenario"></select></label></div><p id="experiment-status" role="status">Loading executed study…</p><div id="experiment-chart" role="img" aria-label="Simulated infected population over time"></div><div id="experiment-summary" class="table-scroll"></div><p class="note">Line: mean across seeds. Shading: seed range, not an empirical confidence interval.</p></div><aside class="card detail"><h3>Run record</h3><div id="experiment-meta"></div><h3>Reproduce offline</h3><pre>python -m venv .venv
-.venv/bin/pip install -r requirements-research.lock
-.venv/bin/python scripts/run_integrated.py --verify
-python scripts/build.py</pre><p><a href="./experiment.json" download>Conditions, trajectories and checks ↓</a></p><p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/research/starsim_adapter.py">Adapter code</a> · <a href="https://docs.starsim.org/">Starsim documentation</a></p></aside></div><details><summary>Assumptions and limitations</summary><div id="experiment-assumptions" class="card detail"></div></details></section>
-<section id="methods"><div class="section-title"><div><p class="eyebrow">04 · Data &amp; Methods</p><h2>Traceable inputs. Explicit limitations.</h2></div></div><div class="kind-key"><span>Observed · source records</span><span>Estimated · population &amp; survey</span><span>Synthetic · hypothetical inputs</span><span>Model output · computed trajectories</span></div>
-<section id="quality">
-          <h3>Quality and provenance</h3>
-          <div class="card detail">
-            <div id="qa"></div>
-            <div id="phase3-qa"></div>
-            <p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-validation.md">Phase 3 validation record</a> · <a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-methods.md">Synthetic population methods and assumptions</a></p>
-            <p>
-              <a
-                href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase2.md"
-                >Methods, assumptions and unresolved issues</a
-              >
+            <p class="section-description">
+              Select a region on the map or in the list. Population, age
+              structure, social indicators and limitations stay connected.
+              Values retain their own years and spatial supports.
             </p>
+            <section id="geography">
+              <h3>Regional atlas</h3>
+              <div class="layout">
+                <article class="card">
+                  <div class="card-head">
+                    <label
+                      >Geographic level<select id="level">
+                        <option value="provinces">Province</option>
+                        <option value="zones">Health Zone</option>
+                        <option value="areas">Health Area</option>
+                      </select></label
+                    ><label
+                      >Map measure<select id="metric">
+                        <option value="population">Population estimate</option>
+                        <option value="density">
+                          Population density / km²
+                        </option>
+                        <option value="facilities">
+                          Listed health facilities
+                        </option>
+                        <option value="settlements">Named settlements</option>
+                        <option value="rwi">
+                          Median Relative Wealth Index
+                        </option>
+                      </select></label
+                    >
+                  </div>
+                  <canvas
+                    id="map"
+                    role="img"
+                    aria-label="DRC thematic map. Select a geographic unit using the adjacent selector."
+                  ></canvas>
+                  <p id="legend" class="legend"></p>
+                  <p class="credit">
+                    GRID3 / CIESIN / DRC Ministry of Health · CC BY 4.0.
+                    Generalized display boundaries.
+                  </p>
+                </article>
+                <aside class="sidebar">
+                  <div class="card detail">
+                    <label
+                      >Province filter<select id="filter">
+                        <option value="">All provinces</option>
+                      </select></label
+                    ><label>Geographic unit<select id="area"></select></label>
+                    <p id="area-name" class="area-name"></p>
+                    <p id="area-value"></p>
+                    <p id="coverage" class="note"></p>
+                    <div id="regional-profile"></div>
+                    <p id="region-evidence" class="note"></p>
+                  </div>
+                </aside>
+              </div>
+            </section>
+            <section id="population">
+              <h2>Population</h2>
+              <p>
+                WorldPop 2025 · R2025A UA v1 · approximately 1 km · model
+                estimates
+              </p>
+              <div class="layout">
+                <div class="card detail">
+                  <h3 id="population-title"></h3>
+                  <div
+                    id="pyramid"
+                    aria-label="Population by age and sex"
+                  ></div>
+                  <p class="note">
+                    Female · Male. Counts retain the input age categories.
+                  </p>
+                </div>
+                <div class="card detail">
+                  <h3>Population reconciliation</h3>
+                  <div id="reconciliation"></div>
+                  <p class="note">
+                    Boundary assignment uses grid-cell centres. WDI and WorldPop
+                    retain their respective estimates.
+                  </p>
+                </div>
+              </div>
+            </section>
+            <div class="card detail">
+              <h3>Use this region in Python</h3>
+              <pre id="python-region"></pre>
+              <p>
+                <a
+                  href="https://github.com/mosuzuki/drc-digital-twin/blob/main/examples/virtual_drc.py"
+                  >Runnable example</a
+                >
+                ·
+                <a
+                  href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/integrated-platform.md"
+                  >API and reproducibility guide</a
+                >
+              </p>
+            </div>
             <details>
-              <summary>Source records and licences</summary>
-              <div id="sources"></div>
+              <summary>
+                Population products and national household context
+              </summary>
+              <section id="population-models">
+                <h2>Comparing population products</h2>
+                <div class="card detail">
+                  <p>
+                    GRID3 v4.4 · approximately 100 m · reference years
+                    2022–2024, versus WorldPop R2025A · approximately 1 km ·
+                    2025. Both are model estimates produced by WorldPop.
+                  </p>
+                  <p class="note">
+                    GRID3 totals use v8.0 province support. The atlas assigns
+                    WorldPop grid-cell centres to v9.0 health areas. Differences
+                    combine reference year, boundary support, resolution and
+                    model assumptions.
+                  </p>
+                  <div id="model-totals"></div>
+                  <details>
+                    <summary>Compare all 26 provinces</summary>
+                    <div id="model-table" class="table-scroll"></div>
+                  </details>
+                  <details>
+                    <summary>DHS and WorldPop age distributions</summary>
+                    <div id="dhs-age-table" class="table-scroll"></div>
+                    <p class="note">
+                      DHS 2023–2024 Table 2.7, de facto household population,
+                      rounded survey percentages. WorldPop 2025 model estimates.
+                      These do not share a reference period or enumeration
+                      universe.
+                    </p>
+                  </details>
+                </div>
+              </section>
+              <section id="society">
+                <h2>Society</h2>
+                <div class="layout">
+                  <div class="card detail">
+                    <h3>Household size</h3>
+                    <div id="households"></div>
+                    <p class="note">
+                      National household percentages · DHS 2023–2024, Table 2.8.
+                      The 9+ group remains open-ended.
+                    </p>
+                  </div>
+                  <div class="card detail">
+                    <h3>Health and wealth data</h3>
+                    <div id="society-data"></div>
+                    <p class="note">
+                      Facility listings do not establish operational status or
+                      capacity. GRID3 reports geolocation for fewer than 40% of
+                      DHIS2-listed facilities in Kongo Central. RWI is a modeled
+                      relative measure; the DRC resource was released in April
+                      2021, and its input observation year remains unresolved.
+                      Zone medians are unweighted across source points.
+                    </p>
+                  </div>
+                </div>
+              </section>
             </details>
-          </div>
-        </section><details><summary>National annual context · World Bank 2000–2025</summary><div class="card detail"><p>One retrieved release, not a revision history. No Health Zone trends are inferred.</p><label>Indicator<select id="context-indicator"></select></label><div id="context-series" class="table-scroll"></div><a href="./dynamic.json" download>National context data ↓</a></div></details>
-<div class="overview-grid"><article class="card detail"><h3>Methods and validation</h3><p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/integrated-platform.md">Implementation and API</a></p><p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/data-catalog.md">Data catalogue</a></p><p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/integrated-validation.md">Validation and remaining gaps</a></p></article><article class="card detail"><h3>Technical Archive</h3><p>Preserved household, IPF and two-state experiments from earlier phases. Engineering history, not validated DRC society.</p><a href="./technical-archive.html">Open the archive →</a></article><article class="card detail"><h3>Update and reuse</h3><p>Versioned inputs and reviewed changes. Data refresh and scientific changes follow separate procedures.</p><a href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/update-operations.md">Update runbook →</a><p id="platform-version" class="note"></p></article></div></section></div></main><footer><div class="wrap"><a href="https://github.com/mosuzuki/drc-digital-twin">Code, sources and change history</a> · Public-data research platform · No validated DRC forecasts</div></footer></body></html>
+          </section>
+          <section id="library">
+            <div class="section-title"><h2>Outbreak library</h2></div>
+            <div class="card detail">
+              <h3>
+                <a href="#replay" data-open="0"
+                  >Eastern DRC · Ebola, 2018–2020 ↗</a
+                >
+              </h3>
+              <p>
+                5 Aug 2018 – 26 Jan 2020 · 77 irregular cutoffs · 29 named
+                Health Zones. Confirmed and probable cases. Net changes include
+                corrections. The first interval has no known start. Zero entries
+                are those in the published compilation. National series here
+                means the sum in this extract. No onset dates or zone death
+                series. The first view opens at the largest net increase. Use ↺
+                to start at the first report. The file ends before the 25 June
+                2020 declaration. <a href="./replay/east.json">Series</a> ·
+                <a href="https://github.com/andersen-lab/ebola-drc-epidemiology"
+                  >Andersen Lab / WHO</a
+                >
+              </p>
+              <h3>
+                <a href="#replay" data-open="1"
+                  >DRC · Bundibugyo virus disease, 2026 ↗</a
+                >
+              </h3>
+              <p id="recent-coverage"></p>
+              <p>
+                Source transcriptions include automated extraction. Only
+                explicit 24-hour notifications are shown as new reports. Missing
+                dates and unresolved local allocations remain gaps. No
+                individual infection sites are available.
+                <a href="./replay/catalog.json">Sources, dates &amp; hashes</a>
+                · <a href="./replay/links.json">Name links</a>
+              </p>
+              <h3><a href="#replay" data-open="2">Synthetic island ↗</a></h3>
+              <p>
+                Two moving fields over 40 fictional days. Every displayed value
+                is illustrative. Fades between frames are visual only. The
+                interval is a scenario range. This island has no geographic link
+                to DRC.
+                <a href="./replay/island.manifest.json">Sample manifest</a>
+              </p>
+            </div>
+          </section>
+          <section id="validation">
+            <div class="section-title"><h2>Research &amp; validation</h2></div>
+            <div class="card detail">
+              <h3>Surface viewer · local files</h3>
+              <p>
+                Select one surface-1 manifest and all its dated JSON grids
+                together. Files stay in your browser. Import checks dimensions,
+                dates, file hashes, units, interval bounds and totals.
+                Scientific validity requires independent review.
+              </p>
+              <input type="file" id="import-surface" multiple accept=".json" />
+              <p id="import-status" role="status"></p>
+              <a
+                href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/replay.md"
+                >Format, limitations &amp; tests ↗</a
+              >
+              <h3>What can we learn?</h3>
+              <p>
+                Compare when and where reported burden changed. Changing
+                coverage and revisions can shift apparent peaks. Published
+                aggregates do not identify infection times, transmission routes
+                or intervention effects. No reviewed DRC reconstruction or
+                forecast surface is available. The legacy national projection
+                has no spatial grid or recorded backtest origins.
+              </p>
+            </div>
+          </section>
+          <section id="epidemiology">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">Historical reference reports</p>
+                <h2>Ebola: observations in social context</h2>
+              </div>
+              <span class="badge observed">Observed reports</span>
+            </div>
+            <p class="section-description">
+              Historical reports are linked to current regional context without
+              allocating outbreak totals to individual provinces or inventing
+              historical denominators.
+            </p>
+            <div class="overview-grid">
+              <article class="card detail">
+                <h3>Implemented</h3>
+                <p>
+                  Source-specific totals and descriptive death/case proportions,
+                  two cumulative cutoffs for Équateur 2020, and contextual links
+                  to Virtual DRC.
+                </p>
+              </article>
+              <article class="card detail">
+                <h3>Research questions</h3>
+                <p>
+                  How does social and health-system context affect the
+                  interpretation of observed burden? Which observations can
+                  identify and evaluate a future transmission model?
+                </p>
+              </article>
+              <article class="card detail">
+                <h3>Evaluation status</h3>
+                <p>
+                  No calibrated Ebola model or validated forecasts. Historical
+                  denominators, ascertainment, mobility and intervention
+                  coverage need further evidence.
+                </p>
+              </article>
+            </div>
+            <section id="ebola-study">
+              <h2>Ebola case study · historical evidence</h2>
+              <div class="card detail">
+                <p>
+                  Three historical outbreaks, with source-specific observations
+                  from WHO, CDC and UKHSA. Reported data remain separate from
+                  the synthetic laboratory.
+                </p>
+                <label
+                  >Historical outbreak<select id="ebola-outbreak">
+                    <option value="COD-east-2018-2020">
+                      Eastern DRC · 2018–2020
+                    </option>
+                    <option value="COD-equateur-2020">Équateur · 2020</option>
+                    <option value="COD-northkivu-2021">
+                      North Kivu · February–May 2021
+                    </option>
+                  </select></label
+                >
+                <div id="ebola-table" class="table-scroll"></div>
+                <p class="note">
+                  The 2018–2020 UKHSA totals differ from WHO and CDC.
+                  Differences are retained unresolved. Publisher agreement is
+                  not validation by independent case ascertainment. Death/case
+                  ratios are descriptive, unadjusted proportions.
+                </p>
+                <p class="note">
+                  Outbreak declaration dates are distinct from onset dates and
+                  report dates. The WHO 2018–2020 page gives a 3 July 2020 data
+                  cutoff; its publication date is not verified. CDC notes
+                  cross-border cases also recorded in Uganda.
+                </p>
+                <p>
+                  <a href="./ebola.sqlite" download>Ebola evidence (SQLite)</a>
+                  · <a href="./ebola.json" download>Source records (JSON)</a>
+                </p>
+              </div>
+            </section>
+            <div class="card detail">
+              <h3>Regional context and reporting chronology</h3>
+              <div id="study-context"></div>
+              <div id="study-reports" class="table-scroll"></div>
+              <p class="note">
+                Cumulative differences are not onset incidence. Report dates,
+                cutoffs and observation intervals differ. Unknown revision
+                relationships remain unresolved.
+              </p>
+              <a href="./study.json" download
+                >Linked evidence and constraints ↓</a
+              >
+            </div>
+          </section>
+          <section id="methods">
+            <div class="section-title">
+              <div>
+                <p class="eyebrow">04 · Data &amp; Methods</p>
+                <h2>Traceable inputs. Explicit limitations.</h2>
+              </div>
+            </div>
+            <div class="kind-key">
+              <span>Observed · source records</span
+              ><span>Estimated · population &amp; survey</span
+              ><span>Synthetic · hypothetical inputs</span
+              ><span>Model output · computed trajectories</span>
+            </div>
+            <section id="quality">
+              <h3>Quality and provenance</h3>
+              <div class="card detail">
+                <div id="qa"></div>
+                <div id="phase3-qa"></div>
+                <p>
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-validation.md"
+                    >Phase 3 validation record</a
+                  >
+                  ·
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase3-methods.md"
+                    >Synthetic population methods and assumptions</a
+                  >
+                </p>
+                <p>
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/phase2.md"
+                    >Methods, assumptions and unresolved issues</a
+                  >
+                </p>
+                <details>
+                  <summary>Source records and licences</summary>
+                  <div id="sources"></div>
+                </details>
+              </div>
+            </section>
+            <details>
+              <summary>National annual context · World Bank 2000–2025</summary>
+              <div class="card detail">
+                <p>
+                  One retrieved release, not a revision history. No Health Zone
+                  trends are inferred.
+                </p>
+                <label>Indicator<select id="context-indicator"></select></label>
+                <div id="context-series" class="table-scroll"></div>
+                <a href="./dynamic.json" download>National context data ↓</a>
+              </div>
+            </details>
+            <div class="overview-grid">
+              <article class="card detail">
+                <h3>Methods and validation</h3>
+                <p>
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/integrated-platform.md"
+                    >Implementation and API</a
+                  >
+                </p>
+                <p>
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/data-catalog.md"
+                    >Data catalogue</a
+                  >
+                </p>
+                <p>
+                  <a
+                    href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/integrated-validation.md"
+                    >Validation and remaining gaps</a
+                  >
+                </p>
+              </article>
+              <article class="card detail">
+                <h3>Technical Archive</h3>
+                <p>
+                  Preserved household, IPF and two-state experiments from
+                  earlier phases. Engineering history, not validated DRC
+                  society.
+                </p>
+                <a href="./technical-archive.html">Open the archive →</a>
+              </article>
+              <article class="card detail">
+                <h3>Update and reuse</h3>
+                <p>
+                  Versioned inputs and reviewed changes. Data refresh and
+                  scientific changes follow separate procedures.
+                </p>
+                <a
+                  href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/update-operations.md"
+                  >Update runbook →</a
+                >
+                <p id="platform-version" class="note"></p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="https://github.com/mosuzuki/drc-digital-twin"
+          >Code, sources and change history</a
+        >
+        · Public-data research platform · No validated DRC forecasts
+      </div>
+    </footer>
+  </body>
+</html>

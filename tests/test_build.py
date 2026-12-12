@@ -46,10 +46,10 @@ class PublicDataTests(unittest.TestCase):
 
     def test_public_build_is_reproducible(self):
         output = build()
-        expected = {"index.html", "style.css", "app.js", "adm1.geojson", "manifest.json", "research.json", "drc.sqlite", "lab.js", "laboratory.json", "laboratory.sqlite", "synthetic-samples.json.gz", "ebola.json", "ebola.sqlite", "dynamic.js", "dynamic-engine.js", "dynamic.json", "dynamic.sqlite", "historical.sqlite", "technical-archive.html", "virtual-drc.json", "study.json", "experiment.json", "platform.js"}
+        expected = {"index.html", "style.css", "app.js", "adm1.geojson", "manifest.json", "research.json", "drc.sqlite", "lab.js", "laboratory.json", "laboratory.sqlite", "synthetic-samples.json.gz", "ebola.json", "ebola.sqlite", "dynamic.js", "dynamic-engine.js", "dynamic.json", "dynamic.sqlite", "historical.sqlite", "technical-archive.html", "virtual-drc.json", "study.json", "experiment.json", "platform.js", "replay", "replay.js", "replay.css", "surface.js", "starsim.js"}
         self.assertEqual({p.name for p in output.iterdir()}, expected)
-        snapshot = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in output.iterdir()}
-        self.assertEqual(snapshot, {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in build().iterdir()})
+        snapshot = {str(p.relative_to(output)): hashlib.sha256(p.read_bytes()).hexdigest() for p in output.rglob("*") if p.is_file()}
+        self.assertEqual(snapshot, {str(p.relative_to(output)): hashlib.sha256(p.read_bytes()).hexdigest() for p in build().rglob("*") if p.is_file()})
         self.assertNotIn("legacy_qa", json.loads((output / "manifest.json").read_text()))
 
 

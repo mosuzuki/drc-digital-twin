@@ -167,6 +167,8 @@ def build(legacy=None):
     export_dynamic(out)
     from export_integrated import export as export_integrated
     export_integrated(out)
+    from export_replay import export as export_replay
+    export_replay(out)
     return out
 
 

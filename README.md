@@ -1,6 +1,8 @@
 # DRC Digital Twin
 
-公開データに基づくDRCの疫学研究基盤です。v0.5では、地域・年齢性別人口をPythonから読み、社会・保健医療・地理・品質情報と一緒に利用できます。Starsimによる仮想地域の接続試験と、過去エボラ資料の地域context参照を実装しています。実DRCの伝播予測・介入評価は未実装です。
+公開データに基づくDRCの疫学研究基盤です。[Outbreak Replay](https://mosuzuki.github.io/drc-digital-twin/) で東部DRCの2018–20年流行（収録は2020年1月まで）と2026年の報告値を再生できます。[入力形式・収録範囲・制約](docs/replay.md)を参照してください。架空の島のデモは実際の感染の推定・予測ではありません。
+
+Virtual DRC SDK v0.5では、地域・年齢性別人口をPythonから読み、社会・保健医療・地理・品質情報と一緒に利用できます。Starsimによる仮想地域の接続試験と、過去エボラ資料の地域context参照を実装しています。実DRCの伝播予測・介入評価は未実装です。
 
 - [Virtual DRC](https://mosuzuki.github.io/drc-digital-twin/)
 - [既存リポジトリの監査](docs/legacy-audit.md) · [データカタログ](docs/data-catalog.md) · [機械可読カタログ](data/catalog.json)
