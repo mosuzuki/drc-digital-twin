@@ -179,17 +179,7 @@
     let [w, s, e, n] = g.box;
     return p.x(w) < p.w && p.x(e) > 0 && p.y(n) < p.h && p.y(s) > 0;
   }
-  const ramp = (v, max, colors) => {
-    let t = Math.min(1, Math.max(0, v / max)) * (colors.length - 1),
-      i = Math.min(colors.length - 2, Math.floor(t));
-    return (
-      "rgb(" +
-      colors[i]
-        .map((n, j) => Math.round(n + (colors[i + 1][j] - n) * (t - i)))
-        .join(",") +
-      ")"
-    );
-  };
+  const ramp = Surface.ramp;
   const fiery = [
     [255, 235, 180],
     [255, 170, 74],
@@ -287,6 +277,7 @@
     c.stroke();
   }
   function map(alpha = 1) {
+    if (!scene.clientWidth) return;
     if (!frames || !view || !scene.clientWidth) return;
     const { ctx: c, w, h } = initCanvas(scene),
       p = projection();
@@ -508,6 +499,7 @@
     return total(f).value;
   }
   function chart() {
+    if (!$("curve").clientWidth) return;
     if (!frames || !curve.clientWidth) return;
     const { ctx: c, w, h } = initCanvas(curve),
       L = 51,
@@ -796,7 +788,7 @@
             fmt(Math.round(counts[1])),
         ),
       );
-      const link = make("a", "Age, sex, sources & quality ↓");
+      const link = make("a", "Open regional atlas →");
       link.href = "#virtual-drc";
       link.onclick = () =>
         window.dispatchEvent(new CustomEvent("atlas-focus", { detail: p }));
@@ -1109,10 +1101,7 @@
     if (at === frames.length - 1) await seek(0);
     timer = setTimeout(advance, 350);
   };
-  $("reset").onclick = () => haltAndSeek(0);
-  $("prev").onclick = () => haltAndSeek(at - 1);
-  $("next").onclick = () => haltAndSeek(at + 1);
-  $("time").oninput = (e) => haltAndSeek(+e.target.value);
+  Surface.transport($,()=>at,haltAndSeek);
   $("jump").onchange = (e) => {
     const d = e.target.value;
     const i = frames.findIndex((f) => f.reference_date >= d);
@@ -1141,6 +1130,7 @@
   $("outbreak").onchange = () => choose().catch(fail);
   for (const a of document.querySelectorAll("[data-open]"))
     a.onclick = () => {
+      if(!index){$("outbreak").value=a.dataset.open;return;}
       $("outbreak").value = a.dataset.open;
       choose().catch(fail);
     };
@@ -1491,23 +1481,14 @@
     }
   };
   new ResizeObserver(() => {
-    if (!pending && frames) {
+    if (currentScreen==="replay" && !pending && frames) {
       map();
       chart();
     }
   }).observe(scene);
-  window.addEventListener("atlas-loaded", async (e) => {
-    try {
-      data = e.detail.data;
-      profiles = e.detail.integrated.profiles;
-      for (const group of ["zones", "areas", "provinces"])
-        for (const r of data[group]) byId.set(r.id, r);
-      index = await get("catalog.json");
-      if (index.snapshot_id !== e.detail.integrated.contract.snapshot_id)
-        throw Error("Data versions differ. Reload after release update.");
-      const id = new URLSearchParams(location.search).get("outbreak");
-      if (["0", "1", "2"].includes(id)) $("outbreak").value = id;
-      const recent = index.datasets[1].coverage,
+  const catalogData=()=>datasetFor("./replay/catalog.json");
+  onFirstScreen("library").then(catalogData).then(catalog=>{
+      const recent = catalog.datasets[1].coverage,
         last = recent.last;
       set(
         "recent-coverage",
@@ -1524,6 +1505,22 @@
           recent.mapped +
           " dates. No live feed.",
       );
+  }).catch(e=>set("recent-coverage",e.message));
+  window.addEventListener("screen",()=>{
+    if(currentScreen!=="replay"){stop();cancelAnimationFrame(fadeId);}
+  });
+  window.addEventListener("atlas-loaded", async (e) => {
+    try {
+      data = e.detail.data;
+      profiles = e.detail.integrated.profiles;
+      for (const group of ["zones", "areas", "provinces"])
+        for (const r of data[group]) byId.set(r.id, r);
+      await onFirstScreen("replay");
+      index = await catalogData();
+      if (index.snapshot_id !== e.detail.integrated.contract.snapshot_id)
+        throw Error("Data versions differ. Reload after release update.");
+      const id = new URLSearchParams(location.search).get("outbreak");
+      if (["0", "1", "2"].includes(id)) $("outbreak").value = id;
       await choose(location.search.length > 0);
     } catch (e) {
       fail(e);

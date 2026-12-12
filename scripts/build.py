@@ -169,6 +169,14 @@ def build(legacy=None):
     export_integrated(out)
     from export_replay import export as export_replay
     export_replay(out)
+    import base64, zlib
+    lab = ROOT / "data/assimilation"
+    target = out / "assimilation"
+    target.mkdir()
+    shutil.copyfile(lab / "scores.json", target / "scores.json")
+    for case in json.loads((lab / "scores.json").read_text())["cases"]:
+        packed = (lab / (case + ".b64")).read_bytes()
+        (target / (case + ".json")).write_bytes(zlib.decompress(base64.b64decode(packed, validate=True)))
     return out
 
 

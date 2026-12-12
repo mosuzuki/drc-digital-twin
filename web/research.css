@@ -1,0 +1,374 @@
+.top nav a:first-child:not([aria-current]) {
+  color: #d5e3ec;
+}
+.top nav a[aria-current] {
+  color: #68e5cf;
+  box-shadow: 0 2px #68e5cf;
+}
+.top nav a {
+  padding: 4px 0;
+}
+#evidence {
+  padding-top: 18px;
+}
+#topics,
+.da-head,
+.da-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+#topics {
+  border-bottom: 1px solid #ccd9df;
+  margin: 16px 0;
+}
+#topics a {
+  font-size: 14px;
+  text-decoration: none;
+  padding: 8px;
+}
+#topics a[aria-current] {
+  border-bottom: 3px solid #087c70;
+  font-weight: 700;
+}
+#atlas-note {
+  margin-bottom: 18px;
+}
+#research {
+  margin: auto;
+  max-width: 1660px;
+  padding: 15px clamp(14px, 3vw, 50px);
+  font:
+    13px/1.45 Inter,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  --line: #d8e1e7;
+}
+#research h1 {
+  line-height: 1.2;
+  font-family: inherit;
+  font-size: 27px;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+#research h1 span {
+  color: #08786d;
+}
+#research label {
+  font-size: 12px;
+  color: #465e71;
+  font-weight: 600;
+  display: grid;
+  gap: 3px;
+}
+#research button,
+#research select {
+  font: inherit;
+  padding: 7px 10px;
+  border: 1px solid #bbcdd7;
+  border-radius: 5px;
+  background: white;
+  color: #183a51;
+  cursor: pointer;
+  width: auto;
+  min-width: 0;
+}
+#research button:hover {
+  background: #e9f5f5;
+}
+#research #da-play {
+  background: #08695e;
+  color: white;
+  min-width: 84px;
+}
+.da-head {
+  margin-bottom: 14px;
+  align-items: end;
+}
+.da-head > div {
+  margin-right: auto;
+}
+#research p,
+#research aside {
+  color: #4b6477;
+}
+.da-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 292px;
+  gap: 12px;
+}
+.da-board,
+.da-layout aside,
+.da-track,
+#research details {
+  background: white;
+  padding: 12px 16px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+.da-board {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.da-row {
+  justify-content: space-between;
+  gap: 4px 14px;
+}
+.da-scale i {
+  display: inline-block;
+  background: linear-gradient(
+    to right,
+    #262e6c,
+    #377aae,
+    #f1f7f4,
+    #f2a640,
+    #a52632
+  );
+  width: 104px;
+  height: 9px;
+}
+#da-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  flex: 1;
+}
+#da-fields > div {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: clamp(99px, 14vh, 170px);
+  padding-top: 20px;
+}
+#da-fields b {
+  position: absolute;
+  top: 0;
+  font-size: 12px;
+}
+#da-fields canvas {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 20px 0 0;
+  height: calc(100% - 20px);
+  image-rendering: pixelated;
+  cursor: crosshair;
+}
+#da-fields > div:before,
+#da-fields > div:after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  z-index: 1;
+}
+#da-fields > div:before {
+  top: 20px;
+  bottom: 0;
+  left: var(--x);
+  border-left: 2px solid #132233;
+  box-shadow: 1px 0 white;
+}
+#da-fields > div:after {
+  left: 0;
+  right: 0;
+  top: calc(20px + var(--y));
+  border-top: 1px dashed #21354899;
+}
+#da-fields > div:last-child b:after {
+  content: "";
+  display: inline-block;
+  width: 55px;
+  height: 8px;
+  margin-left: 10px;
+  background: linear-gradient(to right, #f8f7fc, #48145e);
+}
+.da-key,
+#da-series {
+  font-size: 12px;
+  color: #4b6477;
+}
+#research aside {
+  font-size: 12px;
+}
+#research aside b {
+  color: #102e45;
+  font-size: 14px;
+}
+#da-values {
+  margin: 9px auto 14px;
+}
+#da-values div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  border-bottom: 1px solid #e1e9ec;
+}
+#da-gain {
+  font-size: 24px;
+  font-weight: 600;
+  color: #00786c;
+}
+#da-note {
+  margin: 6px 0 10px;
+}
+.da-track,
+#research details,
+#validation {
+  margin-top: 10px;
+}
+#da-time {
+  flex: 1;
+  min-width: 90px;
+  accent-color: #00786c;
+  cursor: pointer;
+}
+#da-count {
+  min-width: 128px;
+  text-align: right;
+}
+#da-series {
+  margin: 7px 0 1px;
+  justify-content: flex-start;
+}
+#da-chart {
+  display: block;
+  width: 100%;
+  height: clamp(90px, 13vh, 180px);
+  cursor: crosshair;
+}
+#research summary,
+#validation summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+#research details p {
+  margin: 8px 0;
+}
+#research table {
+  white-space: nowrap;
+  font: inherit;
+  text-align: right;
+}
+#research td,
+#research th {
+  padding: 6px 8px;
+}
+#research tr.active {
+  background: #d9f4ee;
+}
+#research tbody th {
+  background: transparent;
+  text-align: left;
+}
+@media (max-width: 950px) {
+  .da-layout {
+    grid-template-columns: 1fr;
+  }
+  .da-track {
+    grid-row: 2;
+  }
+  #da-fields > div {
+    min-height: 115px;
+  }
+  #da-values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 16px;
+  }
+  .da-head > div {
+    width: 100%;
+  }
+}
+@media (max-width: 650px) {
+  #research h1 {
+    font-size: 22px;
+  }
+  #research label {
+    max-width: 100%;
+  }
+  .da-head {
+    gap: 6px;
+  }
+  #da-fields {
+    gap: 6px;
+  }
+  #da-fields b {
+    font-size: 10px;
+  }
+  #da-fields > div {
+    min-height: 95px;
+  }
+  #da-fields > div:last-child b:after {
+    display: none;
+  }
+  .da-board,
+  .da-track {
+    padding: 8px;
+  }
+  #da-values {
+    display: block;
+  }
+  #da-time {
+    order: 6;
+    flex-basis: 100%;
+  }
+  .da-key {
+    font-size: 10px;
+  }
+  #research .transport {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+}
+#da-slice {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  line-height: 16px;
+  font-size: 11px;
+  margin: 5px auto;
+}
+#da-ring {
+  width: 100%;
+  height: 64px;
+  image-rendering: pixelated;
+  cursor: crosshair;
+}
+@media (min-width: 951px) and (max-height: 850px) {
+  #da-values div {
+    padding: 1px 0;
+  }
+  #da-values {
+    margin: 4px 0;
+  }
+  #da-slice {
+    line-height: 12px;
+  }
+  #da-ring {
+    height: 48px;
+  }
+  .da-layout aside {
+    padding: 8px 12px;
+  }
+  .da-board {
+    gap: 2px;
+  }
+  #da-fields > div {
+    min-height: 88px;
+  }
+  .da-head {
+    margin-bottom: 8px;
+  }
+  .da-track {
+    padding: 7px 12px;
+  }
+  #research {
+    padding-top: 9px;
+  }
+}

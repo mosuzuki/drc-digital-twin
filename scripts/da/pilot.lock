@@ -1,0 +1,22 @@
+einops==0.8.2
+filelock==4.2.4
+fsspec==2026.9.0
+h5py==3.16.0
+jax==0.12.1
+jaxlib==0.12.1
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+ml_dtypes==0.7.0
+mpmath==1.3.0
+networkx==3.7
+numpy==2.3.5
+opt_einsum==3.4.0
+POT==0.9.7.post1
+scipy==1.18.1
+sda @ git+https://github.com/francois-rozet/sda.git@c10dacb7025295fd6d9f8f65b28f9a9e02d71315
+setuptools==78.1.0
+sympy==1.14.0
+torch==2.9.1+cpu
+tqdm==4.70.1
+typing_extensions==4.16.0
+zuko==0.1.4

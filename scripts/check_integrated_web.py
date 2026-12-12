@@ -65,6 +65,11 @@ def main():
 
                 for path in [
                     "index.html",
+                    "screens.js",
+                    "research.css",
+                    "assimilation.js",
+                    "assimilation/scores.json",
+                    "assimilation/standard.json",
                     "replay/catalog.json",
                     "replay.js",
                     "surface.js",
@@ -77,9 +82,14 @@ def main():
                         and hashlib.sha256(response.body()).digest()
                         == hashlib.sha256((ROOT / "_site" / path).read_bytes()).digest()
                     ), path
-            page.locator("#atlas").wait_for(state="visible", timeout=120000)
+
+            def visit(name):
+                page.locator(f'.top nav a[href="#{name}"]').click()
+                page.locator("#" + name).wait_for(state="visible")
+
+            assert page.locator("#evidence").is_hidden()
             page.locator("#studio").wait_for(state="visible", timeout=120000)
-            assert page.locator("nav a").count() == 6
+            assert page.locator(".top nav a").count() == 5
             assert page.locator("#lab-tail,#experiment-summary").count() == 0
             assert page.locator("#time").get_attribute("max") == "76"
             assert "133" in page.inner_text("#numbers")
@@ -113,7 +123,95 @@ def main():
             assert "WorldPop" in page.inner_text("#profile")
             page.click("#profile a")
             assert page.inner_text("#area-name") == "Beni"
-            page.evaluate("scrollTo(0,0)")
+            page.locator("#map").wait_for()
+            page.click('#topics a[href="#population"]')
+            page.locator("#pyramid .age-row").first.wait_for()
+            assert "Beni" in page.inner_text("#population-title")
+            for topic, measure in [
+                ("society", "rwi"),
+                ("health", "facilities"),
+                ("settlements", "settlements"),
+            ]:
+                page.click(f'#topics a[href="#{topic}"]')
+                page.wait_for_function(
+                    "m=>document.querySelector('#metric').value===m", arg=measure
+                )
+                assert page.inner_text("#area-name") == "Beni"
+            visit("research")
+            page.locator("#da-content").wait_for()
+            assert (
+                page.locator("#evidence").is_hidden()
+                and page.locator("#replay").is_hidden()
+            )
+            assert page.locator("#da-fields canvas").count() == 6
+            assert page.locator("#da-results tbody tr").count() == 4
+            page.screenshot(path=args.screenshots + "-assimilation.png")
+            if args.media:
+                args.media.mkdir(exist_ok=True, parents=True)
+                # Render only the isolated physics lab. One frame per native update.
+                with subprocess.Popen(
+                    [
+                        "ffmpeg",
+                        "-v",
+                        "error",
+                        "-y",
+                        "-f",
+                        "image2pipe",
+                        "-framerate",
+                        "6",
+                        "-i",
+                        "-",
+                        "-vcodec",
+                        "libx264",
+                        "-preset",
+                        "veryfast",
+                        "-pix_fmt",
+                        "yuv420p",
+                        "-movflags",
+                        "+faststart",
+                        str(args.media / "assimilation.mp4"),
+                    ],
+                    stdin=subprocess.PIPE,
+                ) as movie:
+                    for i in range(60):
+                        page.locator("#da-time").evaluate(
+                            "(e,i)=>{e.value=i;e.dispatchEvent(new Event('input'))}", i
+                        )
+                        movie.stdin.write(page.screenshot())
+                    movie.stdin.close()
+                    assert movie.wait() == 0
+            page.click("#da-reset")
+            frame = page.locator("#da-ring").evaluate("c=>c.toDataURL()")
+            page.click("#da-play")
+            page.wait_for_function(
+                "document.querySelector('#da-time').valueAsNumber>=2"
+            )
+            page.click("#da-play")
+            assert frame != page.locator("#da-ring").evaluate("c=>c.toDataURL()")
+            page.click("#da-next")
+            page.click("#da-prev")
+            page.click("#da-chart", position={"x": 230, "y": 45})
+            assert int(page.input_value("#da-time")) > 5
+            page.locator("#da-fields canvas").first.click(position={"x": 80, "y": 25})
+            page.select_option("#da-site", "9")
+            assert "Held out" in page.inner_text("#da-values")
+            for method in ["pf", "enks", "sda", "enkf"]:
+                page.select_option("#da-method", method)
+                assert page.input_value("#da-alt") != method
+            page.select_option("#da-alt", "enks")
+            for case in ["sparse", "noisy", "overconfident", "standard"]:
+                page.select_option("#da-case", case)
+                page.wait_for_function(
+                    "c=>document.querySelector('#da-download').href.endsWith('/'+c+'.json')",
+                    arg=case,
+                )
+            assert "0.57" in page.inner_text("#da-results")
+            page.set_viewport_size({"width": 390, "height": 844})
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            page.set_viewport_size({"width": 1440, "height": 1000})
+            visit("replay")
+            assert page.input_value("#region") == "NK_OcgHFG6Hgf"
+            assert page.input_value("#time") == "40"
             page.click("#country")
             page.click("#plus")
             page.click("#minus")
@@ -184,6 +282,7 @@ def main():
             assert "0" in page.inner_text("#numbers")
             root = ROOT / "_site/replay"
             manifest = root / "island.manifest.json"
+            page.click("#validation summary")
             page.set_input_files("#import-surface", manifest)
             page.get_by_text("Import rejected", exact=False).wait_for()
             page.set_input_files(
@@ -211,7 +310,7 @@ def main():
             }""") == 5
             if args.media:
                 args.media.mkdir(exist_ok=True, parents=True)
-                for name in ("east", "current", "surface", "forecast"):
+                for name in ("assimilation", "east", "current", "surface", "forecast"):
                     shutil.copyfile(
                         args.screenshots + "-" + name + ".png",
                         args.media / (name + ".png"),
@@ -260,6 +359,7 @@ def main():
             page.wait_for_function(
                 "document.querySelector('#jump').value==='2019-05-12'"
             )
+            visit("virtual-drc")
             page.select_option("#filter", "")
 
             page.select_option("#level", "zones")
@@ -279,6 +379,8 @@ def main():
             page.select_option("#level", "provinces")
             page.locator("#virtual-drc").scroll_into_view_if_needed()
             page.screenshot(path=args.screenshots + "-atlas.png")
+            visit("library")
+            page.locator("#study-context button").wait_for()
             page.select_option("#ebola-outbreak", "COD-equateur-2020")
             assert page.locator("#study-reports tbody tr").count() == 3
             assert "unverified" in page.locator("#study-context").inner_text()
@@ -291,6 +393,14 @@ def main():
             page.evaluate("scrollTo(0,0)")
             page.screenshot(path=args.screenshots + "-mobile.png")
             page.set_viewport_size({"width": 1440, "height": 1000})
+            visit("methods")
+            page.get_by_text("National annual context", exact=False).first.click()
+            page.locator("#context-series tbody tr").first.wait_for()
+            page.goto(url + "?lab=direct#research", wait_until="networkidle")
+            page.locator("#da-content").wait_for()
+            assert page.evaluate(
+                "!performance.getEntriesByType('resource').some(r=>r.name.endsWith('/research.json'))"
+            )
             page.goto(
                 url + "technical-archive.html", wait_until="networkidle", timeout=120000
             )
@@ -314,6 +424,8 @@ def main():
                         "url": url,
                         "replay": perf,
                         "integrated_atlas": "pass",
+                        "assimilation": "pass",
+                        "screen_routes": "pass",
                         "evidence_context": "pass",
                         "external_engine_results": "pass",
                         "technical_archive": "pass",

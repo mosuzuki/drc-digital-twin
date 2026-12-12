@@ -6,11 +6,14 @@
     <title>Outbreak Replay · DRC Digital Twin</title>
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./replay.css" />
+    <link rel="stylesheet" href="./research.css" />
+    <script defer src="./screens.js"></script>
+    <script defer src="./assimilation.js"></script>
     <script defer src="./surface.js"></script>
     <script defer src="./replay.js"></script>
-    <script defer src="./app.js?v=replay1"></script>
+    <script defer src="./app.js?v=da1"></script>
     <script defer src="./lab.js"></script>
-    <script defer src="./platform.js?v=replay1"></script>
+    <script defer src="./platform.js?v=da1"></script>
   </head>
   <body>
     <header class="top">
@@ -30,12 +33,11 @@
           >DRC Digital Twin</a
         >
         <nav aria-label="Primary">
-          <a href="#replay">Outbreak Replay</a
-          ><a href="#virtual-drc">Virtual DRC</a
-          ><a href="#library">Outbreak Library</a
-          ><a href="#validation">Research &amp; Validation</a
-          ><a href="#methods">Data &amp; Methods</a
-          ><a href="./technical-archive.html">Technical Archive ↗</a>
+          <a href="#replay">Outbreak Replay</a>
+          <a href="#research">Research Laboratory</a>
+          <a href="#virtual-drc">Virtual DRC</a>
+          <a href="#library">Outbreak Library</a>
+          <a href="#methods">Data &amp; Methods</a>
         </nav>
       </div>
     </header>
@@ -182,11 +184,178 @@
             <a id="citation" target="_blank" rel="noopener"></a
             ><a id="map-source" target="_blank" rel="noopener">Zone table ↗</a
             ><span id="period"></span
-            ><a href="#library">Coverage &amp; limits ↓</a>
+            ><a href="#library">Coverage &amp; limits →</a>
           </div>
         </div>
+        <details id="validation">
+          <summary>Import surface files &amp; review scientific limits</summary>
+          <div class="card detail">
+            <h3>Surface viewer · local files</h3>
+            <p>
+              Select one surface-1 manifest and all its dated JSON grids
+              together. Files stay in your browser. Import checks dimensions,
+              dates, file hashes, units, interval bounds and totals. Scientific
+              validity requires independent review.
+            </p>
+            <input type="file" id="import-surface" multiple accept=".json" />
+            <p id="import-status" role="status"></p>
+            <a
+              href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/replay.md"
+              >Format, limitations &amp; tests ↗</a
+            >
+            <h3>What can we learn?</h3>
+            <p>
+              Compare when and where reported burden changed. Changing coverage
+              and revisions can shift apparent peaks. Published aggregates do
+              not identify infection times, transmission routes or intervention
+              effects. No reviewed DRC reconstruction or forecast surface is
+              available. The legacy national projection has no spatial grid or
+              recorded backtest origins.
+            </p>
+          </div>
+        </details>
       </section>
-      <div class="wrap">
+      <section id="research" aria-label="Research Laboratory" hidden>
+        <div class="da-head">
+          <div>
+            <h1>Data assimilation <span>Laboratory</span></h1>
+            <p>
+              Lorenz–96 · 40 sites on a periodic ring · Synthetic physics only
+            </p>
+          </div>
+          <label
+            >Observation network<select id="da-case">
+              <option value="standard">20 sites · σ 1.5</option>
+              <option value="sparse">10 sites · σ 1.5</option>
+              <option value="noisy">20 sites · σ 3</option>
+              <option value="overconfident">20 sites · σ 3, assumed 1.5</option>
+            </select></label
+          >
+          <label>Estimator<select id="da-method"></select></label
+          ><label>Compare with<select id="da-alt"></select></label>
+        </div>
+        <p id="da-status" role="status">Loading synthetic trajectories…</p>
+        <div id="da-content" hidden>
+          <div class="da-layout">
+            <div class="da-board">
+              <div class="da-row">
+                <b>State across the ring</b><span>Site ↓ &nbsp; Time →</span
+                ><span class="da-scale">−10 <i></i> +10</span>
+              </div>
+              <div id="da-fields"></div>
+              <div class="da-row da-key">
+                <span
+                  >Click a cell to inspect its site and time · Gray =
+                  missing</span
+                ><span>Signed error ±4 &nbsp; · &nbsp; Width 0–10</span>
+              </div>
+            </div>
+            <aside>
+              <div class="da-row">
+                <b id="da-step"></b
+                ><select aria-label="Selected site" id="da-site"></select>
+              </div>
+              <div class="da-values" id="da-values"></div>
+              <div class="da-row">
+                <b>All-site RMSE</b><small>This step</small>
+              </div>
+              <div id="da-gain"></div>
+              <div id="da-slice">
+                <div>Truth<br />Before<br />After<br />Compare</div>
+                <canvas
+                  width="40"
+                  height="4"
+                  id="da-ring"
+                  aria-label="Current state along sites 0 to 39. Click to select site."
+                ></canvas>
+              </div>
+              <p id="da-note"></p>
+              <a href="#virtual-drc">Virtual DRC atlas ↗</a> · Separate
+              geography
+            </aside>
+          </div>
+          <div class="da-track">
+            <div class="transport">
+              <button id="da-reset" aria-label="Start">↺</button
+              ><button id="da-prev" aria-label="Previous step">❮</button>
+              <button id="da-play">▶ Play</button
+              ><button id="da-next" aria-label="Next step">❯</button>
+              <select id="da-speed" aria-label="Steps per second">
+                <option value="1">1 step/s</option>
+                <option selected value="4">4 steps/s</option>
+                <option value="10">10 steps/s</option>
+              </select>
+              <input
+                id="da-time"
+                type="range"
+                aria-label="Model step"
+                min="0"
+                max="119"
+                step="1"
+              />
+              <span id="da-count"></span>
+            </div>
+            <div class="da-row" id="da-series">
+              <b id="da-local"></b><span style="color: #1a3651">━ Truth</span
+              ><span style="color: #a24916" id="da-dots"></span
+              ><span style="color: #677c91">┄ Before</span
+              ><span style="color: #00776a">━ After · central 90%</span
+              ><span style="color: #8046ab" id="da-second"></span>
+            </div>
+            <canvas
+              id="da-chart"
+              aria-label="State and observations by time, click to seek"
+            ></canvas>
+          </div>
+          <details id="da-eval" open>
+            <summary>
+              Validation · mean of three independent test runs per condition
+            </summary>
+            <div class="table-scroll" id="da-results"></div>
+            <p>
+              Lower error and CRPS are better. Read coverage against 90%
+              together with interval width. Blind RMSE uses true states at odd
+              sites. Held-out RMSE uses their noisy readings. Cost includes
+              different workloads. RSS is the process peak so far.
+            </p>
+          </details>
+        </div>
+        <details>
+          <summary>
+            How to read this experiment · assumptions, sources and
+            reproducibility
+          </summary>
+          <p>
+            Each column is a snapshot of a one-dimensional synthetic system.
+            Follow the cursor across all six fields. Compare the background
+            before observing with the estimate after observing. Error is
+            estimate minus truth. Colors saturate at the legend limits. The line
+            plot shows the entire evaluation window for inspection. Future
+            values are withheld from filters.
+          </p>
+          <p>
+            Replay uses test seed 701, steps 401–520, Δt 0.05. Fixed gaps
+            represent missing sensors. Odd sites are always reserved for
+            testing. The shaded band spans the empirical 5th and 95th
+            percentiles of the selected method. Values are dimensionless and
+            rounded for playback. No real-world data enter this experiment.
+          </p>
+          <p>
+            <a
+              href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/assimilation.md"
+              >Research review and protocol ↗</a
+            >
+            ·
+            <a
+              href="https://github.com/mosuzuki/drc-digital-twin/tree/main/scripts/da"
+              >Code ↗</a
+            >
+            · <a href="./assimilation/scores.json">Per-run scores ↓</a> ·
+            <a id="da-download" download>Display data ×100 ↓</a>
+          </p>
+        </details>
+      </section>
+      <div class="wrap" id="evidence" hidden>
         <p id="status" role="status">Loading integrated regional atlas…</p>
         <div id="atlas" hidden>
           <section id="virtual-drc">
@@ -197,11 +366,14 @@
               </div>
               <a href="./drc.sqlite" download>Research database ↓</a>
             </div>
-            <p class="section-description">
-              Select a region on the map or in the list. Population, age
-              structure, social indicators and limitations stay connected.
-              Values retain their own years and spatial supports.
-            </p>
+            <div id="topics">
+              <a href="#virtual-drc">Geography</a
+              ><a href="#population">Population</a
+              ><a href="#society">Society &amp; Economy</a
+              ><a href="#health">Health Infrastructure</a
+              ><a href="#settlements">Settlements</a>
+            </div>
+            <p id="atlas-note"></p>
             <section id="geography">
               <h3>Regional atlas</h3>
               <div class="layout">
@@ -283,7 +455,7 @@
                 </div>
               </div>
             </section>
-            <div class="card detail">
+            <div class="card detail" id="python-example">
               <h3>Use this region in Python</h3>
               <pre id="python-region"></pre>
               <p>
@@ -298,67 +470,62 @@
                 >
               </p>
             </div>
-            <details>
-              <summary>
-                Population products and national household context
-              </summary>
-              <section id="population-models">
-                <h2>Comparing population products</h2>
-                <div class="card detail">
-                  <p>
-                    GRID3 v4.4 · approximately 100 m · reference years
-                    2022–2024, versus WorldPop R2025A · approximately 1 km ·
-                    2025. Both are model estimates produced by WorldPop.
-                  </p>
+            <section id="population-models">
+              <h2>Comparing population products</h2>
+              <div class="card detail">
+                <p>
+                  GRID3 v4.4 · approximately 100 m · reference years 2022–2024,
+                  versus WorldPop R2025A · approximately 1 km · 2025. Both are
+                  model estimates produced by WorldPop.
+                </p>
+                <p class="note">
+                  GRID3 totals use v8.0 province support. The atlas assigns
+                  WorldPop grid-cell centres to v9.0 health areas. Differences
+                  combine reference year, boundary support, resolution and model
+                  assumptions.
+                </p>
+                <div id="model-totals"></div>
+                <details>
+                  <summary>Compare all 26 provinces</summary>
+                  <div id="model-table" class="table-scroll"></div>
+                </details>
+                <details>
+                  <summary>DHS and WorldPop age distributions</summary>
+                  <div id="dhs-age-table" class="table-scroll"></div>
                   <p class="note">
-                    GRID3 totals use v8.0 province support. The atlas assigns
-                    WorldPop grid-cell centres to v9.0 health areas. Differences
-                    combine reference year, boundary support, resolution and
-                    model assumptions.
+                    DHS 2023–2024 Table 2.7, de facto household population,
+                    rounded survey percentages. WorldPop 2025 model estimates.
+                    These do not share a reference period or enumeration
+                    universe.
                   </p>
-                  <div id="model-totals"></div>
-                  <details>
-                    <summary>Compare all 26 provinces</summary>
-                    <div id="model-table" class="table-scroll"></div>
-                  </details>
-                  <details>
-                    <summary>DHS and WorldPop age distributions</summary>
-                    <div id="dhs-age-table" class="table-scroll"></div>
-                    <p class="note">
-                      DHS 2023–2024 Table 2.7, de facto household population,
-                      rounded survey percentages. WorldPop 2025 model estimates.
-                      These do not share a reference period or enumeration
-                      universe.
-                    </p>
-                  </details>
+                </details>
+              </div>
+            </section>
+            <section id="society">
+              <h2>Society</h2>
+              <div class="layout">
+                <div class="card detail">
+                  <h3>Household size</h3>
+                  <div id="households"></div>
+                  <p class="note">
+                    National household percentages · DHS 2023–2024, Table 2.8.
+                    The 9+ group remains open-ended.
+                  </p>
                 </div>
-              </section>
-              <section id="society">
-                <h2>Society</h2>
-                <div class="layout">
-                  <div class="card detail">
-                    <h3>Household size</h3>
-                    <div id="households"></div>
-                    <p class="note">
-                      National household percentages · DHS 2023–2024, Table 2.8.
-                      The 9+ group remains open-ended.
-                    </p>
-                  </div>
-                  <div class="card detail">
-                    <h3>Health and wealth data</h3>
-                    <div id="society-data"></div>
-                    <p class="note">
-                      Facility listings do not establish operational status or
-                      capacity. GRID3 reports geolocation for fewer than 40% of
-                      DHIS2-listed facilities in Kongo Central. RWI is a modeled
-                      relative measure; the DRC resource was released in April
-                      2021, and its input observation year remains unresolved.
-                      Zone medians are unweighted across source points.
-                    </p>
-                  </div>
+                <div class="card detail">
+                  <h3>Health and wealth data</h3>
+                  <div id="society-data"></div>
+                  <p class="note">
+                    Facility listings do not establish operational status or
+                    capacity. GRID3 reports geolocation for fewer than 40% of
+                    DHIS2-listed facilities in Kongo Central. RWI is a modeled
+                    relative measure; the DRC resource was released in April
+                    2021, and its input observation year remains unresolved.
+                    Zone medians are unweighted across source points.
+                  </p>
                 </div>
-              </section>
-            </details>
+              </div>
+            </section>
           </section>
           <section id="library">
             <div class="section-title"><h2>Outbreak library</h2></div>
@@ -402,33 +569,6 @@
                 interval is a scenario range. This island has no geographic link
                 to DRC.
                 <a href="./replay/island.manifest.json">Sample manifest</a>
-              </p>
-            </div>
-          </section>
-          <section id="validation">
-            <div class="section-title"><h2>Research &amp; validation</h2></div>
-            <div class="card detail">
-              <h3>Surface viewer · local files</h3>
-              <p>
-                Select one surface-1 manifest and all its dated JSON grids
-                together. Files stay in your browser. Import checks dimensions,
-                dates, file hashes, units, interval bounds and totals.
-                Scientific validity requires independent review.
-              </p>
-              <input type="file" id="import-surface" multiple accept=".json" />
-              <p id="import-status" role="status"></p>
-              <a
-                href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/replay.md"
-                >Format, limitations &amp; tests ↗</a
-              >
-              <h3>What can we learn?</h3>
-              <p>
-                Compare when and where reported burden changed. Changing
-                coverage and revisions can shift apparent peaks. Published
-                aggregates do not identify infection times, transmission routes
-                or intervention effects. No reviewed DRC reconstruction or
-                forecast surface is available. The legacy national projection
-                has no spatial grid or recorded backtest origins.
               </p>
             </div>
           </section>
@@ -524,6 +664,15 @@
             </div>
           </section>
           <section id="methods">
+            <p>
+              <a href="#research">Data assimilation lab</a> ·
+              <a
+                href="https://github.com/mosuzuki/drc-digital-twin/blob/main/docs/assimilation.md"
+                >Methods, comparative review &amp; replication</a
+              >
+              · <a href="./assimilation/scores.json">48 evaluations ↓</a> ·
+              <a href="./technical-archive.html">Technical Archive</a>
+            </p>
             <div class="section-title">
               <div>
                 <p class="eyebrow">04 · Data &amp; Methods</p>
