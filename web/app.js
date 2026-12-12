@@ -13,6 +13,7 @@ async function main() {
   const profileResponse = await fetch("./virtual-drc.json");
   if (!profileResponse.ok) throw new Error("Integrated profiles unavailable");
   const integrated = await profileResponse.json();
+  window.dispatchEvent(new CustomEvent("atlas-loaded",{detail:{data,integrated}}));
   let records,
     paths = [],
     selected = 0;
@@ -187,6 +188,13 @@ async function main() {
       ),
     );
     if (i >= 0) choose(i);
+  });
+  window.addEventListener("atlas-focus", e => {
+    el("level").value=e.detail.level;
+    el("filter").value=e.detail.province || "";
+    change();
+    const i=records.findIndex(r=>r.id===e.detail.id);
+    if(i>=0) choose(i);
   });
   new ResizeObserver(draw).observe(canvas);
   for (const [label, n] of [

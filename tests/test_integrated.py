@@ -78,6 +78,19 @@ class IntegratedTests(unittest.TestCase):
         zone=self.drc.regions('zones',province='Equateur')[0]['id']
         self.assertEqual(len(study.reports(region_id=zone)),3)
 
+    def test_replay_records(self):
+        from virtual_drc.replay import Replay
+        replay=Replay(self.drc)
+        cutoff=list(replay.records('COD-east-2018-2020','NK_OcgHFG6Hgf','Net reported change'))[40]
+        self.assertEqual((cutoff['value'],cutoff['spatial_support']),(9,'health_zone'))
+        self.assertIsNone(cutoff['reporting_date'])
+        area=self.drc.regions('areas')[0]['id']
+        self.assertTrue(all(r['missing'] for r in replay.records('COD-bdbv-2026',area)))
+        last=list(replay.records('COD-bdbv-2026','COD','New reports · 24h'))[-1]
+        self.assertEqual(last['value'],81)
+        self.assertEqual(last['time_basis'],'24h notification')
+        with self.assertRaises(KeyError): list(replay.records('unknown'))
+
     def test_registered_experiment_integrity(self):
         d=json.loads((ROOT/'data/integrated/starsim-results.json').read_text())
         config=json.loads((ROOT/'data/integrated/starsim-config.json').read_text())
