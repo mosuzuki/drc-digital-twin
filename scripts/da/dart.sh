@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Pass a fresh clone of NCAR/DART (this builds in the clone).
 set -eu
+score=$(realpath "$(dirname "$0")/dart_score.py")
 cd "$1"
 test "$(git rev-parse HEAD)" = f27b7921d6b0455ed4438abb3c63d262aaa01f16
 export NETCDF=${NETCDF:-/usr}
@@ -15,3 +16,4 @@ test -s obs_seq.out
 test -s obs_seq.final
 ncdump -h analysis.nc
 sha256sum obs_seq.out obs_seq.final
+python "$score"

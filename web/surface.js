@@ -191,5 +191,22 @@ window.Surface = (() => {
     }
     return { m, load };
   }
-  return { validate, reader, open, check };
+  const ramp = (v, max, colors) => {
+    let t = Math.min(1, Math.max(0, v / max)) * (colors.length - 1),
+      i = Math.min(colors.length - 2, Math.floor(t));
+    return (
+      "rgb(" +
+      colors[i]
+        .map((n, j) => Math.round(n + (colors[i + 1][j] - n) * (t - i)))
+        .join(",") +
+      ")"
+    );
+  };
+  function transport(get, position, seek) {
+    get("reset").onclick = () => seek(0);
+    get("prev").onclick = () => seek(position() - 1);
+    get("next").onclick = () => seek(position() + 1);
+    get("time").oninput = (e) => seek(+e.target.value);
+  }
+  return { validate, reader, open, check, ramp, transport };
 })();

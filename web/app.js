@@ -7,12 +7,9 @@ function text(tag, value) {
   return n;
 }
 async function main() {
-  const response = await fetch("./research.json");
-  if (!response.ok) throw new Error("Research data unavailable");
-  const data = await response.json();
-  const profileResponse = await fetch("./virtual-drc.json");
-  if (!profileResponse.ok) throw new Error("Integrated profiles unavailable");
-  const integrated = await profileResponse.json();
+  if(window.onFirstScreen) await onFirstScreen("replay","virtual-drc","library","methods");
+  const fetchData=window.datasetFor || (async url=>(await fetch(url)).json());
+  const [data,integrated]=await Promise.all([fetchData("./research.json"),fetchData("./virtual-drc.json")]);
   window.dispatchEvent(new CustomEvent("atlas-loaded",{detail:{data,integrated}}));
   let records,
     paths = [],
@@ -120,6 +117,10 @@ async function main() {
       el("python-region").textContent=`from virtual_drc import VirtualDRC\n\nwith VirtualDRC("_site/drc.sqlite") as drc:\n    profile = drc.profile("${r.id}")\n    cohorts = drc.cohorts("${r.id}")\n    quality = drc.quality("${r.id}")`;
       window.dispatchEvent(new CustomEvent("vdr-region",{detail:p}));
     }
+    if(!window.onFirstScreen || (window.currentScreen==="virtual-drc" && window.atlasTopic==="population")) pyramid(r);
+    draw();
+  }
+  function pyramid(r) {
     el("population-title").textContent =
       `${r.name} · ${fmt.format(sum(r.population))} people`;
     el("pyramid").replaceChildren();
@@ -154,7 +155,7 @@ async function main() {
       }
       el("pyramid").append(row);
     }
-    draw();
+
   }
   function change() {
     const level = el("level").value,
@@ -235,6 +236,20 @@ async function main() {
   el("atlas").hidden = false;
   el("status").hidden = true;
   change();
+  function topic(){
+    if(window.currentScreen!=="virtual-drc")return;
+    const t=window.atlasTopic;
+    if(t==="population"){pyramid(records[selected]);return;}
+    const metric={health:"facilities",settlements:"settlements",society:"rwi"}[t];
+    if(metric){
+       if(el("level").value==="areas" || (metric==="rwi" && el("level").value==="provinces")){
+         el("level").value="zones"; change();
+       }
+       el("metric").value=metric;
+    }
+    choose(selected);
+  }
+  window.addEventListener("atlas-topic",topic);topic();
 }
 main().catch((error) => {
   el("status").textContent = "The atlas could not load. Please reload.";

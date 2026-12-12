@@ -43,6 +43,7 @@
     el('ebola-outbreak').addEventListener('change',update);update();
   }
   async function get(path) {const r=await fetch(path);if(!r.ok) throw new Error(path+' '+r.status);return r.json();}
-  get('./laboratory.json').then(renderLab).catch(e=>{if(el('lab-status'))el('lab-status').textContent='Laboratory data could not be loaded. Please reload or use repository downloads.';console.error(e);});
-  get('./ebola.json').then(renderEbola).catch(e=>{el('ebola-table').textContent='Historical evidence could not be loaded.';console.error(e);});
+  const gate=window.onFirstScreen||(()=>Promise.resolve());
+  gate('virtual-drc','methods').then(()=>get('./laboratory.json')).then(renderLab).catch(e=>{if(el('lab-status'))el('lab-status').textContent='Laboratory data could not be loaded. Please reload or use repository downloads.';console.error(e);});
+  gate('library').then(()=>get('./ebola.json')).then(renderEbola).catch(e=>{el('ebola-table').textContent='Historical evidence could not be loaded.';console.error(e);});
 })();
